@@ -1,0 +1,118 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J011638.18-091634.3",
+            "ra_deg": 19.1591166,
+            "dec_deg": -9.2762154,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Hona26",
+            "other_references": null,
+            "comments": "MT,AS,AS,LG,SG,JS"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0116-0916"
+        },
+        {
+            "other_name": "CWISE_J011638.18-091634.3"
+        }
+    ],
+    "Parallaxes": [
+        {
+            "parallax_mas": 12.748,
+            "parallax_error": 1.023,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": true,
+            "comments": "GaiaDR3",
+            "reference": "Gaia23"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "2MASS/2MASS.H",
+            "magnitude": 15.338,
+            "magnitude_error": 0.07,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": null,
+            "reference": "Skru06",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.J",
+            "magnitude": 15.893,
+            "magnitude_error": 0.006,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.Ks",
+            "magnitude": 14.775,
+            "magnitude_error": 0.011,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.Y",
+            "magnitude": 16.808,
+            "magnitude_error": 0.009,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 14.413,
+            "magnitude_error": 0.016,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 14.183,
+            "magnitude_error": 0.017,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": 200.5,
+            "pm_ra_error": 1.2,
+            "pm_dec": -89.8,
+            "pm_dec_error": 1.2,
+            "adopted": true,
+            "comments": "GaiaDR3",
+            "reference": "Gaia23"
+        }
+    ]
+}

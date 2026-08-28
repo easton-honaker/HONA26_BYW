@@ -1,0 +1,107 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J114036.56-275734.0",
+            "ra_deg": 175.1523548,
+            "dec_deg": -27.9594671,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Hona26",
+            "other_references": null,
+            "comments": "DC,SG,LG"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "1140-2757"
+        },
+        {
+            "other_name": "CWISE_J114036.56-275734.0"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "2MASS/2MASS.H",
+            "magnitude": 16.852,
+            "magnitude_error": 0.315,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": null,
+            "reference": "Skru06",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.J",
+            "magnitude": 18.002,
+            "magnitude_error": 0.045,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.Ks",
+            "magnitude": 16.176,
+            "magnitude_error": 0.042,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.Y",
+            "magnitude": 19.314,
+            "magnitude_error": 0.072,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 15.135,
+            "magnitude_error": 0.019,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 14.597,
+            "magnitude_error": 0.022,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -150.8,
+            "pm_ra_error": 9.3,
+            "pm_dec": -26.8,
+            "pm_dec_error": 8.8,
+            "adopted": true,
+            "comments": "unTimely (Adam)",
+            "reference": "Meis23"
+        }
+    ]
+}

@@ -1,0 +1,95 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J000016.28-461456.4",
+            "ra_deg": 0.0678658,
+            "dec_deg": -46.2490076,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Hona26",
+            "other_references": null,
+            "comments": "MK"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0000-4614"
+        },
+        {
+            "other_name": "CWISE_J000016.28-461456.4"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "Paranal/VISTA.H",
+            "magnitude": 18.567,
+            "magnitude_error": 0.094,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.J",
+            "magnitude": 18.192,
+            "magnitude_error": 0.036,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.Ks",
+            "magnitude": 18.147,
+            "magnitude_error": 0.152,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 18.08,
+            "magnitude_error": 0.107,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 16.01,
+            "magnitude_error": 0.063,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": 143.5,
+            "pm_ra_error": 18.5,
+            "pm_dec": -118.4,
+            "pm_dec_error": 18.6,
+            "adopted": true,
+            "comments": "NSC DR2",
+            "reference": "Nide21"
+        }
+    ]
+}

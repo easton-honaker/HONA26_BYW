@@ -1,0 +1,118 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J175742.03+114249.3",
+            "ra_deg": 269.425156,
+            "dec_deg": 11.7137122,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Hona26",
+            "other_references": null,
+            "comments": "HDL,MT,SG"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "1757+1142"
+        },
+        {
+            "other_name": "CWISE_J175742.03+114249.3"
+        }
+    ],
+    "Parallaxes": [
+        {
+            "parallax_mas": 24.452,
+            "parallax_error": 0.689,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": true,
+            "comments": "GaiaDR3",
+            "reference": "Gaia23"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "2MASS/2MASS.Ks",
+            "magnitude": 13.845,
+            "magnitude_error": 0.066,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": null,
+            "reference": "Skru06",
+            "regime": "nir"
+        },
+        {
+            "band": "PAN-STARRS/PS1.y",
+            "magnitude": 17.544,
+            "magnitude_error": 0.019,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PAN-STARRS",
+            "epoch": null,
+            "comments": null,
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "UKIRT/WFCAM.H",
+            "magnitude": 14.746,
+            "magnitude_error": 0.007,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Dye_18",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 15.461,
+            "magnitude_error": 0.009,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Dye_18",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 13.453,
+            "magnitude_error": 0.012,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 13.228,
+            "magnitude_error": 0.01,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -32.6,
+            "pm_ra_error": 0.6,
+            "pm_dec": 140.8,
+            "pm_dec_error": 0.6,
+            "adopted": true,
+            "comments": "GaiaDR3",
+            "reference": "Gaia23"
+        }
+    ]
+}

@@ -1,0 +1,95 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J205517.93+021607.4",
+            "ra_deg": 313.8247301,
+            "dec_deg": 2.2687476,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Hona26",
+            "other_references": null,
+            "comments": "LG,TB,AS"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2055+0216"
+        },
+        {
+            "other_name": "CWISE_J205517.93+021607.4"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "UKIRT/WFCAM.H",
+            "magnitude": 17.525,
+            "magnitude_error": 0.062,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Dye_18",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 17.218,
+            "magnitude_error": 0.026,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Dye_18",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.K",
+            "magnitude": 17.578,
+            "magnitude_error": 0.124,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Dye_18",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 16.961,
+            "magnitude_error": 0.048,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 15.424,
+            "magnitude_error": 0.036,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": 140.0,
+            "pm_ra_error": 3.4,
+            "pm_dec": -20.4,
+            "pm_dec_error": 3.4,
+            "adopted": true,
+            "comments": "UHS DR3",
+            "reference": "Dye_18"
+        }
+    ]
+}

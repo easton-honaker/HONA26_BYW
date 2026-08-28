@@ -1,0 +1,71 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J102332.99+221527.6",
+            "ra_deg": 155.8874916,
+            "dec_deg": 22.2576709,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Kirk24",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "1023+2215"
+        },
+        {
+            "other_name": "CWISE_J102332.99+221527.6"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 18.533,
+            "magnitude_error": 0.073,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Dye_18",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 16.696,
+            "magnitude_error": 0.041,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 15.225,
+            "magnitude_error": 0.036,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -208.4,
+            "pm_ra_error": 33.1,
+            "pm_dec": -248.5,
+            "pm_dec_error": 31.3,
+            "adopted": true,
+            "comments": "unTimely (Adam)",
+            "reference": "Meis23"
+        }
+    ]
+}

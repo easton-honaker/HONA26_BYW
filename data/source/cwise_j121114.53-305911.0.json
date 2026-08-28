@@ -1,0 +1,83 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J121114.53-305911.0",
+            "ra_deg": 182.8105411,
+            "dec_deg": -30.9864135,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Hona26",
+            "other_references": null,
+            "comments": "BP,AS,TB"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "1211-3059"
+        },
+        {
+            "other_name": "CWISE_J121114.53-305911.0"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "Paranal/VISTA.J",
+            "magnitude": 20.099,
+            "magnitude_error": 0.257,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "Paranal/VISTA.Y",
+            "magnitude": 20.668,
+            "magnitude_error": 0.211,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 18.795,
+            "magnitude_error": 0.236,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 15.781,
+            "magnitude_error": 0.05,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -57.2,
+            "pm_ra_error": 58.0,
+            "pm_dec": 228.4,
+            "pm_dec_error": 55.3,
+            "adopted": true,
+            "comments": "unTimely (Adam)",
+            "reference": "Meis23"
+        }
+    ]
+}

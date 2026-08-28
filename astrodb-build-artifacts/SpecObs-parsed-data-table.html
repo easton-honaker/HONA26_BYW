@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Column Information: SpecObs.mrt</title>
+<style>
+body { font-family: -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; font-size: 14px; }
+th { background: #f0f0f0; }
+tr:nth-child(even) { background: #fafafa; }
+.meta { background: #f5f5f5; padding: 10px 14px; border-radius: 6px; margin-bottom: 1rem; }
+code { background: #eee; padding: 1px 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Column Information: SpecObs.mrt</h1>
+<div class="meta">
+<b>File:</b> <code>MRTs_for_bot/SpecObs.mrt</code><br>
+<b>Format:</b> mrt<br>
+<b>Reader:</b> astropy<br>
+<b>Rows:</b> 200<br>
+<b>Columns:</b> 5
+</div>
+<table>
+<tr><th>Column</th><th>Description</th><th>Units</th><th>Type</th></tr>
+<tr><td>Shortname</td><td>Object shortname identifier</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>Spt</td><td>Final spectral type</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>Instrument</td><td>Telescope/Instrument used</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>ObsDate</td><td>Observation date</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>Observer</td><td>Observer Credit</td><td>&mdash;</td><td>str</td></tr>
+</table>
+<h2>Notes</h2>
+<ul>
+<li>All descriptions/units/types came directly from the MRT byte-by-byte header &mdash; none were inferred.</li>
+<li>No missing/masked values in any column &mdash; every one of the 200 rows is fully populated.</li>
+<li>200 rows, one per source, matching <code>ObjectCatalog.mrt</code> 1:1 via <code>Shortname</code>.</li>
+<li><code>Instrument</code> combines telescope and instrument as <code>Telescope/Instrument</code>; 5 unique values: <code>APO/TripleSpec</code>, <code>CTIO/ARCoIRIS</code>, <code>IRTF/SPEX</code>, <code>Keck/NIRES</code>, <code>Magellan/FIRE</code>. Splits into <code>Spectra.telescope</code> + <code>Spectra.instrument</code> on the <code>/</code> at ingestion. <code>Spectra.regime</code> is constant <code>"nir"</code> and <code>Spectra.mode</code> is constant <code>"spectroscopy"</code> for every row.</li>
+<li><code>ObsDate</code> is a free-text date (e.g. <code>"2023 June 29"</code>) &mdash; parsed to ISO format (<code>YYYY-MM-DD</code>) at ingestion.</li>
+<li><code>Observer</code> values are credit codes, not publication references &mdash; same classification rule as <code>Discovery</code> in <code>ObjectCatalog.mrt</code> resolves each row's actual <code>Spectra.reference</code>.</li>
+<li><code>Spt</code> duplicates <code>ObjectCatalog.mrt</code>'s value for the same object &mdash; used as a cross-check, not re-ingested separately.</li>
+</ul>
+</body>
+</html>

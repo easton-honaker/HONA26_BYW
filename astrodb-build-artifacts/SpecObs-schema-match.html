@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Schema Match: SpecObs.mrt</title>
+<style>
+body { font-family: -apple-system, sans-serif; max-width: 1100px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; font-size: 13px; vertical-align: top; }
+th { background: #f0f0f0; }
+tr:nth-child(even) { background: #fafafa; }
+.conf-high { color: #1a7a1a; font-weight: 600; }
+.conf-user { color: #1a4a9c; font-weight: 600; }
+.conf-ignored { color: #777; font-weight: 600; }
+.meta { background: #f5f5f5; padding: 10px 14px; border-radius: 6px; margin-bottom: 1rem; }
+code { background: #eee; padding: 1px 4px; border-radius: 3px; }
+h2 { margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>Schema Match: SpecObs.mrt</h1>
+<div class="meta">Mapping built directly from <code>astrodb-build-artifacts/directions.md</code>.</div>
+
+<table>
+<tr><th>Column</th><th>Description</th><th>Units</th><th>Type</th><th>DB Table</th><th>DB Field</th><th>Confidence</th><th>Notes</th></tr>
+<tr><td>Shortname</td><td>Object shortname identifier</td><td>&mdash;</td><td>str</td><td>&mdash;</td><td>&mdash;</td><td class="conf-user">User-assigned</td><td>Join key to Sources via ObjectCatalog.mrt's Names.other_name; not a standalone Spectra column</td></tr>
+<tr><td>Spt</td><td>Final spectral type</td><td>&mdash;</td><td>str</td><td>&mdash;</td><td>&mdash;</td><td class="conf-ignored">Ignored</td><td>Duplicates ObjectCatalog.mrt's Spt; SourceTypes row built once from ObjectCatalog</td></tr>
+<tr><td>Instrument</td><td>Telescope/Instrument used</td><td>&mdash;</td><td>str</td><td>Spectra</td><td>telescope, instrument</td><td class="conf-user">User-assigned</td><td>Split on <code>/</code></td></tr>
+<tr><td>ObsDate</td><td>Observation date</td><td>&mdash;</td><td>str</td><td>Spectra</td><td>observation_date</td><td class="conf-high">High</td><td>Parse "2023 June 29" &rarr; ISO 2023-06-29</td></tr>
+<tr><td>Observer</td><td>Observer Credit</td><td>&mdash;</td><td>str</td><td>Spectra</td><td>reference (+ comments)</td><td class="conf-user">User-assigned</td><td>Same classification rule as Discovery</td></tr>
+<tr><td><i>(constant)</i></td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>Spectra</td><td>regime</td><td class="conf-user">User-assigned</td><td><code>"nir"</code> for every row</td></tr>
+<tr><td><i>(constant)</i></td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>Spectra</td><td>mode</td><td class="conf-user">User-assigned</td><td><code>"spectroscopy"</code> for every row</td></tr>
+<tr><td><i>(blank for now)</i></td><td>&mdash;</td><td>&mdash;</td><td>&mdash;</td><td>Spectra</td><td>access_url</td><td class="conf-user">User-assigned</td><td>Left NULL; future spectrapath permalink</td></tr>
+</table>
+
+<h2>Lookup Table Checklist</h2>
+<table>
+<tr><th>Lookup Table</th><th>Entries needed</th></tr>
+<tr><td>RegimeList</td><td><code>nir</code> exists in RegimeList &mdash; confirmed present</td></tr>
+<tr><td>Telescopes</td><td>IRTF, Magellan, Keck, APO, CTIO</td></tr>
+<tr><td>Instruments</td><td>(SPEX, spectroscopy, IRTF), (FIRE, spectroscopy, Magellan), (NIRES, spectroscopy, Keck), (TripleSpec, spectroscopy, APO), (ARCoIRIS, spectroscopy, CTIO)</td></tr>
+<tr><td>Publications</td><td>Same Discovery-code set as ObjectCatalog.mrt, plus Honaker2026 for letters-only Observer credits (likely all 200 rows)</td></tr>
+</table>
+<p><i>No Proposed Schema Additions from this file &mdash; everything routes to existing (or already-agreed schema-modified) fields.</i></p>
+
+</body>
+</html>

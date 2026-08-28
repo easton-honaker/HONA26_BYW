@@ -4,9 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A template schema for astronomical databases, part of the `astrodbtoolkit` ecosystem. The repo itself contains no
-application code — it defines a database schema (Felis YAML), example data (JSON), and the test suite that
-validates them. Downstream users fork this repo as a starting point for their own astronomical database.
+A database of new brown dwarf and substellar discoveries from the Backyard Worlds: Planet 9 citizen
+science project, with spectroscopic follow-up and synthetic Roman Space Telescope colors for
+color–spectral type relations (Honaker et al. 2026). Built on the `astrodbtoolkit` ecosystem: the
+repo defines a database schema (Felis YAML), object/reference data (JSON), and the test suite that
+validates them.
 
 ## Git and GitHub
 
@@ -54,6 +56,11 @@ produced the commit.
 
 ## Commands
 
+Use the `astrodb` conda environment for all commands below (`/Users/eastonhonaker/anaconda3/envs/astrodb`).
+The system `python3`'s `astrodb_utils` is an outdated editable install from a local dev clone
+(`/Users/eastonhonaker/astrodb_utils`, v0.8) that is missing `build_db_from_json` and other functions
+these commands depend on.
+
 There is no `pyproject.toml` in this repo — dependencies are not pinned/locked here, and `uv sync`/`uv add` won't
 work. Install the packages tests/scripts need directly:
 
@@ -92,7 +99,7 @@ Regenerate the ER diagram (`docs/figures/schema_erd.png`) — requires graphviz:
 uv run python scripts/make_schema_erd.py
 ```
 
-`astrodb-template.sqlite` is also built and committed automatically by the "Generate Database SQLite file"
+`HONA26_BYW.sqlite` is also built and committed automatically by the "Generate Database SQLite file"
 GitHub Actions workflow. It runs on manual `workflow_dispatch` or when a release is published — on a release it
 additionally creates a release-tagged copy of the sqlite file and moves the release tag to the new commit. It
 does not run on every push/PR, so the committed sqlite file can lag behind `schema.yaml`/`data/` between manual
@@ -107,7 +114,7 @@ tables are "lookup tables" (reference tables that must be loaded before tables t
 **Data lives as JSON, not SQL:**
 
 - [data/source/](data/source/) — one JSON file per astronomical object (e.g. `gl_229b.json`), containing rows
-  for that object across multiple tables (Sources, Names, Photometry, CompanionParameters, etc.)
+  for that object across multiple tables (Sources, Names, Photometry, SourceTypes, etc.)
 - [data/reference/](data/reference/) — JSON files for lookup/reference tables (Publications, Instruments,
   PhotometryFilters, etc.) shared across all objects
 

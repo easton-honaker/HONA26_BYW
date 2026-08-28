@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "file_path": "MRTs_for_bot/ObjectCatalog.mrt",
+      "reader": "astropy",
+      "format": "mrt",
+      "pandas_method": null,
+      "n_rows": 200,
+      "output_md": "astrodb-build-artifacts/ObjectCatalog-parsed-data-table.md",
+      "output_html": "astrodb-build-artifacts/ObjectCatalog-parsed-data-table.html"
+    },
+    {
+      "file_path": "MRTs_for_bot/SpecObs.mrt",
+      "reader": "astropy",
+      "format": "mrt",
+      "pandas_method": null,
+      "n_rows": 200,
+      "output_md": "astrodb-build-artifacts/SpecObs-parsed-data-table.md",
+      "output_html": "astrodb-build-artifacts/SpecObs-parsed-data-table.html"
+    }
+  ]
+}

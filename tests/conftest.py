@@ -17,8 +17,8 @@ def db():
 
     # Confirm file was created
     assert os.path.exists(
-        "astrodb-template.sqlite"
-    ), "Database file 'astrodb-template.sqlite' was not created."
+        "HONA26_BYW.sqlite"
+    ), "Database file 'HONA26_BYW.sqlite' was not created."
 
     logger.info(
         "Loaded AstroDB Template database using build_db_from_json function in conftest.py"

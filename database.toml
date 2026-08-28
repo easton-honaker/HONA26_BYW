@@ -1,4 +1,4 @@
-db_name = "astrodb-template"  # Will be used to name db file
+db_name = "HONA26_BYW"  # Will be used to name db file
 data_path = "data/" # relative path to JSON files
 felis_path = "schema.yaml" # relative path to felis schema YAML file
 lookup_tables = [
@@ -8,9 +8,7 @@ lookup_tables = [
     "PhotometryFilters",
     "Versions",
     "RegimeList",
-    "AssociationList",
     "SourceTypeList",
-    "ParameterList",
-    "CompanionList"
+    "ParameterList"
     ]
     

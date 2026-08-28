@@ -1,0 +1,71 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J163857.95-074210.2",
+            "ra_deg": 249.7414944,
+            "dec_deg": -7.7028468,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Hona26",
+            "other_references": null,
+            "comments": "ZW,KH,AS,SG,TB,MT,LG"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "1638-0742"
+        },
+        {
+            "other_name": "CWISE_J163857.95-074210.2"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "Paranal/VISTA.J",
+            "magnitude": 18.825,
+            "magnitude_error": 0.131,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Paranal",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa13",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 18.967,
+            "magnitude_error": 0.0,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 15.944,
+            "magnitude_error": 0.065,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": null,
+            "reference": "Maro21",
+            "regime": "infrared"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -632.7,
+            "pm_ra_error": 81.9,
+            "pm_dec": 44.8,
+            "pm_dec_error": 91.5,
+            "adopted": true,
+            "comments": "CatWISE2020",
+            "reference": "Maro21"
+        }
+    ]
+}

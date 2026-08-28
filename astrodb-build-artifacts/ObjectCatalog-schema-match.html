@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Schema Match: ObjectCatalog.mrt</title>
+<style>
+body { font-family: -apple-system, sans-serif; max-width: 1100px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; font-size: 13px; vertical-align: top; }
+th { background: #f0f0f0; }
+tr:nth-child(even) { background: #fafafa; }
+.conf-high { color: #1a7a1a; font-weight: 600; }
+.conf-medium { color: #a86a00; font-weight: 600; }
+.conf-user { color: #1a4a9c; font-weight: 600; }
+.conf-proposed { color: #9c1a4a; font-weight: 600; }
+.meta { background: #f5f5f5; padding: 10px 14px; border-radius: 6px; margin-bottom: 1rem; }
+code { background: #eee; padding: 1px 4px; border-radius: 3px; }
+h2 { margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>Schema Match: ObjectCatalog.mrt</h1>
+<div class="meta">
+Mapping built directly from <code>astrodb-build-artifacts/directions.md</code> &mdash; the user
+resolved every ambiguous case explicitly, so all mappings are High confidence or User-assigned.
+</div>
+
+<table>
+<tr><th>Column</th><th>Description</th><th>Units</th><th>Type</th><th>DB Table</th><th>DB Field</th><th>Confidence</th><th>Notes</th></tr>
+<tr><td>Shortname</td><td>Object shortname identifier</td><td>&mdash;</td><td>str</td><td>Names</td><td>other_name</td><td class="conf-user">User-assigned</td><td>Alternate name; also the join key to SpecObs.mrt</td></tr>
+<tr><td>CWISE_J</td><td>CatWISE2020 J Coordinate Designation</td><td>&mdash;</td><td>str</td><td>Sources</td><td>source</td><td class="conf-user">User-assigned</td><td>Built as <code>"CWISE_" + CWISE_J</code> (CWISE_J already starts with J)</td></tr>
+<tr><td>RA</td><td>CatWISE2020 RA</td><td>deg</td><td>float64</td><td>Sources</td><td>ra_deg</td><td class="conf-high">High</td><td>Positions table removed (redundant with Sources.ra_deg/dec_deg)</td></tr>
+<tr><td>DEC</td><td>CatWISE2020 DEC</td><td>deg</td><td>float64</td><td>Sources</td><td>dec_deg</td><td class="conf-high">High</td><td>Positions table removed (redundant with Sources.ra_deg/dec_deg)</td></tr>
+<tr><td>W1</td><td>CatWISE2020 W1 magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude</td><td class="conf-high">High</td><td>band=WISE/WISE.W1 (SVO); reference=CatWISE2020</td></tr>
+<tr><td>W1_err</td><td>Uncertainty of CatWISE2020 magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude_error</td><td class="conf-high">High</td><td>paired with W1 row</td></tr>
+<tr><td>W2</td><td>CatWISE2020 W2 magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude</td><td class="conf-high">High</td><td>band=WISE/WISE.W2 (SVO); reference=CatWISE2020</td></tr>
+<tr><td>W2_err</td><td>Uncertainty of CatWISE2020 W2 magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude_error</td><td class="conf-high">High</td><td>paired with W2 row</td></tr>
+<tr><td>Y</td><td>Y magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude</td><td class="conf-medium">Medium</td><td>band resolved per-row from Y_source (VHS/UHS/PS1/&hellip;)</td></tr>
+<tr><td>Y_err</td><td>Uncertainty of Y magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude_error</td><td class="conf-high">High</td><td>paired with Y row</td></tr>
+<tr><td>Y_source</td><td>Source of Y magnitude</td><td>&mdash;</td><td>str</td><td>Photometry</td><td>reference (+ band selection)</td><td class="conf-user">User-assigned</td><td>One Publications entry per survey code</td></tr>
+<tr><td>J</td><td>J magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude</td><td class="conf-medium">Medium</td><td>band resolved per-row from J_source</td></tr>
+<tr><td>J_err</td><td>Uncertainty of J magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude_error</td><td class="conf-high">High</td><td>paired with J row</td></tr>
+<tr><td>J_source</td><td>Source of J magnitude</td><td>&mdash;</td><td>str</td><td>Photometry</td><td>reference (+ band selection)</td><td class="conf-user">User-assigned</td><td>&nbsp;</td></tr>
+<tr><td>H</td><td>H magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude</td><td class="conf-medium">Medium</td><td>band resolved per-row from H_source</td></tr>
+<tr><td>H_err</td><td>Uncertainty of H magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude_error</td><td class="conf-high">High</td><td>paired with H row</td></tr>
+<tr><td>H_source</td><td>Source of H magnitude</td><td>&mdash;</td><td>str</td><td>Photometry</td><td>reference (+ band selection)</td><td class="conf-user">User-assigned</td><td>&nbsp;</td></tr>
+<tr><td>K</td><td>K magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude</td><td class="conf-medium">Medium</td><td>band resolved per-row from K_source</td></tr>
+<tr><td>K_err</td><td>Uncertainty of K magnitude</td><td>mag</td><td>float64</td><td>Photometry</td><td>magnitude_error</td><td class="conf-high">High</td><td>paired with K row</td></tr>
+<tr><td>K_source</td><td>Source of K magnitude</td><td>&mdash;</td><td>str</td><td>Photometry</td><td>reference (+ band selection)</td><td class="conf-user">User-assigned</td><td>&nbsp;</td></tr>
+<tr><td>PMRA</td><td>RA Proper Motion</td><td>mas/yr</td><td>float64</td><td>ProperMotions</td><td>pm_ra</td><td class="conf-high">High</td><td>&nbsp;</td></tr>
+<tr><td>PMRA_err</td><td>Uncertainty in RA Proper Motion</td><td>mas/yr</td><td>float64</td><td>ProperMotions</td><td>pm_ra_error</td><td class="conf-high">High</td><td>&nbsp;</td></tr>
+<tr><td>PMDE</td><td>DEC Proper Motion</td><td>mas/yr</td><td>float64</td><td>ProperMotions</td><td>pm_dec</td><td class="conf-high">High</td><td>&nbsp;</td></tr>
+<tr><td>PMDE_err</td><td>Uncertainty in DEC Proper Motion</td><td>mas/yr</td><td>float64</td><td>ProperMotions</td><td>pm_dec_error</td><td class="conf-high">High</td><td>&nbsp;</td></tr>
+<tr><td>PM_source</td><td>Source of Proper Motions</td><td>&mdash;</td><td>str</td><td>ProperMotions</td><td>reference</td><td class="conf-user">User-assigned</td><td>One Publications entry per survey code</td></tr>
+<tr><td>Plx</td><td>Parallax</td><td>mas</td><td>float64</td><td>Parallaxes</td><td>parallax_mas</td><td class="conf-high">High</td><td>136/200 rows missing &mdash; skip Parallaxes row for those sources</td></tr>
+<tr><td>Plx_err</td><td>Uncertainty of Parallax</td><td>mas</td><td>float64</td><td>Parallaxes</td><td>parallax_error</td><td class="conf-high">High</td><td>&nbsp;</td></tr>
+<tr><td>Plx_source</td><td>Source of Parallax</td><td>&mdash;</td><td>str</td><td>Parallaxes</td><td>reference</td><td class="conf-user">User-assigned</td><td>&nbsp;</td></tr>
+<tr><td>Discovery</td><td>Discovery credit</td><td>&mdash;</td><td>str</td><td>Sources</td><td>reference (+ comments)</td><td class="conf-user">User-assigned</td><td>Letters-only &rarr; Honaker et al. 2026 + initials in comments; digits &rarr; that code's own Publications entry</td></tr>
+<tr><td>Spt</td><td>Final Spectral Type (This Work)</td><td>&mdash;</td><td>str</td><td>SourceTypes</td><td>source_type</td><td class="conf-user">User-assigned</td><td>reference=Honaker et al. 2026; adopted=true</td></tr>
+<tr><td>Spt_err</td><td>Uncertainty of Final Spectral Type</td><td>&mdash;</td><td>float64</td><td>SourceTypes</td><td>spectral_type_uncertainty</td><td class="conf-proposed">Proposed (new field)</td><td>New column &mdash; see Proposed Schema Additions</td></tr>
+<tr><td>SptNum</td><td>Numerical Spectral Type</td><td>&mdash;</td><td>float64</td><td>SourceTypes</td><td>spectral_type_number</td><td class="conf-proposed">Proposed (new field)</td><td>New column &mdash; see Proposed Schema Additions</td></tr>
+</table>
+
+<h2>Lookup Table Checklist</h2>
+<table>
+<tr><th>Lookup Table</th><th>Entries needed</th></tr>
+<tr><td>Publications</td><td><code>Honaker2026</code> (this paper); one per survey code (VHS, UHS, PS1, 2MASS, VIKING, NSC/NSC&nbsp;DR2, GaiaDR3, unTimely, CatWISE2020, Best20, WB20, &hellip;); one per digit-containing Discovery code (AR24, CR18, JDK16, JDK21, JDK24, SK24, ACS16, ACS17, ACS26, AM20a, CC15, DS21, JG23, NS16, RG12, &hellip;)</td></tr>
+<tr><td>PhotometryFilters / Telescopes / Instruments</td><td>WISE/WISE.W1, WISE/WISE.W2 (CatWISE2020); Y/J/H/K bands per survey (VHS, UHS, PS1, 2MASS, VIKING each have distinct SVO filter curves)</td></tr>
+<tr><td>SourceTypeList</td><td>One row per unique <code>Spt</code> string across the 200 objects (T7, L2, sdL3, d/sdM8, L2beta, L6gamma, &hellip;)</td></tr>
+</table>
+
+<h2>Proposed Schema Additions</h2>
+<table>
+<tr><th>Table</th><th>Field</th><th>Datatype</th><th>Units</th><th>Description</th></tr>
+<tr><td>SourceTypes</td><td>spectral_type_number</td><td>double</td><td>&mdash;</td><td>Numerical spectral type (from SptNum)</td></tr>
+<tr><td>SourceTypes</td><td>spectral_type_uncertainty</td><td>double</td><td>&mdash;</td><td>Uncertainty of the spectral type (from Spt_err)</td></tr>
+</table>
+<p><i>Both already agreed with the user in directions.md; carried here for astrodb-build-schema-generate to apply as an actual schema.yaml edit.</i></p>
+
+</body>
+</html>

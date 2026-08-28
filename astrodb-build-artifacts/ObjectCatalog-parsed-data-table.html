@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Column Information: ObjectCatalog.mrt</title>
+<style>
+body { font-family: -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; font-size: 14px; }
+th { background: #f0f0f0; }
+tr:nth-child(even) { background: #fafafa; }
+.meta { background: #f5f5f5; padding: 10px 14px; border-radius: 6px; margin-bottom: 1rem; }
+code { background: #eee; padding: 1px 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>Column Information: ObjectCatalog.mrt</h1>
+<div class="meta">
+<b>File:</b> <code>MRTs_for_bot/ObjectCatalog.mrt</code><br>
+<b>Format:</b> mrt<br>
+<b>Reader:</b> astropy<br>
+<b>Rows:</b> 200<br>
+<b>Columns:</b> 31
+</div>
+<table>
+<tr><th>Column</th><th>Description</th><th>Units</th><th>Type</th></tr>
+<tr><td>Shortname</td><td>Object shortname identifier</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>CWISE_J</td><td>CatWISE2020 J Coordinate Designation</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>RA</td><td>CatWISE2020 RA</td><td>deg</td><td>float64</td></tr>
+<tr><td>DEC</td><td>CatWISE2020 DEC</td><td>deg</td><td>float64</td></tr>
+<tr><td>W1</td><td>CatWISE2020 W1 magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>W1_err</td><td>Uncertainty of CatWISE2020 magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>W2</td><td>CatWISE2020 W2 magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>W2_err</td><td>Uncertainty of CatWISE2020 W2 magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>Y</td><td>Y magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>Y_err</td><td>Uncertainty of Y magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>Y_source</td><td>Source of Y magnitude</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>J</td><td>J magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>J_err</td><td>Uncertainty of J magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>J_source</td><td>Source of J magnitude</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>H</td><td>H magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>H_err</td><td>Uncertainty of H magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>H_source</td><td>Source of H magnitude</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>K</td><td>K magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>K_err</td><td>Uncertainty of K magnitude</td><td>mag</td><td>float64</td></tr>
+<tr><td>K_source</td><td>Source of K magnitude</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>PMRA</td><td>RA Proper Motion</td><td>mas/yr</td><td>float64</td></tr>
+<tr><td>PMRA_err</td><td>Uncertainty in RA Proper Motion</td><td>mas/yr</td><td>float64</td></tr>
+<tr><td>PMDE</td><td>DEC Proper Motion</td><td>mas/yr</td><td>float64</td></tr>
+<tr><td>PMDE_err</td><td>Uncertainty in DEC Proper Motion</td><td>mas/yr</td><td>float64</td></tr>
+<tr><td>PM_source</td><td>Source of Proper Motions</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>Plx</td><td>Parallax</td><td>mas</td><td>float64</td></tr>
+<tr><td>Plx_err</td><td>Uncertainty of Parallax</td><td>mas</td><td>float64</td></tr>
+<tr><td>Plx_source</td><td>Source of Parallax</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>Discovery</td><td>Discovery credit</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>Spt</td><td>Final Spectral Type (This Work)</td><td>&mdash;</td><td>str</td></tr>
+<tr><td>Spt_err</td><td>Uncertainty of Final Spectral Type (This Work)</td><td>&mdash;</td><td>float64</td></tr>
+<tr><td>SptNum</td><td>Numerical Spectral Type</td><td>&mdash;</td><td>float64</td></tr>
+</table>
+<h2>Notes</h2>
+<ul>
+<li>All descriptions/units/types came directly from the MRT byte-by-byte header &mdash; none were inferred.</li>
+<li>Genuine missing data (masked, not sentinel fill values): <code>Y</code>/<code>Y_err</code>/<code>Y_source</code> missing for 81/200 rows, <code>H</code>/<code>H_err</code>/<code>H_source</code> missing for 24/200, <code>K</code>/<code>K_err</code>/<code>K_source</code> missing for 11/200, <code>J</code>/<code>J_err</code>/<code>J_source</code> missing for 1/200, <code>Plx</code>/<code>Plx_err</code>/<code>Plx_source</code> missing for 136/200. No sentinel values (e.g. <code>999</code>, <code>-99.9</code>) were found.</li>
+<li>200 rows, one per source, per the directions document. 5 shortnames carry an A/B suffix (<code>0011-0521B</code>, <code>0809+7417B</code>, <code>1810-0657A</code>, <code>1810-0657B</code>, <code>2053+3319B</code>) and are treated as independent sources at ingestion time.</li>
+<li><code>Discovery</code> values are credit codes, not publication references &mdash; see the directions document for the classification rule used to resolve each row's actual <code>Sources.reference</code>.</li>
+<li><code>Spt</code>/<code>Spt_err</code>/<code>SptNum</code> route to the (schema-modified) <code>SourceTypes</code> table, not <code>Spectra</code> or <code>ModeledParameters</code>.</li>
+</ul>
+</body>
+</html>

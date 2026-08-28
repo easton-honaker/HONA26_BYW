@@ -6,36 +6,11 @@ As users add their own data, these tests should be modified to reflect the new d
 from sqlalchemy import func, or_
 
 
-def test_radial_velocities(db):
-    # Test that Radial Velocities has expected number of entries
-    t = db.query(db.RadialVelocities.c.rv_kms).astropy()
-
-    n_radial_velocities = 1
-    assert (
-        len(t) == n_radial_velocities
-    ), f"Found {len(t)} entries in the Radial Velocities table, expected {n_radial_velocities}"
-
-    # Test that there is one adopted radial velocity measurement per source
-    t = (
-        db.query(
-            db.RadialVelocities.c.source,
-            func.sum(db.RadialVelocities.c.adopted).label("adopted_counts"),
-        )
-        .group_by(db.RadialVelocities.c.source)
-        .having(func.sum(db.RadialVelocities.c.adopted) != 1)
-        .astropy()
-    )
-
-    assert (
-        len(t) == 0
-    ), f"Found {len(t)} radial velocity measurements with incorrect 'adopted' labels"
-
-
 def test_proper_motions(db):
-    # Test that Radial Velocities has expected number of entries
+    # Test that ProperMotions has expected number of entries
     t = db.query(db.ProperMotions.c.pm_ra).astropy()
 
-    n_proper_motions = 1
+    n_proper_motions = 200
     assert (
         len(t) == n_proper_motions
     ), f"Found {len(t)} entries in the Proper Motions table, expected {n_proper_motions}"
@@ -60,7 +35,7 @@ def test_parallaxes(db):
     # Test that Parallaxes has expected number of entries
     t = db.query(db.Parallaxes.c.parallax_mas).astropy()
 
-    n_parallaxes = 0
+    n_parallaxes = 64
     assert (
         len(t) == n_parallaxes
     ), f"Found {len(t)} entries in the Parallaxes table, expected {n_parallaxes}"
