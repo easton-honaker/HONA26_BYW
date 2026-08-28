@@ -1,9 +1,11 @@
-astrodb-template-db
+HONA26_BYW
 ---------------------------
 
 [![build](https://github.com/astrodbtoolkit/astrotemplate-db/actions/workflows/run_tests.yml/badge.svg)](https://github.com/astrodbtoolkit/astrotemplate-db/actions/workflows/run_tests.yml)  ![GitHub License](https://img.shields.io/github/license/astrodbtoolkit/astrodb-template-db)
 
-A template schema for astronomical databases.
+A database for the Honaker et al. 2026 Backyard Worlds: Planet 9 paper about the project's spectroscopic follow up of 200 candidates and synthetic Roman Space Telescope color-spectral type relationships for substellar objects. 
+
+The database was created using the astrodb-utils package and templates. 
 
 Usage instructions are included in the companion `astrodb-utils` package: [Getting started with a new database](https://astrodb-utils.readthedocs.io/en/latest/pages/make_new_db/getting_started_new_database.html)
 
