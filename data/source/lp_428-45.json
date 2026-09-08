@@ -1,0 +1,135 @@
+{
+    "Sources": [
+        {
+            "source": "LP 428-45",
+            "ra_deg": 147.3222757899804,
+            "dec_deg": 17.782186384883612,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Gaia21",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "ModeledParameters": [
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F106F129",
+            "value": 0.15739074641989959,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F106F158",
+            "value": 0.19897565400178152,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F106F213",
+            "value": -0.009762655965248612,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F129F158",
+            "value": 0.041584907581881936,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F129F213",
+            "value": -0.1671534023851482,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F158F213",
+            "value": -0.20873830996703013,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_HK",
+            "value": 0.23743267990219685,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_JH",
+            "value": 0.5450375739030555,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_JK",
+            "value": 0.7824702538052524,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.05428500000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LP 428-45"
+        },
+        {
+            "other_name": "LSPM J0949+1746"
+        },
+        {
+            "other_name": "LSPM J0949+1746 (sdM4.0 Std)"
+        }
+    ]
+}

@@ -11,6 +11,80 @@
             "comments": null
         }
     ],
+    "ModeledParameters": [
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F129F158",
+            "value": 0.24235868929720006,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.10857000000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F129F213",
+            "value": 0.3276518599963989,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.10857000000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F158F213",
+            "value": 0.08529317069919884,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.10857000000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_HK",
+            "value": 0.48544971151563665,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.10857000000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_JH",
+            "value": 0.83331417943708,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.10857000000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_JK",
+            "value": 1.3187638909527166,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.10857000000000001,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        }
+    ],
     "Names": [
         {
             "other_name": "1234-6419"

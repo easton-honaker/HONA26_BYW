@@ -946,5 +946,53 @@
         "bibcode": "1961AJ.....66..528V",
         "doi": "10.1086/108457",
         "description": "A search for stars of low luminosity"
+    },
+    {
+        "reference": "Gaia21",
+        "bibcode": "2021A&A...649A...1G",
+        "doi": "10.1051/0004-6361/202039657",
+        "description": "Gaia Early Data Release 3. Summary of the contents and survey properties"
+    },
+    {
+        "reference": "Thom13",
+        "bibcode": "2013PASP..125..809T",
+        "doi": "10.1086/671426",
+        "description": "Nearby M, L, and T Dwarfs Discovered by the Wide-field Infrared Survey Explorer (WISE)"
+    },
+    {
+        "reference": "Lepi03.1598",
+        "bibcode": "2003AJ....125.1598L",
+        "doi": "10.1086/345972",
+        "description": "Spectroscopy of New High Proper Motion Stars in the Northern Sky. I. New Nearby Stars, New High-Velocity Stars, and an Enhanced Classification Scheme for M Dwarfs"
+    },
+    {
+        "reference": "Cush06.614",
+        "bibcode": "2006ApJ...648..614C",
+        "doi": "10.1086/505637",
+        "description": "A Spitzer Infrared Spectrograph Spectral Sequence of M, L, and T Dwarfs"
+    },
+    {
+        "reference": "Burg07.494",
+        "bibcode": "2007ApJ...657..494B",
+        "doi": "10.1086/510148",
+        "description": "Optical Spectroscopy of 2MASS Color-selected Ultracool Subdwarfs"
+    },
+    {
+        "reference": "Gagn14.14",
+        "bibcode": "2014ApJ...785L..14G",
+        "doi": "10.1088/2041-8205/785/1/L14",
+        "description": "The Coolest Isolated Brown Dwarf Candidate Member of TWA"
+    },
+    {
+        "reference": "Lodi19",
+        "bibcode": "2019A&A...628A..61L",
+        "doi": "10.1051/0004-6361/201935299",
+        "description": "Metallicity, temperature, and gravity scales of M subdwarfs"
+    },
+    {
+        "reference": "Burn13",
+        "bibcode": "2013MNRAS.433..457B",
+        "doi": "10.1093/mnras/stt740",
+        "description": "76 T dwarfs from the UKIDSS LAS: benchmarks, kinematics and an updated space density"
     }
 ]

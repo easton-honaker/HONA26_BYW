@@ -9,7 +9,7 @@ def test_modeled_parameters(db):
     # Test that ModeledParameters has expected number of entries
     t = db.query(db.ModeledParameters.c.parameter).astropy()
 
-    n_parameters = 0
+    n_parameters = 5463
     assert len(t) == n_parameters, f"Found {len(t)} entries in the ModeledParameters table, expected {n_parameters}"
 
     # Test units are astropy.unit resolvable

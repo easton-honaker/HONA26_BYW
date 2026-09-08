@@ -11,6 +11,116 @@
             "comments": null
         }
     ],
+    "ModeledParameters": [
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F106F129",
+            "value": 0.3490410136677369,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F106F158",
+            "value": 0.6119897443947835,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F106F213",
+            "value": 0.8166548698846121,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F129F158",
+            "value": 0.2629487307270466,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F129F213",
+            "value": 0.46761385621687523,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "Roman_F158F213",
+            "value": 0.20466512548982863,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_HK",
+            "value": 0.49397182064342715,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_JH",
+            "value": 0.8004179133028924,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        },
+        {
+            "model": "synthetic",
+            "parameter": "synth_2MASS_JK",
+            "value": 1.2943897339463195,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "syntherr": 0.162855,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Hona26"
+        }
+    ],
     "Names": [
         {
             "other_name": "2MASS J10353492-0711479"

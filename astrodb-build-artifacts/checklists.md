@@ -64,3 +64,11 @@
 - [x] `ObjectCatalog-schema-match.md`/`.html` updated to remove the `Positions` mapping for RA/DEC.
 - [x] Full test suite re-run: 11/11 passing.
 - [x] `directions.md` updated with this decision plus a backlog of decisions from the prior step that hadn't been written back yet (LICENSE holder, conda environment, removed template data, empty-JSON gotcha).
+
+## astrodb-build-schema-generate (follow-up: ProperMotions error columns removed, ModeledParameters.syntherr added) — 2026-09-08
+
+- [x] Removed `pm_ra_error_upper`, `pm_ra_error_lower`, `pm_dec_error_upper`, `pm_dec_error_lower` from `ProperMotions` — no data source in this dataset populates asymmetric PM errors. Stripped the now-orphaned keys from all 200 already-saved `data/source/*.json` ProperMotions rows (they'd been written as explicit `null`s) so the rebuild wouldn't `CompileError` on unconsumed columns.
+- [x] Added `ModeledParameters.syntherr` (double, nullable) — a uniform synthetic-color uncertainty shared across all 9 colors for a given source, per explicit user instruction to use a dedicated column rather than reuse `ModeledParameters.error`.
+- [x] Felis validation re-run after each change: passes, 16 tables both times.
+- [x] Full test suite re-run after each change: 11/11 passing.
+- [x] `directions.md` updated with both decisions.

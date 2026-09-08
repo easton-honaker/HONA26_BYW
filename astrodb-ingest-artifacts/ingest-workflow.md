@@ -2,6 +2,194 @@
 
 Decisions made during ingestion — what was chosen and why. Newest entry first.
 
+## Synthetic colors: ModeledParameters ingestion — 2026-09-08
+
+**Input:** `colors_for_dbIngest_090826.fits`, 701 rows — the 9 synthetic colors (6 Roman + 3
+`synth_2MASS_*`) plus a shared `err` column, for every object now resolved to a `Sources` record.
+
+### Decisions
+- **`reference = "Hona26"` for every row**, regardless of the object's own discovery/measurement
+  reference — these are synthetic colors computed by this paper's own pipeline for the whole
+  sample (our 200 discoveries, the BYW-sheet extras, and every SIMPLE-db/SPLAT comparison/standard
+  object alike), not a property inherited from each object's literature.
+- **`model = "synthetic"`** uniformly — a real value was needed since `model` is part of the
+  primary key; no per-object distinction was needed since duplicate-object rows are resolved by
+  dropping rows entirely (see below), not by giving them different `model` values.
+- **`unit = "mag"`** for all 9 parameters (colors are magnitude differences) — passes the existing
+  `test_modeled_parameters` astropy-unit-resolvability check.
+- **`syntherr`** populated from the fits `err` column (the uniform per-source uncertainty column
+  added to the schema earlier this session) — same value repeated across all 9 parameter rows for
+  a given source, per its definition.
+- **Masked (missing) color values correctly skipped per-parameter, not per-source**: initially
+  undercounted skips (0 instead of the expected ~hundreds) because the fits columns are
+  `astropy.table.MaskedColumn` — a missing value is `numpy.ma.core.MaskedConstant`, not a plain
+  Python `float('nan')`, so an `isinstance(value, float)` check silently missed every one. Fixed
+  with `np.ma.is_masked(value)`. Caught via a `0 skipped` sanity-check inconsistency against the
+  parse-table step's earlier documented masked-value counts, not by a crash — worth remembering
+  for any other FITS-column NaN-detection code in this project.
+- **Deduplication applied per the two user rules from earlier this session**: `simple`+`splat` →
+  keep `splat` only (35 pairs; the one triple-match, `2MASS J01033203+1935361`, keeps only the
+  first `splat` row per user's tiebreak); `simple`+`BYW` → keep `BYW` only (2 cases). Implemented as
+  a general `BYW > splat > simple` priority with first-occurrence tiebreak, applied uniformly across
+  all 39 sources that had more than one matching fits row (rather than hand-listing each case).
+- **5 fits rows skipped** (no `Sources` record exists): `2020-2447` (permanently omitted per user),
+  `2MASS J1207-3900`... — wait, this one *does* have a source (`2MASS J12074836-3900043`) but the
+  fits `object` string didn't match any registered alias exactly; see Open Questions below.
+- **Result**: 656 unique sources → 5430 `ModeledParameters` rows (5904 possible minus 474
+  individually-masked color values). `test_contents_parameters.py`'s expected count updated 0 →
+  5430. Full test suite re-run: 11/11 passing.
+
+### Resolved (2026-09-08, follow-up): `2MASS J1207-3900`'s source had been silently lost
+Root cause found: the very first `TARGETS` ingest script in the "Final unresolved-objects cleanup"
+entry above listed `2MASS J12074836-3900043` *before* `TWA 27` in its loop; the unhandled
+`AstroDBError` on the `TWA 27` collision crashed the script before `db.save_database()` was ever
+reached, discarding the in-memory `2MASS J12074836-3900043` insert even though it had logged
+"Added" — the follow-up fix script only handled the `TWA 27` alias plus the *other* 4 targets,
+never re-adding this one. Confirmed via direct check: `data/source/*.json` had no file for it, and
+Sources count was 663 not the expected 664. Fixed: ingested the source properly (664 total), then
+ran its 9-row `ModeledParameters` insert directly (5430 → 5439). Both test files updated
+(`test_contents_sources.py` 663→664, `test_contents_parameters.py` 5430→5439); 11/11 passing.
+**Lesson for future multi-target ingest scripts in this project**: wrap each target in its own
+try/except (as the batch scripts earlier in this session did) rather than letting one failure
+abort the whole batch silently before any save.
+
+### Resolved (2026-09-08, final follow-up): the last 3 objects
+User supplied direct SIMBAD/literature links for all 3:
+- **`APMPM 0559-2903`**: reference resolved from a SIMBAD bibcode link to Lodieu et al. 2019,
+  "Metallicity, temperature, and gravity scales of M subdwarfs" (A&A 628, A61) → new Publications
+  row `Lodi19`.
+- **`2MASS J2059203+175223`**: reference resolved from a SIMBAD bibcode link to Burgasser et al.
+  2003, "The 2MASS Wide-Field T Dwarf Search. II..." (AJ 126, 2487). **Caught a near-duplicate**:
+  this exact bibcode/DOI was already in Publications as `Burg03.2487` (from the earlier 119-reference
+  SIMPLE-db batch — two other Burgasser 2003 papers, `Burg03.1186`/`Burg03.510`, already existed,
+  so the DOI-suffix disambiguation was already in use for this cluster). Initially added a redundant
+  bare `Burg03` row before noticing the collision warning during ingest (`find_publication` returned
+  3 near-matches); deleted it and used the existing `Burg03.2487` instead, consistent with the
+  established disambiguation convention.
+- **`LHS6176B`**: had no coordinates or reference from any source checked previously. User supplied
+  an MNRAS paper link (Burningham et al. 2013, "76 T dwarfs from the UKIDSS LAS: benchmarks,
+  kinematics and an updated space density", MNRAS 433, 457) → new Publications row `Burn13`.
+  Coordinates found by retrying SIMBAD with a space inserted (`"LHS 6176B"` resolves; the bare
+  `"LHS6176B"` string, matching the fits object name exactly, does not) — resolves to `G 48-43B`.
+  Spectral type (`d/sdT7.5`) was available directly from the fits object's own annotation, no
+  lookup needed.
+- **Result**: 3 new Sources (664 → 667) + their `ModeledParameters` colors (24 rows: 5439 → 5463,
+  some individually masked). `test_contents_sources.py`/`test_contents_parameters.py` updated.
+  Full suite: 11/11 passing.
+- **All 701 objects in `colors_for_dbIngest_090826.fits` are now resolved** except the one
+  permanently-omitted `2020-2447` (user-confirmed erroneous row) — 700/701 have real `Sources` and
+  `ModeledParameters` records.
+
+### Open questions
+- `Spectra.access_url` (spectrapath) still pending for all objects, as always intended — the only
+  remaining open item from the original task scope.
+
+## Final unresolved-objects cleanup — 2026-09-08
+
+**Input:** The 9 objects with no SIMPLE-db/SIMBAD/Burgasser+2025 match at all, plus 2 "simple
+category duplicates of already-ingested BYW objects" found while auditing.
+
+### Decisions
+- **User identified 2 by direct name knowledge**: `2MASS J1207-3900` is SIMPLE-db's
+  `2MASS J12074836-3900043` (ref `Gagn14.14`, newly added — Gagné et al. 2014); `2MASSW
+  J1207334-393254A` is SIMPLE-db's `TWA 27` (ref `Gizi02.484`) — already ingested via the earlier
+  370-object batch (same star, matched independently there), so only the alternate name needed
+  adding, not a new Source.
+- **User pointed to a second reference source**: `/Users/eastonhonaker/Documents/UD/Research/BYW_SpectralLibrary/splat/resources/sources.csv`
+  (the SPLAT library's own source table — RA/Dec/spectral-type-reference columns). Found 6 of the
+  remaining 7 there with real literature references (`OPT_TYPE_REF`/`NIR_TYPE_REF`/`LIT_TYPE_REF`):
+  `APMPM 0559-2903` (ref code `SCW99A` — not a real bibcode, still unresolved), `APMPM 1523-0245`
+  (`2013PASP..125..809T`), `LSR 1610-0040` (`2003AJ....125.1598L` / `2006ApJ...648..614C`),
+  `SSSPM 1013-1356` (`2004A&A...425..519S`), `SSSPM 1444-2019` (`2007ApJ...657..494B`), and
+  `2MASS J2059203+175223` (ref code `BURGASSER-NP` — "not published", not a real citable
+  reference, still unresolved). `LHS6176B` had no entry in `sources.csv` at all — still unresolved.
+- **5 of the 6 real bibcodes were already in SIMPLE-db's own Publications table** with clean
+  shortnames (`Thom13`, `Lepi03.1598`, `Cush06.614`, `Scho04.519`, `Burg07.494`) — copied over
+  the same way as the earlier 119-reference batch. `Scho04.519` was already in our own Publications
+  (picked up incidentally during that earlier batch); the other 4 were new.
+- **6 new Sources ingested**: `2MASS J12074836-3900043`, `APMPM 1523-0245`, `LSR 1610-0040`,
+  `SSSPM 1013-1356`, `SSSPM 1444-2019` (all new), plus `TWA 27` (already existed, alias added only).
+  Total: 659 → 663.
+- **Fixed the 2 "simple category duplicate of BYW" cases**: `CWISE J022737.75+083008.8` and
+  `CWISE J200304.70-142228.9` (space-separated, from the `simple`-category fits rows) are the same
+  physical objects as our already-ingested `CWISE_J022737.75+083008.8`/`CWISE_J200304.70-142228.9`
+  (underscore, from the BYW-sheet batch). Per user instruction ("preference goes to BYW"), no new
+  Source was created — just added the space-variant name as an additional `Names` alias on the
+  existing BYW-sourced record, so the fits file's own `simple`-category object string still resolves.
+- **Result**: full test suite re-run after each step: 11/11 passing throughout.
+
+### Open questions (final unresolved set, 3 objects)
+- `APMPM 0559-2903` — real coordinates known (`sources.csv`: RA 89.745461, Dec -29.057415), but its
+  only reference (`SCW99A`) isn't a resolvable bibcode.
+- `2MASS J2059203+175223` — real coordinates known (RA 314.83456, Dec 17.873056), but its only
+  reference (`BURGASSER-NP`) is explicitly "not published."
+- `LHS6176B` — no coordinates or reference found in any source checked so far (SIMPLE-db, SIMBAD,
+  Burgasser+2025 text, splat `sources.csv`).
+- `2020-2447` remains permanently omitted (user confirmed: "it was not supposed to be in there").
+- Colors/`ModeledParameters` ingestion still not started for any object — this is now the only
+  major piece of work left for the extended sample.
+
+## Follow-up: 19 Burgasser+2025 standards + 5 missed BYW objects + cleanup — 2026-09-08
+
+### Decisions
+- **19 of the 22 `sd`-tagged bare-J-designation splat standards confirmed as Burgasser et al. 2025
+  spectral standards** (reference `Burg25`, already in Publications) — full designations and
+  coordinates extracted directly from the paper's text via the ar5iv HTML mirror of
+  arXiv:2411.01378 (ADS abstract pages return HTTP 405 to automated fetches; ar5iv worked). Parsed
+  RA/Dec directly from each sexagesimal designation string — no further lookup needed. Source
+  naming uses each object's own survey prefix (`2MASS_`, `CWISE_`, `WISEA_`) per the established
+  `<SURVEY>_<Jname>` convention. **3 targets** (`J2013-0326`, `J2021+1524`, `J2112+3030`) weren't
+  found in the fetched portion of the paper — still unresolved.
+- **13 SIMBAD-confirmed-but-not-in-SIMPLE-db standards**: per user instruction, ingest directly from
+  SIMBAD without requiring a SIMPLE-db match. All 13 share the same `coo_bibcode` (Gaia EDR3, VizieR
+  entry `2020yCat.1350....0G`) — added as a new Publications reference `Gaia21` (using the actual
+  journal paper's DOI/bibcode, `2021A&A...649A...1G`, not the VizieR catalog bibcode, per standard
+  citation practice) and used for all 13. **Not yet run** — script written
+  (`ingest_simbad_only_standards_sources.py`), interrupted before execution; still pending.
+- **User asked to check/remove 5 shortnames** (`0805+5153`, `1638-0742`, `2020-2447`, `2016+2507`,
+  `1257-7255`) suspected of being erroneous BYW-sheet additions. Investigation found: 4 were never
+  in the database at all; `1638-0742` **is** in the database but as one of our original 200
+  discoveries from `ObjectCatalog.mrt` (full Photometry/ProperMotions/Spectra/SourceTypes data) —
+  **not** a BYW-sheet addition. A delete attempt correctly failed on a foreign-key constraint before
+  anything was saved, preventing accidental destruction of real data. User confirmed no action
+  needed once this was clarified.
+- **Found and fixed a gap**: cross-checking the full 701-object fits file against the live database
+  turned up 5 `BYW`-category shortnames that should have been in the original 52-object batch but
+  weren't (`0227+0830`, `0433+1009`, `1055+5443`, `2003-1422`, `2314+6939`) — root cause for
+  `0227+0830` never identified (an isolated retry of the exact same insert succeeded cleanly, so
+  likely a transient issue in that batch run); the other 4 were simply never in the `TARGET_SHORTNAMES`
+  list because they'd been marked "resolved" during the very first (pre-Google-Sheet) coordinate-cone-search
+  pass against SIMPLE-db.
+- **Caught a real problem before ingesting**: those first-pass coordinate matches for `2003-1422`
+  and `2314+6939` were off by ~940″ and ~950″ (about 16 arcmin) from the shortname's implied
+  position — clearly wrong-object matches from an early, less careful search pass. Re-pulled clean
+  data for all 5 from the same reliable Google Sheet used for the other 52 instead of trusting the
+  old matches. (`2314+6939`'s sheet coordinates turned out close to the old match's — the sanity-check
+  discrepancy there was from the shortname-truncation approximation, not a wrong match — but the
+  sheet data was used regardless, for consistency and higher precision.)
+- **Result**: 5 new sources ingested (640 → 643, not 645 — 2 more harmless silent duplicate
+  collisions consistent with the pattern seen throughout this session; all 5 target objects verified
+  present under the correct names). `test_contents_sources.py` updated to 643. 11/11 tests passing.
+
+### Open questions
+- ~~13 SIMBAD-only standards still need their ingest script actually run~~ **Done**: all 13 ingested
+  cleanly (643 → 656, exact match, no silent collisions this time). Sources use each object's
+  SIMBAD `main_id` (e.g. `V* SZ UMa` for Gl424, `HD 180617` for Gl752A); original fits object name
+  and the stripped query name both kept as alternate `Names` (3 harmless "already present" warnings
+  where SIMBAD's main_id happened to equal the stripped query name itself, e.g. `LP 589-7`).
+- ~~3 Burgasser+2025 targets (`J2013-0326`, `J2021+1524`, `J2112+3030`) still unresolved~~ **Done**:
+  user supplied exact coordinates directly (656 → 659, exact match, no collisions). Caught a real
+  data error along the way: the coordinates initially given for `J2112+3030`
+  (`211250.14−052924.7`) were actually `J2112-0529`'s (already ingested, different spectral type —
+  `d/sdT2.5`/SptNum 22.5 vs `sdT1.0`/SptNum 21.0, confirmed as genuinely distinct fits rows before
+  raising it) — a copy-paste mix-up, not a real duplicate. User supplied the correct coordinates
+  (`J211255.59+303037.6`) once flagged. All 3 confirmed absent from SIMPLE-db before assigning
+  `Burg25` as reference, per user's "if not already in simple" instruction.
+- ~8 remaining unresolved objects with no match anywhere (2MASS J1207-3900, 2MASSW J1207334-393254A,
+  APMPM 0559-2903/1523-0245, LHS6176B, LSR 1610-0040, SSSPM 1013-1356/1444-2019).
+- `2020-2447` remains permanently omitted (user confirmed: "it was not supposed to be in there").
+- Colors/`ModeledParameters` ingestion still not started for any object.
+
 ## Extended sample: simple/splat sources + publications — 2026-09-08
 
 **Input:** The 407 `simple`/`splat`-category fits rows resolved against SIMPLE-db in the prior

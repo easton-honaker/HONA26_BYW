@@ -40,6 +40,47 @@ automatically — keep it up to date as new decisions are made.
   independent `Sources` rows, not linked as companions — the `CWISE_J` value already carries the
   `A`/`B` suffix, so the derived source name is unique per component.
 
+## Extended sample: synthetic-color FITS file (2026-09-08)
+
+A second input file arrived after the core 200-object dataset was fully ingested:
+`colors_for_dbIngest_090826.fits` (701 rows — `object` shortname/designation, the 9 synthetic
+colors, a shared `err` column, `SptNum`, and a `source` tag of `BYW`/`simple`/`splat` marking which
+subsample each row came from). Full step-by-step detail for everything below lives in
+`astrodb-ingest-artifacts/ingest-workflow.md` (search for "Extended sample", "Burgasser+2025",
+"Follow-up", and "Synthetic colors" entries) — this section is the high-level summary.
+
+- **193 of the 701 objects were already among our own 200** discoveries; the other **~508** were
+  new to the database and needed real `Sources` records before their colors could be ingested.
+- **Source resolution used three separate reference datasets**, cross-matched by name/coordinates:
+  1. **SIMPLE-db** (fresh clone, github.com/SIMPLE-AstroDB/SIMPLE-db — not the stale local checkout)
+     for the `simple`/`splat`-category objects: 370 unique sources + 119 Publications rows copied
+     directly from SIMPLE-db's own Publications table.
+  2. **A user-maintained Google Sheet** (shortname/Jname/coordinates/discovery-link tracking sheet)
+     for the `BYW`-category objects not in our 200: 57 new sources. Reading it as `.xlsx` (not
+     `.csv`) was required to recover the `Disc` column's real ADS hyperlinks, since CSV export
+     strips them.
+  3. **Burgasser et al. 2025** ("New Cold Subdwarf Discoveries from Backyard Worlds...", ref
+     `Burg25`) for 22 bare-`J`-designation subdwarf spectral standards, resolved via the paper's
+     text (ar5iv HTML mirror — ADS abstract pages block automated fetches) plus 3 supplied directly
+     by the user; and **direct SIMBAD/literature lookups** (user-supplied links) for the final 6
+     standards not in SIMPLE-db at all (`Gaia21`/Gaia EDR3 for 13 of them by shared `coo_bibcode`,
+     plus 3 with individually-identified references: `Lodi19`, `Burg03.2487`, `Burn13`).
+- **Deduplication**: 39 sources were matched by more than one fits row (the same physical star
+  counted under `simple` *and* `splat`, or `simple` *and* `BYW`). Per user decision, kept only one
+  row per source with priority **`BYW` > `splat` > `simple`** (first-occurrence tiebreak within a
+  category) — applies to both the `Sources`/`Names` layer and the `ModeledParameters` colors layer.
+- **`ModeledParameters` ingestion**: `reference="Hona26"` and `model="synthetic"` for every row
+  (these are colors computed by this paper's own pipeline, regardless of each object's own
+  discovery/measurement literature); `unit="mag"`; `syntherr` from the fits `err` column (see
+  Schema Notes below). Masked/missing individual colors skipped per-parameter, not per-source.
+- **Final result**: 667 `Sources`, 5463 `ModeledParameters` rows, covering **700 of the 701** fits
+  objects — only `2020-2447` is excluded (user-confirmed: "it was not supposed to be in there").
+- **Two real bugs found and fixed along the way** (full detail in `gotchas.md`): a script crash on
+  a duplicate-source collision silently discarded one source before it was saved (`ingest-workflow.md`
+  "Resolved (2026-09-08, follow-up)" entry — recovered afterward); and FITS masked values
+  (`numpy.ma.core.MaskedConstant`) were initially miscounted as present because they aren't plain
+  Python `float('nan')`.
+
 ## Column Handling
 
 - **Sources.source**: `"CWISE_" + <CWISE_J value>` — the `CWISE_J` column already starts with `J`,
@@ -175,3 +216,10 @@ rows.
   `Hona26` itself (this paper, still in prep, as intended).
 - Exact PhotometryFilters/SVO band IDs for each survey's Y/J/H/K bands — **resolved** during
   `astrodb-ingest-photometry` (see `ingest-workflow.md`).
+- **Extended-sample source/color resolution (701-object colors FITS file) — resolved 2026-09-08.**
+  See the "Extended sample" section above for the summary and `ingest-workflow.md` for full detail.
+  700/701 objects now have `Sources` + `ModeledParameters`; only `2020-2447` is excluded (confirmed
+  erroneous by the user).
+- **`Spectra.access_url` (spectrapath) — still open.** Intentionally left blank for every object in
+  both the core 200 and the extended sample, per the original task scope. Populate once real
+  permalinks to each object's spectrum file exist.
