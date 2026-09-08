@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LEHPM 1-3365",
+            "ra_deg": 52.6632,
+            "dec_deg": -23.8128,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Bard14",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LEHPM 1-3365"
+        }
+    ]
+}

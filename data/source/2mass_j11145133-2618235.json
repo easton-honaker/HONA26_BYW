@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J11145133-2618235",
+            "ra_deg": 168.7138755,
+            "dec_deg": -26.306528,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Tinn05.2326",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J11145133-2618235"
+        }
+    ]
+}

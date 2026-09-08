@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J18201045+2021263",
+            "ra_deg": 275.0435869,
+            "dec_deg": 20.3573279,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Grec19",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J18201045+2021263"
+        }
+    ]
+}

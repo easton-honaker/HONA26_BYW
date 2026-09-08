@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SDSS J152103.24+013142.7",
+            "ra_deg": 230.2635,
+            "dec_deg": 1.5285,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Knap04",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SDSS J152103.24+013142.7"
+        }
+    ]
+}

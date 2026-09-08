@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J16062665+6837268",
+            "ra_deg": 241.611,
+            "dec_deg": 68.6241,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Fahe09",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J16062665+6837268"
+        }
+    ]
+}

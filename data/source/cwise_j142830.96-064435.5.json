@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J142830.96-064435.5",
+            "ra_deg": 217.1290268,
+            "dec_deg": -6.743199,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "CR18",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "1428-0644"
+        },
+        {
+            "other_name": "CWISE_J142830.96-064435.5"
+        }
+    ]
+}

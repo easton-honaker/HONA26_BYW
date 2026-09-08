@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "Cha 130540-773958",
+            "ra_deg": 196.4188,
+            "dec_deg": -77.6662,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Alle06",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "Cha 130540-773958"
+        }
+    ]
+}

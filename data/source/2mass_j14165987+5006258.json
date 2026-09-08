@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J14165987+5006258",
+            "ra_deg": 214.249455,
+            "dec_deg": 50.107167,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Chiu06",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J14165987+5006258"
+        }
+    ]
+}

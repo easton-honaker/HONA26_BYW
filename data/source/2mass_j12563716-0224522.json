@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J12563716-0224522",
+            "ra_deg": 194.15484,
+            "dec_deg": -2.4145,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Siva09",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J12563716-0224522"
+        }
+    ]
+}

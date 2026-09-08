@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASSW J1615441+355900",
+            "ra_deg": 243.934,
+            "dec_deg": 35.9832,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASSW J1615441+355900"
+        }
+    ]
+}

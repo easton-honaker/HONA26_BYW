@@ -1,0 +1,25 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J01033203+1935361",
+            "ra_deg": 15.883458,
+            "dec_deg": 19.593361,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J01033203+1935361"
+        },
+        {
+            "other_name": "2MASSI J0103320+193536 (L6.0beta Std)"
+        },
+        {
+            "other_name": "2MASSI J0103320+193536 (L7.0 Std)"
+        }
+    ]
+}

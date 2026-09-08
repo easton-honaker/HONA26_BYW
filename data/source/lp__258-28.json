@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "LP  258-28",
+            "ra_deg": 127.7152028,
+            "dec_deg": 36.2157805,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kess19",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LHS 2023 (esdM6.0 Std)"
+        },
+        {
+            "other_name": "LP  258-28"
+        }
+    ]
+}

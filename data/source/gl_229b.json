@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "Gl 229B",
+            "ra_deg": 92.6449995,
+            "dec_deg": -21.866667,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Naka95",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "Gl 229B"
+        }
+    ]
+}

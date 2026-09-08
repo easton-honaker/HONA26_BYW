@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J21543454-1055308",
+            "ra_deg": 328.643928,
+            "dec_deg": -10.925234,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Gagn14.17",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J21543454-1055308"
+        }
+    ]
+}

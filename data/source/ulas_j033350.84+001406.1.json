@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J033350.84+001406.1",
+            "ra_deg": 53.4614,
+            "dec_deg": 0.2351,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Lodi12.105",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "ULAS J033350.84+001406.1"
+        }
+    ]
+}

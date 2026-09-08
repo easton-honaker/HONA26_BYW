@@ -1,0 +1,858 @@
+{
+  "newly_resolved": [
+    {
+      "object": "0433+1009",
+      "category": "BYW",
+      "status": "byw_coord_match_wide",
+      "matched_source": "CWISE J043309.36+100902.3",
+      "ra": 68.28899999999999,
+      "dec": 10.150638888888889,
+      "reference": "Meis20.74"
+    },
+    {
+      "object": "1055+5443",
+      "category": "BYW",
+      "status": "byw_coord_match_wide",
+      "matched_source": "CWISE J105512.11+544328.3",
+      "ra": 163.8004583333333,
+      "dec": 54.72452777777778,
+      "reference": "Kirk21"
+    },
+    {
+      "object": "54 Psc",
+      "category": "simple",
+      "status": "simple_fuzzy_match",
+      "matched_source": "54 Psc B",
+      "ra": 9.829614,
+      "dec": 21.254559,
+      "reference": "Mugr06"
+    },
+    {
+      "object": "GU Psc",
+      "category": "simple",
+      "status": "simple_fuzzy_match",
+      "matched_source": "GU Psc b",
+      "ra": 18.14599995,
+      "dec": 17.06547222,
+      "reference": "Naud14"
+    }
+  ],
+  "still_unresolved": [
+    {
+      "object": "0022-0652",
+      "category": "BYW",
+      "approx_ra": 5.5,
+      "approx_dec": -6.866666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0041-4019",
+      "category": "BYW",
+      "approx_ra": 10.25,
+      "approx_dec": -40.31666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0115-4616",
+      "category": "BYW",
+      "approx_ra": 18.75,
+      "approx_dec": -46.266666666666666,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0119-4502",
+      "category": "BYW",
+      "approx_ra": 19.75,
+      "approx_dec": -45.03333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0119-4937",
+      "category": "BYW",
+      "approx_ra": 19.75,
+      "approx_dec": -49.61666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0144+3802",
+      "category": "BYW",
+      "approx_ra": 26.0,
+      "approx_dec": 38.03333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0146-0508B",
+      "category": "BYW",
+      "approx_ra": 26.5,
+      "approx_dec": -5.133333333333334,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0205+5944",
+      "category": "BYW",
+      "approx_ra": 31.250000000000004,
+      "approx_dec": 59.733333333333334,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0224+1526",
+      "category": "BYW",
+      "approx_ra": 36.0,
+      "approx_dec": 15.433333333333334,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0227+0830",
+      "category": "BYW",
+      "approx_ra": 36.75,
+      "approx_dec": 8.5,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0305-5826",
+      "category": "BYW",
+      "approx_ra": 46.25,
+      "approx_dec": -58.43333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0345+5137",
+      "category": "BYW",
+      "approx_ra": 56.25,
+      "approx_dec": 51.61666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0412-0734",
+      "category": "BYW",
+      "approx_ra": 63.0,
+      "approx_dec": -7.566666666666666,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0453+2033",
+      "category": "BYW",
+      "approx_ra": 73.25,
+      "approx_dec": 20.55,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0506+0738",
+      "category": "BYW",
+      "approx_ra": 76.5,
+      "approx_dec": 7.633333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0554-0008",
+      "category": "BYW",
+      "approx_ra": 88.5,
+      "approx_dec": -0.13333333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0558-2330",
+      "category": "BYW",
+      "approx_ra": 89.5,
+      "approx_dec": -23.5,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0558-4502",
+      "category": "BYW",
+      "approx_ra": 89.5,
+      "approx_dec": -45.03333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0559-0120",
+      "category": "BYW",
+      "approx_ra": 89.75,
+      "approx_dec": -1.3333333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0609+0625",
+      "category": "BYW",
+      "approx_ra": 92.25,
+      "approx_dec": 6.416666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0627-0028",
+      "category": "BYW",
+      "approx_ra": 96.75,
+      "approx_dec": -0.4666666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0635-1430",
+      "category": "BYW",
+      "approx_ra": 98.75,
+      "approx_dec": -14.5,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0640-2352",
+      "category": "BYW",
+      "approx_ra": 100.0,
+      "approx_dec": -23.866666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0643+1950A",
+      "category": "BYW",
+      "approx_ra": 100.75,
+      "approx_dec": 19.833333333333332,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0657+1633",
+      "category": "BYW",
+      "approx_ra": 104.25,
+      "approx_dec": 16.55,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0724+4307",
+      "category": "BYW",
+      "approx_ra": 111.0,
+      "approx_dec": 43.11666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0734-4330",
+      "category": "BYW",
+      "approx_ra": 113.5,
+      "approx_dec": -43.5,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0737-2526",
+      "category": "BYW",
+      "approx_ra": 114.25,
+      "approx_dec": -25.433333333333334,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0738+5254",
+      "category": "BYW",
+      "approx_ra": 114.5,
+      "approx_dec": 52.9,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0743+3146",
+      "category": "BYW",
+      "approx_ra": 115.75,
+      "approx_dec": 31.766666666666666,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0749-6827",
+      "category": "BYW",
+      "approx_ra": 117.25,
+      "approx_dec": -68.45,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0752+0538",
+      "category": "BYW",
+      "approx_ra": 118.0,
+      "approx_dec": 5.633333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0756-0637",
+      "category": "BYW",
+      "approx_ra": 119.0,
+      "approx_dec": -6.616666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0809-3720",
+      "category": "BYW",
+      "approx_ra": 122.25,
+      "approx_dec": -37.333333333333336,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0917-6344",
+      "category": "BYW",
+      "approx_ra": 139.25,
+      "approx_dec": -63.733333333333334,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0930-7431",
+      "category": "BYW",
+      "approx_ra": 142.5,
+      "approx_dec": -74.51666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "0943+3356",
+      "category": "BYW",
+      "approx_ra": 145.75,
+      "approx_dec": 33.93333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "1015-1115",
+      "category": "BYW",
+      "approx_ra": 153.75,
+      "approx_dec": -11.25,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "1315-4936",
+      "category": "BYW",
+      "approx_ra": 198.75,
+      "approx_dec": -49.6,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "1324-0526",
+      "category": "BYW",
+      "approx_ra": 201.0,
+      "approx_dec": -5.433333333333334,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "1417+0418",
+      "category": "BYW",
+      "approx_ra": 214.25,
+      "approx_dec": 4.3,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "1428-0644",
+      "category": "BYW",
+      "approx_ra": 217.0,
+      "approx_dec": -6.733333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "1659-3511",
+      "category": "BYW",
+      "approx_ra": 254.75,
+      "approx_dec": -35.18333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "1814-2025",
+      "category": "BYW",
+      "approx_ra": 273.5,
+      "approx_dec": -20.416666666666668,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2012+7017",
+      "category": "BYW",
+      "approx_ra": 303.0,
+      "approx_dec": 70.28333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2020-2447",
+      "category": "BYW",
+      "approx_ra": 305.0,
+      "approx_dec": -24.783333333333335,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2021+1524",
+      "category": "BYW",
+      "approx_ra": 305.25,
+      "approx_dec": 15.4,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2138-3138",
+      "category": "BYW",
+      "approx_ra": 324.5,
+      "approx_dec": -31.633333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2150-7520",
+      "category": "BYW",
+      "approx_ra": 327.5,
+      "approx_dec": -75.33333333333333,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2218+1146",
+      "category": "BYW",
+      "approx_ra": 334.5,
+      "approx_dec": 11.766666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2331+6443",
+      "category": "BYW",
+      "approx_ra": 352.75,
+      "approx_dec": 64.71666666666667,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2338-3854",
+      "category": "BYW",
+      "approx_ra": 354.5,
+      "approx_dec": -38.9,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2344-4755",
+      "category": "BYW",
+      "approx_ra": 356.0,
+      "approx_dec": -47.916666666666664,
+      "n_matches": 0,
+      "wide_n_matches": 0
+    },
+    {
+      "object": "2MASS J1207-3900",
+      "category": "simple",
+      "query_name": "2MASS J1207-3900",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "2MASS J2059203+175223 (d/sdM5.0 Std)",
+      "category": "splat",
+      "query_name": "2MASS J2059203+175223",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "2MASSI J0019262+461407 (M8.0beta Std)",
+      "category": "splat",
+      "query_name": "2MASSI J0019262+461407",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "2MASSW J1207334-393254A (M8.0gamma Std)",
+      "category": "splat",
+      "query_name": "2MASSW J1207334-393254A",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "APMPM 0559-2903 (esdM7.0 Std)",
+      "category": "splat",
+      "query_name": "APMPM 0559-2903",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "APMPM 1523-0245 (sdM5.5 Std)",
+      "category": "splat",
+      "query_name": "APMPM 1523-0245",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "GJ576B (d/sdT5.5 Std)",
+      "category": "splat",
+      "query_name": "GJ576B",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "Gl424 (M1.0 Std)",
+      "category": "splat",
+      "query_name": "Gl424",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "Gl752A (M3.0 Std)",
+      "category": "splat",
+      "query_name": "Gl752A",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "Gliese 213 (M4.0 Std)",
+      "category": "splat",
+      "query_name": "Gliese 213",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "Gliese 270 (M0.0 Std)",
+      "category": "splat",
+      "query_name": "Gliese 270",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "Gliese 91 (M2.0 Std)",
+      "category": "splat",
+      "query_name": "Gliese 91",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0004-1336 (d/sdT2.0 Std)",
+      "category": "splat",
+      "query_name": "J0004-1336",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0013+0634 (sdT7.5 Std)",
+      "category": "splat",
+      "query_name": "J0013+0634",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0021+1552 (d/sdT4.0 Std)",
+      "category": "splat",
+      "query_name": "J0021+1552",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0301-2319 (d/sdT1.0 Std)",
+      "category": "splat",
+      "query_name": "J0301-2319",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0414-5854 (esdT6.0 Std)",
+      "category": "splat",
+      "query_name": "J0414-5854",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0532+8246 (esdL8.0 Std)",
+      "category": "splat",
+      "query_name": "J0532+8246",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0616-6407 (esdT0.0 Std)",
+      "category": "splat",
+      "query_name": "J0616-6407",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0623+0715 (sdT3.0 Std)",
+      "category": "splat",
+      "query_name": "J0623+0715",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0645-6646 (d/sdT0.0 Std)",
+      "category": "splat",
+      "query_name": "J0645-6646",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0833+0052 (d/sdT9.0 Std)",
+      "category": "splat",
+      "query_name": "J0833+0052",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0937+2931 (sdT6.0 Std)",
+      "category": "splat",
+      "query_name": "J0937+2931",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J0939-2448 (d/sdT8.0 Std)",
+      "category": "splat",
+      "query_name": "J0939-2448",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J1130-1158 (sdT5.5 Std)",
+      "category": "splat",
+      "query_name": "J1130-1158",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J1338-0229 (sdL9.0 Std)",
+      "category": "splat",
+      "query_name": "J1338-0229",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J1416+1348B (sdT7.0 Std)",
+      "category": "splat",
+      "query_name": "J1416+1348B",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J1524-2620 (sdT0.0 Std)",
+      "category": "splat",
+      "query_name": "J1524-2620",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J1553+6934 (sdT4.0 Std)",
+      "category": "splat",
+      "query_name": "J1553+6934",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J1810-1010 (esdT3.0 Std)",
+      "category": "splat",
+      "query_name": "J1810-1010",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J2013-0326 (d/sdT6.0 Std)",
+      "category": "splat",
+      "query_name": "J2013-0326",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J2021+1524 (d/sdL9.0 Std)",
+      "category": "splat",
+      "query_name": "J2021+1524",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J2112+3030 (d/sdT2.5 Std)",
+      "category": "splat",
+      "query_name": "J2112+3030",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "J2112-0529 (sdT1.0 Std)",
+      "category": "splat",
+      "query_name": "J2112-0529",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LHS 1375 (M6.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 1375",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LHS 2023 (esdM6.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 2023",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LHS 3181 (sdM2.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 3181",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LHS 375 (esdM4.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 375",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LHS 407 (sdM5.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 407",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LHS6176B (d/sdT7.5 Std)",
+      "category": "splat",
+      "query_name": "LHS6176B",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LP 589-7 (esdM5.0 Std)",
+      "category": "splat",
+      "query_name": "LP 589-7",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LSPM J0713+2151 (d/sdM4.0 Std)",
+      "category": "splat",
+      "query_name": "LSPM J0713+2151",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LSPM J0949+1746 (sdM4.0 Std)",
+      "category": "splat",
+      "query_name": "LSPM J0949+1746",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "LSR 1610-0040 (d/sdM6.0 Std)",
+      "category": "splat",
+      "query_name": "LSR 1610-0040",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "NLTT 57956 (d/sdM7.0 Std)",
+      "category": "splat",
+      "query_name": "NLTT 57956",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "SSSPM 1013-1356 (sdM9.5 Std)",
+      "category": "splat",
+      "query_name": "SSSPM 1013-1356",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "SSSPM 1444-2019 (d/sdM9.0 Std)",
+      "category": "splat",
+      "query_name": "SSSPM 1444-2019",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "WISE J04592121+1540592 (sdL0.0 Std)",
+      "category": "splat",
+      "query_name": "WISE J04592121+1540592",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    },
+    {
+      "object": "Wolf 47 (M5.0 Std)",
+      "category": "splat",
+      "query_name": "Wolf 47",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null
+    }
+  ]
+}

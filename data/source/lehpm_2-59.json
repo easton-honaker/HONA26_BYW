@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "LEHPM 2-59",
+            "ra_deg": 73.0415,
+            "dec_deg": -22.7526,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg06.1485",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LEHPM 2-59"
+        },
+        {
+            "other_name": "LEHPM 2-59 (esdM8.5 Std)"
+        }
+    ]
+}

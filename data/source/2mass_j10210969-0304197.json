@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J10210969-0304197",
+            "ra_deg": 155.2903755,
+            "dec_deg": -3.072139,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Legg00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J10210969-0304197"
+        }
+    ]
+}

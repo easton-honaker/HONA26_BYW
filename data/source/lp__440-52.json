@@ -1,0 +1,25 @@
+{
+    "Sources": [
+        {
+            "source": "LP  440-52",
+            "ra_deg": 219.75129165,
+            "dec_deg": 18.66069444,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Lieb79",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LHS 377 (sdM7.0 Std)"
+        },
+        {
+            "other_name": "LP  440-52"
+        },
+        {
+            "other_name": "LP 440-52"
+        }
+    ]
+}

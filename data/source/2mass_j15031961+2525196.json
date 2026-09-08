@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J15031961+2525196",
+            "ra_deg": 225.831708,
+            "dec_deg": 25.422111,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg03.510",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J15031961+2525196"
+        },
+        {
+            "other_name": "2MASS J15031961+2525196 (T5.0 Std)"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J202130.08+152418.0",
+            "ra_deg": 305.3753633,
+            "dec_deg": 15.4050226,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Burg25",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2021+1524"
+        },
+        {
+            "other_name": "CWISE_J202130.08+152418.0"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "TWA 28",
+            "ra_deg": 165.54097,
+            "dec_deg": -34.509869,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Scho05",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "TWA 28"
+        }
+    ]
+}

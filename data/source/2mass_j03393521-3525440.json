@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J03393521-3525440",
+            "ra_deg": 54.896708,
+            "dec_deg": -35.428889,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Luyt79.2",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J03393521-3525440"
+        }
+    ]
+}

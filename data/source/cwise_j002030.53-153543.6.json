@@ -103,5 +103,30 @@
             "comments": "CatWISE2020",
             "reference": "Maro21"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L0.0",
+            "spectral_type_number": 10.0,
+            "spectral_type_uncertainty": 1.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "IRTF",
+            "instrument": "SPEX",
+            "mode": "spectroscopy",
+            "observation_date": "2023-06-26T00:00:00",
+            "comments": "EC,GR",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

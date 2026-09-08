@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J094352.22+335639.1",
+            "ra_deg": 145.9676104,
+            "dec_deg": 33.9442094,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Roth24",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0943+3356"
+        },
+        {
+            "other_name": "CWISE_J094352.22+335639.1"
+        }
+    ]
+}

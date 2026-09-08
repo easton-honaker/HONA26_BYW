@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J00192626+4614078",
+            "ra_deg": 4.8594167,
+            "dec_deg": 46.2355,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Cruz03",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J00192626+4614078"
+        },
+        {
+            "other_name": "2MASSI J0019262+461407 (M8.0beta Std)"
+        }
+    ]
+}

@@ -114,5 +114,30 @@
             "comments": "GaiaDR3",
             "reference": "Gaia23"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L5.0",
+            "spectral_type_number": 15.0,
+            "spectral_type_uncertainty": 1.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "IRTF",
+            "instrument": "SPEX",
+            "mode": "spectroscopy",
+            "observation_date": "2019-03-15T00:00:00",
+            "comments": "JF",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

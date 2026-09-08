@@ -79,5 +79,30 @@
             "comments": "unTimely (Adam)",
             "reference": "Meis23"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L7.0",
+            "spectral_type_number": 17.0,
+            "spectral_type_uncertainty": 2.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "Keck",
+            "instrument": "NIRES",
+            "mode": "spectroscopy",
+            "observation_date": "2023-11-03T00:00:00",
+            "comments": "AB,PK",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

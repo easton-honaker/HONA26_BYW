@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J06023045+3910592",
+            "ra_deg": 90.6268755,
+            "dec_deg": 39.183111,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Lepi02",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J06023045+3910592"
+        },
+        {
+            "other_name": "LSR 0602+3910 (L2.0beta Std)"
+        }
+    ]
+}

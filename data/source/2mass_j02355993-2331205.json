@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J02355993-2331205",
+            "ra_deg": 38.999709,
+            "dec_deg": -23.522361,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Gizi01",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J02355993-2331205"
+        }
+    ]
+}

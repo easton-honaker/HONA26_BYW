@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J141203.85+121609.9",
+            "ra_deg": 213.0165,
+            "dec_deg": 12.2694,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Maro15",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "ULAS J141203.85+121609.9"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SDSS J104842.81+011158.2",
+            "ra_deg": 162.1783755,
+            "dec_deg": 1.199444,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Hawl02",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SDSS J104842.81+011158.2"
+        }
+    ]
+}

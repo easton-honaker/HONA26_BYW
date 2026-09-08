@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J05012406-0010452",
+            "ra_deg": 75.35025,
+            "dec_deg": -0.17922222,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Reid08.1290",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J05012406-0010452"
+        },
+        {
+            "other_name": "2MASS J05012406-0010452 (L4.0gamma Std)"
+        }
+    ]
+}

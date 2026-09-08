@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J08304878+0128311",
+            "ra_deg": 127.70325,
+            "dec_deg": 1.475306,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Knap04",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J08304878+0128311"
+        }
+    ]
+}

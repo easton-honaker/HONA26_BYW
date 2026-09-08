@@ -1,0 +1,38 @@
+[
+    {
+        "parameter": "Roman_F106F129",
+        "description": "Synthetic Roman Space Telescope F106-F129 color"
+    },
+    {
+        "parameter": "Roman_F106F158",
+        "description": "Synthetic Roman Space Telescope F106-F158 color"
+    },
+    {
+        "parameter": "Roman_F106F213",
+        "description": "Synthetic Roman Space Telescope F106-F213 color"
+    },
+    {
+        "parameter": "Roman_F129F158",
+        "description": "Synthetic Roman Space Telescope F129-F158 color"
+    },
+    {
+        "parameter": "Roman_F129F213",
+        "description": "Synthetic Roman Space Telescope F129-F213 color"
+    },
+    {
+        "parameter": "Roman_F158F213",
+        "description": "Synthetic Roman Space Telescope F158-F213 color"
+    },
+    {
+        "parameter": "synth_2MASS_JH",
+        "description": "Synthetic 2MASS J-H color"
+    },
+    {
+        "parameter": "synth_2MASS_JK",
+        "description": "Synthetic 2MASS J-K color"
+    },
+    {
+        "parameter": "synth_2MASS_HK",
+        "description": "Synthetic 2MASS H-K color"
+    }
+]

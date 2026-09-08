@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "HIP 73786B",
+            "ra_deg": 226.2399,
+            "dec_deg": 5.6333,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Murr11",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "GJ576B (d/sdT5.5 Std)"
+        },
+        {
+            "other_name": "HIP 73786B"
+        }
+    ]
+}

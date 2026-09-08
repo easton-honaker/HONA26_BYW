@@ -1,0 +1,482 @@
+{
+  "resolved": [
+    {
+      "object": "2MASSI J0019262+461407 (M8.0beta Std)",
+      "category": "splat",
+      "status": "simbad_coord_match",
+      "matched_source": "2MASS J00192626+4614078",
+      "ra": 4.8594167,
+      "dec": 46.2355,
+      "reference": "Cruz03",
+      "simbad_main_id": "PM J00194+4614"
+    },
+    {
+      "object": "GJ576B (d/sdT5.5 Std)",
+      "category": "splat",
+      "status": "simbad_coord_match",
+      "matched_source": "HIP 73786B",
+      "ra": 226.2399,
+      "dec": 5.6333,
+      "reference": "Murr11",
+      "simbad_main_id": "BD+06  2986B"
+    },
+    {
+      "object": "LHS 2023 (esdM6.0 Std)",
+      "category": "splat",
+      "status": "simbad_coord_match",
+      "matched_source": "LP  258-28",
+      "ra": 127.7152028,
+      "dec": 36.2157805,
+      "reference": "Kess19",
+      "simbad_main_id": "LP  258-28"
+    },
+    {
+      "object": "NLTT 57956 (d/sdM7.0 Std)",
+      "category": "splat",
+      "status": "simbad_coord_match",
+      "matched_source": "2MASS J23470713+0219127",
+      "ra": 356.7799271,
+      "dec": 2.3202519,
+      "reference": "Schn16.112",
+      "simbad_main_id": "LP  643-62"
+    },
+    {
+      "object": "WISE J04592121+1540592 (sdL0.0 Std)",
+      "category": "splat",
+      "status": "simbad_coord_match",
+      "matched_source": "WISEA J045921.21+154059.2",
+      "ra": 74.8372,
+      "dec": 15.6847,
+      "reference": "Kirk14",
+      "simbad_main_id": "2MASS J04592088+1541054"
+    }
+  ],
+  "still_unresolved": [
+    {
+      "object": "2MASS J2059203+175223 (d/sdM5.0 Std)",
+      "category": "splat",
+      "query_name": "2MASS J2059203+175223",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "2MASSW J1207334-393254A (M8.0gamma Std)",
+      "category": "splat",
+      "query_name": "2MASSW J1207334-393254A",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "APMPM 0559-2903 (esdM7.0 Std)",
+      "category": "splat",
+      "query_name": "APMPM 0559-2903",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "APMPM 1523-0245 (sdM5.5 Std)",
+      "category": "splat",
+      "query_name": "APMPM 1523-0245",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "Gl424 (M1.0 Std)",
+      "category": "splat",
+      "query_name": "Gl424",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 170.0201102151292,
+      "simbad_dec": 65.84648594454832,
+      "simbad_main_id": "V* SZ UMa",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "Gl752A (M3.0 Std)",
+      "category": "splat",
+      "query_name": "Gl752A",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 289.23023570363335,
+      "simbad_dec": 5.1689001539355575,
+      "simbad_main_id": "HD 180617",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "Gliese 213 (M4.0 Std)",
+      "category": "splat",
+      "query_name": "Gliese 213",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 85.53861536337459,
+      "simbad_dec": 12.489334676545553,
+      "simbad_main_id": "Ross   47",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "Gliese 270 (M0.0 Std)",
+      "category": "splat",
+      "query_name": "Gliese 270",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 109.88031121842415,
+      "simbad_dec": 32.83009417607695,
+      "simbad_main_id": "BD+33  1505",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "Gliese 91 (M2.0 Std)",
+      "category": "splat",
+      "query_name": "Gliese 91",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 33.47343930271792,
+      "simbad_dec": -32.041242123346386,
+      "simbad_main_id": "CD-32   828",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "J0004-1336 (d/sdT2.0 Std)",
+      "category": "splat",
+      "query_name": "J0004-1336",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0013+0634 (sdT7.5 Std)",
+      "category": "splat",
+      "query_name": "J0013+0634",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0021+1552 (d/sdT4.0 Std)",
+      "category": "splat",
+      "query_name": "J0021+1552",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0301-2319 (d/sdT1.0 Std)",
+      "category": "splat",
+      "query_name": "J0301-2319",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0414-5854 (esdT6.0 Std)",
+      "category": "splat",
+      "query_name": "J0414-5854",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0532+8246 (esdL8.0 Std)",
+      "category": "splat",
+      "query_name": "J0532+8246",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0616-6407 (esdT0.0 Std)",
+      "category": "splat",
+      "query_name": "J0616-6407",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0623+0715 (sdT3.0 Std)",
+      "category": "splat",
+      "query_name": "J0623+0715",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0645-6646 (d/sdT0.0 Std)",
+      "category": "splat",
+      "query_name": "J0645-6646",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0833+0052 (d/sdT9.0 Std)",
+      "category": "splat",
+      "query_name": "J0833+0052",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0937+2931 (sdT6.0 Std)",
+      "category": "splat",
+      "query_name": "J0937+2931",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J0939-2448 (d/sdT8.0 Std)",
+      "category": "splat",
+      "query_name": "J0939-2448",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J1130-1158 (sdT5.5 Std)",
+      "category": "splat",
+      "query_name": "J1130-1158",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J1338-0229 (sdL9.0 Std)",
+      "category": "splat",
+      "query_name": "J1338-0229",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J1416+1348B (sdT7.0 Std)",
+      "category": "splat",
+      "query_name": "J1416+1348B",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J1524-2620 (sdT0.0 Std)",
+      "category": "splat",
+      "query_name": "J1524-2620",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J1553+6934 (sdT4.0 Std)",
+      "category": "splat",
+      "query_name": "J1553+6934",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J1810-1010 (esdT3.0 Std)",
+      "category": "splat",
+      "query_name": "J1810-1010",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J2013-0326 (d/sdT6.0 Std)",
+      "category": "splat",
+      "query_name": "J2013-0326",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J2021+1524 (d/sdL9.0 Std)",
+      "category": "splat",
+      "query_name": "J2021+1524",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J2112+3030 (d/sdT2.5 Std)",
+      "category": "splat",
+      "query_name": "J2112+3030",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "J2112-0529 (sdT1.0 Std)",
+      "category": "splat",
+      "query_name": "J2112-0529",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "LHS 1375 (M6.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 1375",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 34.12438080720667,
+      "simbad_dec": 13.586884429877777,
+      "simbad_main_id": "LP  469-206",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "LHS 3181 (sdM2.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 3181",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 245.06158994890038,
+      "simbad_dec": -1.2776862859397222,
+      "simbad_main_id": "LP  625-2",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "LHS 375 (esdM4.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 375",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 217.9093922351,
+      "simbad_dec": -25.425791284460562,
+      "simbad_main_id": "LP  857-48",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "LHS 407 (sdM5.0 Std)",
+      "category": "splat",
+      "query_name": "LHS 407",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 236.4175326454004,
+      "simbad_dec": -20.60463767865806,
+      "simbad_main_id": "LP  803-27",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "LHS6176B (d/sdT7.5 Std)",
+      "category": "splat",
+      "query_name": "LHS6176B",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "LP 589-7 (esdM5.0 Std)",
+      "category": "splat",
+      "query_name": "LP 589-7",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 29.366354869122496,
+      "simbad_dec": 1.2787868966219447,
+      "simbad_main_id": "LP  589-7",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "LSPM J0713+2151 (d/sdM4.0 Std)",
+      "category": "splat",
+      "query_name": "LSPM J0713+2151",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 108.31523154662918,
+      "simbad_dec": 21.85216601796361,
+      "simbad_main_id": "LSPM J0713+2151",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "LSPM J0949+1746 (sdM4.0 Std)",
+      "category": "splat",
+      "query_name": "LSPM J0949+1746",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 147.3222757899804,
+      "simbad_dec": 17.782186384883612,
+      "simbad_main_id": "LP  428-45",
+      "n_matches_after_simbad": 0
+    },
+    {
+      "object": "LSR 1610-0040 (d/sdM6.0 Std)",
+      "category": "splat",
+      "query_name": "LSR 1610-0040",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "SSSPM 1013-1356 (sdM9.5 Std)",
+      "category": "splat",
+      "query_name": "SSSPM 1013-1356",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "SSSPM 1444-2019 (d/sdM9.0 Std)",
+      "category": "splat",
+      "query_name": "SSSPM 1444-2019",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_error": "no SIMBAD match"
+    },
+    {
+      "object": "Wolf 47 (M5.0 Std)",
+      "category": "splat",
+      "query_name": "Wolf 47",
+      "n_matches": 0,
+      "fuzzy_n_matches": 0,
+      "fuzzy_matches": null,
+      "simbad_ra": 15.832645862740831,
+      "simbad_dec": 62.365510341287774,
+      "simbad_main_id": "Wolf   47",
+      "n_matches_after_simbad": 0
+    }
+  ]
+}

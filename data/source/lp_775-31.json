@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LP 775-31",
+            "ra_deg": 68.817083,
+            "dec_deg": -16.115833,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Luyt79.2",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LP 775-31"
+        }
+    ]
+}

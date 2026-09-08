@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "54 Psc B",
+            "ra_deg": 9.829614,
+            "dec_deg": 21.254559,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Mugr06",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "54 Psc"
+        },
+        {
+            "other_name": "54 Psc B"
+        }
+    ]
+}

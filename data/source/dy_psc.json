@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "DY Psc",
+            "ra_deg": 6.10475,
+            "dec_deg": -1.9712778,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Cruz02",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "DY Psc"
+        }
+    ]
+}

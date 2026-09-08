@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J05591914-1404488",
+            "ra_deg": 89.82975,
+            "dec_deg": -14.080222,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg00.1100",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J05591914-1404488"
+        }
+    ]
+}

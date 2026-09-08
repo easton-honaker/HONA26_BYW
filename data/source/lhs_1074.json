@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "LHS 1074",
+            "ra_deg": 6.4634,
+            "dec_deg": -7.8022,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Reid05",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LHS 1074"
+        },
+        {
+            "other_name": "LHS 1074 (sdM6.0 Std)"
+        }
+    ]
+}

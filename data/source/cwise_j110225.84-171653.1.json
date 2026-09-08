@@ -103,5 +103,30 @@
             "comments": "NSC DR2",
             "reference": "Nide21"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "M8.0",
+            "spectral_type_number": 8.0,
+            "spectral_type_uncertainty": 1.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "IRTF",
+            "instrument": "SPEX",
+            "mode": "spectroscopy",
+            "observation_date": "2024-05-02T00:00:00",
+            "comments": "AR,LG,GS",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

@@ -712,5 +712,40 @@
         "telescope": "Paranal",
         "description": null,
         "reference": null
+    },
+    {
+        "instrument": "TripleSpec",
+        "mode": "spectroscopy",
+        "telescope": "APO",
+        "description": null,
+        "reference": null
+    },
+    {
+        "instrument": "ARCoIRIS",
+        "mode": "spectroscopy",
+        "telescope": "CTIO",
+        "description": null,
+        "reference": null
+    },
+    {
+        "instrument": "SPEX",
+        "mode": "spectroscopy",
+        "telescope": "IRTF",
+        "description": null,
+        "reference": null
+    },
+    {
+        "instrument": "NIRES",
+        "mode": "spectroscopy",
+        "telescope": "Keck",
+        "description": null,
+        "reference": null
+    },
+    {
+        "instrument": "FIRE",
+        "mode": "spectroscopy",
+        "telescope": "Magellan",
+        "description": null,
+        "reference": null
     }
 ]

@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASSI J0335020+234235",
+            "ra_deg": 53.7587,
+            "dec_deg": 23.7098,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Gizi00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J03350208+2342356 (M7.0gamma Std)"
+        },
+        {
+            "other_name": "2MASSI J0335020+234235"
+        }
+    ]
+}

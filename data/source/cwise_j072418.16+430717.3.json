@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J072418.16+430717.3",
+            "ra_deg": 111.0756987,
+            "dec_deg": 43.1214909,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Kirk24",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0724+4307"
+        },
+        {
+            "other_name": "CWISE_J072418.16+430717.3"
+        }
+    ]
+}

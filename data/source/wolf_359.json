@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "Wolf 359",
+            "ra_deg": 164.12027,
+            "dec_deg": 7.014658,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Gicl59",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "Wolf 359"
+        }
+    ]
+}

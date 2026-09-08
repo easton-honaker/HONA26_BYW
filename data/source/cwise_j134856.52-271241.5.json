@@ -103,5 +103,30 @@
             "comments": "unTimely (Adam)",
             "reference": "Meis23"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L6.0gamma",
+            "spectral_type_number": 16.0,
+            "spectral_type_uncertainty": 2.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "IRTF",
+            "instrument": "SPEX",
+            "mode": "spectroscopy",
+            "observation_date": "2022-02-24T00:00:00",
+            "comments": "JF,LH",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

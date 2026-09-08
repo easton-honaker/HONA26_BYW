@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "BRB 21",
+            "ra_deg": 58.5426,
+            "dec_deg": 23.6943,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Biha10",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "BRB 21"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J135058.86+081506.8",
+            "ra_deg": 207.7457,
+            "dec_deg": 8.2523,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Lodi10",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "ULAS J135058.86+081506.8"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SDSS J16585026+1820006",
+            "ra_deg": 254.709737,
+            "dec_deg": 18.333275,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "West08",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SDSS J16585026+1820006"
+        }
+    ]
+}

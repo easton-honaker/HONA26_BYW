@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SDSSp J033035.13-002534.5",
+            "ra_deg": 52.646294,
+            "dec_deg": -0.426287,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Fan_00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SDSSp J033035.13-002534.5"
+        }
+    ]
+}

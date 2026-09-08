@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "Ruiz 207-61",
+            "ra_deg": 106.97221,
+            "dec_deg": -49.015944,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Ruiz91",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "Ruiz 207-61"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J11122567+3548131",
+            "ra_deg": 168.106959,
+            "dec_deg": 35.803639,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J11122567+3548131"
+        }
+    ]
+}

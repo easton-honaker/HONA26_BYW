@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "APMPM J2354-3316C",
+            "ra_deg": 358.5387,
+            "dec_deg": -33.274063,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Poko04",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "APMPM J2354-3316C"
+        }
+    ]
+}

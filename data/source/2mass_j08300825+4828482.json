@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J08300825+4828482",
+            "ra_deg": 127.5343755,
+            "dec_deg": 48.480056,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Geba02",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J08300825+4828482"
+        }
+    ]
+}

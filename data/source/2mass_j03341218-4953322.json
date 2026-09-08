@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J03341218-4953322",
+            "ra_deg": 53.537667,
+            "dec_deg": -49.893944,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Poko04",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J03341218-4953322"
+        }
+    ]
+}

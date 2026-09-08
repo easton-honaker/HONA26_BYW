@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J00325584-4405058",
+            "ra_deg": 8.2326667,
+            "dec_deg": -44.084944,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Eros99",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J00325584-4405058"
+        }
+    ]
+}

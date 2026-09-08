@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J16241436+0029158",
+            "ra_deg": 246.0598335,
+            "dec_deg": 0.487722,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Stra99",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J16241436+0029158"
+        },
+        {
+            "other_name": "SDSSp J162414.37+002915.6 (T6.0 Std)"
+        }
+    ]
+}

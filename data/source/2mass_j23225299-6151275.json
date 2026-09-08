@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J23225299-6151275",
+            "ra_deg": 350.72079,
+            "dec_deg": -61.857639,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Reid08.1290",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J23225299-6151275"
+        }
+    ]
+}

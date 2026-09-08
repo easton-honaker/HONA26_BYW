@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J01262109+1428057",
+            "ra_deg": 21.5878755,
+            "dec_deg": 14.46825,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Metc08",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J01262109+1428057"
+        }
+    ]
+}

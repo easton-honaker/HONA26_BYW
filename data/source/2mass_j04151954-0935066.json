@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J04151954-0935066",
+            "ra_deg": 63.831417,
+            "dec_deg": -9.585167,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg02.421",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J04151954-0935066"
+        },
+        {
+            "other_name": "2MASSI J0415195-093506 (T8.0 Std)"
+        }
+    ]
+}

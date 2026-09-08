@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J002231.24-065201.0",
+            "ra_deg": 5.6302029,
+            "dec_deg": -6.8669649,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Best20",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0022-0652"
+        },
+        {
+            "other_name": "CWISE_J002231.24-065201.0"
+        }
+    ]
+}

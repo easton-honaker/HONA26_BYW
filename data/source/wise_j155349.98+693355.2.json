@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "WISE J155349.98+693355.2",
+            "ra_deg": 238.458286,
+            "dec_deg": 69.56534,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Meis21",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "WISE J155349.98+693355.2"
+        }
+    ]
+}

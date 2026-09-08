@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "SIPS J0050-1538",
+            "ra_deg": 12.601667,
+            "dec_deg": -15.638333,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Deac05",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SIPS J0050-1538"
+        }
+    ]
+}

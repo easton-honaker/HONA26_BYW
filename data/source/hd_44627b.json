@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "HD 44627B",
+            "ra_deg": 94.8039,
+            "dec_deg": -58.0542,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Chau05",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "HD 44627B"
+        }
+    ]
+}

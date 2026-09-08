@@ -935,6 +935,11 @@ tables:
       datatype: double
       description: Lower uncertainty of the parameter value
       ivoa:ucd: stat.error;meta.modelled
+    - name: syntherr
+      "@id": "#ModeledParameters.syntherr"
+      datatype: double
+      description: Uniform synthetic-color uncertainty, shared across all synthetic colors for a given source
+      ivoa:ucd: stat.error;meta.modelled
     - name: unit
       "@id": "#ModeledParameters.unit"
       datatype: string

@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J12545393-0122474",
+            "ra_deg": 193.724709,
+            "dec_deg": -1.379833,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Legg00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J12545393-0122474"
+        },
+        {
+            "other_name": "SDSSp J125453.90-012247.4 (T2.0 Std)"
+        }
+    ]
+}

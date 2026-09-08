@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J12074717+0244249",
+            "ra_deg": 181.946541,
+            "dec_deg": 2.74025,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Hawl02",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J12074717+0244249"
+        },
+        {
+            "other_name": "SDSS J120747.17+024424.8 (T0.0 Std)"
+        }
+    ]
+}

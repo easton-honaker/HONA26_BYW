@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J215018.64-752053.9",
+            "ra_deg": 327.5776984,
+            "dec_deg": -75.3483061,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Fahe20",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2150-7520"
+        },
+        {
+            "other_name": "CWISE_J215018.64-752053.9"
+        }
+    ]
+}

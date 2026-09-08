@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J07290002-3954043",
+            "ra_deg": 112.2500835,
+            "dec_deg": -39.901222,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Loop07.1162",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J07290002-3954043"
+        }
+    ]
+}

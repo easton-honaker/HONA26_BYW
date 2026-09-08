@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J12281523-1547342",
+            "ra_deg": 187.063458,
+            "dec_deg": -15.792833,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Delf97",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J12281523-1547342"
+        }
+    ]
+}

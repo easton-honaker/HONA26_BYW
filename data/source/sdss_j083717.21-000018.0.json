@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "SDSS J083717.21-000018.0",
+            "ra_deg": 129.3215835,
+            "dec_deg": -0.004972,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Legg00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "SDSS J083717.21-000018.0"
+        },
+        {
+            "other_name": "SDSSp J083717.22-000018.3 (T1.0 Std)"
+        }
+    ]
+}

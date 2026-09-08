@@ -103,5 +103,30 @@
             "comments": "VIKING (Adam)",
             "reference": "Edge13"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "T5.0",
+            "spectral_type_number": 25.0,
+            "spectral_type_uncertainty": 1.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "Keck",
+            "instrument": "NIRES",
+            "mode": "spectroscopy",
+            "observation_date": "2020-07-07T00:00:00",
+            "comments": "AB,CT,RG",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

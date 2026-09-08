@@ -1,0 +1,716 @@
+[
+  {
+    "reference": "Alle06",
+    "bibcode": "2006ApJ...644..364A",
+    "doi": "10.1086/503355",
+    "description": "Young, Low-Mass Brown Dwarfs with Mid-Infrared Excesses"
+  },
+  {
+    "reference": "Arti10",
+    "bibcode": "2010ApJ...718L..38A",
+    "doi": "10.1088/2041-8205/718/1/L38",
+    "description": "DENIS J081730.0-615520: An Overlooked Mid-T Dwarf in the Solar Neighborhood"
+  },
+  {
+    "reference": "Bard14",
+    "bibcode": "2014ApJ...794..143B",
+    "doi": "10.1088/0004-637X/794/2/143",
+    "description": "SpeX Spectroscopy of Unresolved Very Low Mass Binaries. II. Identification of 14 Candidate Binaries with Late-M/Early-L and T Dwarf Components"
+  },
+  {
+    "reference": "Beck88",
+    "bibcode": "1988Natur.336..656B",
+    "doi": "10.1038/336656a0",
+    "description": "A low-temperature companion to a white dwarf star (GD 165B Discovery)"
+  },
+  {
+    "reference": "Biha10",
+    "bibcode": "2010A&A...519A..93B",
+    "doi": "10.1051/0004-6361/200913676",
+    "description": "Near-infrared low-resolution spectroscopy of Pleiades L-type brown dwarfs"
+  },
+  {
+    "reference": "Bouy03",
+    "bibcode": "2003AJ....126.1526B",
+    "doi": "10.1086/377343",
+    "description": "Multiplicity of Nearby Free-Floating Ultracool Dwarfs: A Hubble Space Telescope WFPC2 Search for Companions"
+  },
+  {
+    "reference": "Burg00.1100",
+    "bibcode": "2000AJ....120.1100B",
+    "doi": "10.1086/301475",
+    "description": "Discovery of a Bright Field Methane (T-Type) Brown Dwarf by 2MASS"
+  },
+  {
+    "reference": "Burg00.57",
+    "bibcode": "2000ApJ...531L..57B",
+    "doi": "10.1086/312522",
+    "description": "Discovery of a brown dwarf companion to Gliese 570ABC: a 2MASS T dwarf significantly cooler than Gliese 229B"
+  },
+  {
+    "reference": "Burg02.421",
+    "bibcode": "2002ApJ...564..421B",
+    "doi": "10.1086/324033",
+    "description": "The spectra of T dwarfs. I. Near-infrared data and spectral classification"
+  },
+  {
+    "reference": "Burg03.1186",
+    "bibcode": "2003ApJ...592.1186B",
+    "doi": "10.1086/375813",
+    "description": "The First Substellar Subdwarf? Discovery of a Metal-poor L Dwarf with Halo Kinematics"
+  },
+  {
+    "reference": "Burg03.2487",
+    "bibcode": "2003AJ....126.2487B",
+    "doi": "10.1086/378608",
+    "description": "The 2MASS Wide-Field T Dwarf Search. II. Discovery of Three T Dwarfs in the Southern Hemisphere"
+  },
+  {
+    "reference": "Burg03.510",
+    "bibcode": "2003ApJ...594..510B",
+    "doi": "10.1086/376756",
+    "description": "The spectra of T dwarfs. II. Red optical data"
+  },
+  {
+    "reference": "Burg04.2856",
+    "bibcode": "2004AJ....127.2856B",
+    "doi": "10.1086/383549",
+    "description": "The 2MASS Wide-Field T Dwarf Search. III. Seven New T Dwarfs and Other Cool Dwarf Discoveries"
+  },
+  {
+    "reference": "Burg04.73",
+    "bibcode": "2004ApJ...614L..73B",
+    "doi": "10.1086/425418",
+    "description": "Discovery of a Second L Subdwarf in the Two Micron All Sky Survey"
+  },
+  {
+    "reference": "Burg06.1485",
+    "bibcode": "2006ApJ...645.1485B",
+    "doi": "10.1086/504375",
+    "description": "Discovery of the Coolest Extreme Subdwarf"
+  },
+  {
+    "reference": "Burg10.1142",
+    "bibcode": "2010ApJ...710.1142B",
+    "doi": "10.1088/0004-637X/710/2/1142",
+    "description": "SpeX Spectroscopy of Unresolved Very Low Mass Binaries. I. Identification of 17 Candidate Binaries Straddling the L Dwarf/T Dwarf Transition"
+  },
+  {
+    "reference": "Burg99",
+    "bibcode": "1999ApJ...522L..65B",
+    "doi": "10.1086/312221",
+    "description": "Discovery of four field methane (T-type) dwarfs with the Two Micron All-Sky Survey"
+  },
+  {
+    "reference": "Burn10.1952",
+    "bibcode": "2010MNRAS.404.1952B",
+    "doi": "10.1111/j.1365-2966.2010.16411.x",
+    "description": "The discovery of a very cool binary system"
+  },
+  {
+    "reference": "Burn14",
+    "bibcode": "2014MNRAS.440..359B",
+    "doi": "10.1093/mnras/stu184",
+    "description": "The discovery of a T6.5 subdwarf"
+  },
+  {
+    "reference": "Chau05",
+    "bibcode": "2005A&A...438L..29C",
+    "doi": "10.1051/0004-6361:200500111",
+    "description": "A companion to AB Pic at the planet/brown dwarf boundary"
+  },
+  {
+    "reference": "Chiu06",
+    "bibcode": "2006AJ....131.2722C",
+    "doi": "10.1086/501431",
+    "description": "Seventy-One New L and T Dwarfs from the Sloan Digital Sky Survey"
+  },
+  {
+    "reference": "Cruz02",
+    "bibcode": "2002AJ....123.2828C",
+    "doi": "10.1086/339973",
+    "description": "Meeting the Cool Neighbors. III. Spectroscopy of Northern NLTT Stars"
+  },
+  {
+    "reference": "Cruz03",
+    "bibcode": "2003AJ....126.2421C",
+    "doi": "10.1086/378607",
+    "description": "Meeting the Cool Neighbors. V. A 2MASS-Selected Sample of Ultracool Dwarfs"
+  },
+  {
+    "reference": "Cruz04",
+    "bibcode": "2004ApJ...604L..61C",
+    "doi": "10.1086/383415",
+    "description": "2MASS J05185995-2828372: Discovery of an Unresolved L/T Binary"
+  },
+  {
+    "reference": "Cruz07",
+    "bibcode": "2007AJ....133..439C",
+    "doi": "10.1086/510132",
+    "description": "Meeting the Cool Neighbors. IX. The Luminosity Function of M7-L8 Ultracool Dwarfs in the Field"
+  },
+  {
+    "reference": "Cruz18",
+    "bibcode": "2018AJ....155...34C",
+    "doi": "10.3847/1538-3881/aa9d8a",
+    "description": "Meeting the Cool Neighbors XII: An Optically-Anchored Analysis of the Near-Infrared Spectra of L Dwarfs."
+  },
+  {
+    "reference": "Cush09",
+    "bibcode": "2009ApJ...696..986C",
+    "doi": "10.1088/0004-637X/696/1/986",
+    "description": "2MASS J06164006-6407194: The First Outer Halo L Subdwarf"
+  },
+  {
+    "reference": "Dahn02",
+    "bibcode": "2002AJ....124.1170D",
+    "doi": "10.1086/341646",
+    "description": "Astrometry and Photometry for Cool Dwarfs and Brown Dwarfs"
+  },
+  {
+    "reference": "Deac05",
+    "bibcode": "2005AJ....129..409D",
+    "doi": "10.1086/426330",
+    "description": "The Solar Neighborhood. XI. The Trigonometric Parallax of SCR 1845-6357"
+  },
+  {
+    "reference": "Delf97",
+    "bibcode": "1997A&A...327L..25D",
+    "doi": null,
+    "description": "Field brown dwarfs found by DENIS"
+  },
+  {
+    "reference": "Elli05",
+    "bibcode": "2005AJ....130.2347E",
+    "doi": "10.1086/491790",
+    "description": "The 2MASS Wide-Field T Dwarf Search. V. Discovery of a T Dwarf via Methane Imaging"
+  },
+  {
+    "reference": "Eros99",
+    "bibcode": "1999A&A...351L...5E",
+    "doi": null,
+    "description": "EROS 2 proper motion survey: a field brown dwarf, and an L dwarf companion to LHS 102"
+  },
+  {
+    "reference": "Fahe09",
+    "bibcode": "2009AJ....137....1F",
+    "doi": "10.1088/0004-6256/137/1/1",
+    "description": "The Brown Dwarf Kinematics Project I. Proper Motions and Tangential Velocities for a Large Sample of Late-Type M, L, and T Dwarfs"
+  },
+  {
+    "reference": "Fahe16",
+    "bibcode": "2016ApJS..225...10F",
+    "doi": "10.3847/0067-0049/225/1/10",
+    "description": "Population Properties of Brown Dwarf Analogs to Exoplanets"
+  },
+  {
+    "reference": "Fan_00",
+    "bibcode": "2000AJ....119..928F",
+    "doi": "10.1086/301224",
+    "description": "L Dwarfs Found in Sloan Digital Sky Survey Commissioning Imaging Data"
+  },
+  {
+    "reference": "Gagn14.17",
+    "bibcode": "2014ApJ...792L..17G",
+    "doi": "10.1088/2041-8205/792/1/L17",
+    "description": "SIMP J2154-1055: A New Low-gravity L4beta Brown Dwarf Candidate Member of the Argus Association"
+  },
+  {
+    "reference": "Gagn15.33",
+    "bibcode": "2015ApJS..219...33G",
+    "doi": "10.1088/0067-0049/219/2/33",
+    "description": "BANYAN. VII. A New Population of Young Substellar Candidate Members of Nearby Moving Groups from the BASS Survey"
+  },
+  {
+    "reference": "Gauz15",
+    "bibcode": "2015ApJ...804...96G",
+    "doi": "10.1088/0004-637X/804/2/96",
+    "description": "Discovery of a Young Planetary Mass Companion to the Nearby M Dwarf VHS J125601.92-125723.9"
+  },
+  {
+    "reference": "Geba02",
+    "bibcode": "2002ApJ...564..466G",
+    "doi": "10.1086/324078",
+    "description": "Toward Spectral Classification of L and T Dwarfs: Infrared and Optical Spectroscopy and Analysis"
+  },
+  {
+    "reference": "Gicl59",
+    "bibcode": "1959LowOB...4..136G",
+    "doi": null,
+    "description": "Lowell proper motions II : proper motion survey of the Northern Hemisphere with the 13-inch photographic telescope of the Lowell Observatory"
+  },
+  {
+    "reference": "Gicl61",
+    "bibcode": "1961LowOB...5...61G ",
+    "doi": null,
+    "description": "Lowell proper motions III : proper motion survey of the Northern Hemisphere with the 13-inch photographic telescope of the Lowell Observatory"
+  },
+  {
+    "reference": "Gizi00",
+    "bibcode": "2000AJ....120.1085G",
+    "doi": "10.1086/301456",
+    "description": "New Neighbors from 2MASS: Activity and Kinematics at the Bottom of the Main Sequence"
+  },
+  {
+    "reference": "Gizi01",
+    "bibcode": "2001AJ....121.2185G",
+    "doi": "10.1086/319937",
+    "description": "A 2MASS L Dwarf Companion to the Nearby K Dwarf GJ 1048"
+  },
+  {
+    "reference": "Gizi02.484",
+    "bibcode": "2002ApJ...575..484G",
+    "doi": "10.1086/341259",
+    "description": "Brown Dwarfs and the TW Hydrae Association"
+  },
+  {
+    "reference": "Gizi03",
+    "bibcode": "2003AJ....125.3302G",
+    "doi": "10.1086/374991",
+    "description": "Hubble Space Telescope Observations of Binary Very Low Mass Stars and Brown Dwarfs"
+  },
+  {
+    "reference": "Gizi12",
+    "bibcode": "2012AJ....144...94G",
+    "doi": "10.1088/0004-6256/144/4/94",
+    "description": "Discovery of an Unusually Red L-type Brown Dwarf"
+  },
+  {
+    "reference": "Grec19",
+    "bibcode": "2019AJ....158..182G",
+    "doi": "10.3847/1538-3881/ab3ebe",
+    "description": "Spectroscopic Follow-up of Discoveries from the NEOWISE Proper Motion Survey"
+  },
+  {
+    "reference": "Hawl02",
+    "bibcode": "2002AJ....123.3409H",
+    "doi": "10.1086/340697",
+    "description": "Characterization of M, L, and T Dwarfs in the Sloan Digital Sky Survey"
+  },
+  {
+    "reference": "Irwi91",
+    "bibcode": "1991MNRAS.252P..61I",
+    "doi": "10.1093/mnras/252.1.61P",
+    "description": "A star of exceedingly low luminosity"
+  },
+  {
+    "reference": "Kell15",
+    "bibcode": "2015AJ....150..182K",
+    "doi": "10.1088/0004-6256/150/6/182",
+    "description": "A Targeted Search for Peculiarly Red L and T Dwarfs in SDSS, 2MASS, and WISE: Discovery of a Possible L7 Member of the TW Hydrae Association"
+  },
+  {
+    "reference": "Kend03",
+    "bibcode": "2003A&A...403..929K",
+    "doi": "10.1051/0004-6361:20030218",
+    "description": "Serendipitous discovery of seven new southern L-dwarfs"
+  },
+  {
+    "reference": "Kend04",
+    "bibcode": "2004A&A...416L..17K",
+    "doi": "10.1051/0004-6361:20040046",
+    "description": "Discovery of very nearby ultracool dwarfs from DENIS"
+  },
+  {
+    "reference": "Kend07",
+    "bibcode": "2007MNRAS.374..445K",
+    "doi": "10.1111/j.1365-2966.2006.11026.x",
+    "description": "New nearby, bright southern ultracool dwarfs"
+  },
+  {
+    "reference": "Kess19",
+    "bibcode": "2019AJ....157...63K",
+    "doi": "10.3847/1538-3881/aae982",
+    "description": "Radii of 88 M Subdwarfs and Updated Radius Relations for Low-metallicity M-dwarf Stars"
+  },
+  {
+    "reference": "Kirk00",
+    "bibcode": "2000AJ....120..447K",
+    "doi": "10.1086/301427",
+    "description": "67 Additional L Dwarfs Discovered by the Two Micron All Sky Survey"
+  },
+  {
+    "reference": "Kirk06",
+    "bibcode": "2006ApJ...639.1120K",
+    "doi": "10.1086/499622",
+    "description": "Discovery of a Very Young Field L Dwarf, 2MASS J01415823-4633574"
+  },
+  {
+    "reference": "Kirk08",
+    "bibcode": "2008ApJ...689.1295K",
+    "doi": "10.1086/592768",
+    "description": "A Sample of Very Young Field L Dwarfs and Implications for the Brown Dwarf ``Lithium Test'' at Early Ages"
+  },
+  {
+    "reference": "Kirk10",
+    "bibcode": "2010ApJS..190..100K",
+    "doi": "10.1088/0067-0049/190/1/100",
+    "description": "Discoveries from a Near-infrared Proper Motion Survey Using Multi-epoch Two Micron All-Sky Survey Data"
+  },
+  {
+    "reference": "Kirk14",
+    "bibcode": "2014ApJ...783..122K",
+    "doi": "10.1088/0004-637X/783/2/122",
+    "description": "The AllWISE Motion Survey and the Quest for Cold Subdwarfs"
+  },
+  {
+    "reference": "Kirk16",
+    "bibcode": "2016ApJS..224...36K",
+    "doi": "10.3847/0067-0049/224/2/36",
+    "description": "The AllWISE Motion Survey, Part 2"
+  },
+  {
+    "reference": "Kirk97.311",
+    "bibcode": "1997ApJ...476..311K",
+    "doi": "10.1086/303613",
+    "description": "The Coolest Isolated M Dwarf and Other 2MASS Discoveries"
+  },
+  {
+    "reference": "Kirk99.802",
+    "bibcode": "1999ApJ...519..802K",
+    "doi": "10.1086/307414",
+    "description": "Dwarfs Cooler than ``M'': The Definition of Spectral Type L Using Discoveries from the 2 Micron All-Sky Survey (2MASS)"
+  },
+  {
+    "reference": "Knap04",
+    "bibcode": "2004AJ....127.3553K",
+    "doi": "10.1086/420707",
+    "description": "Near-Infrared Photometry and Spectroscopy of L and T Dwarfs: The Effects of Temperature, Clouds, and Gravity"
+  },
+  {
+    "reference": "Legg00",
+    "bibcode": "2000ApJ...536L..35L",
+    "doi": "10.1086/312728",
+    "description": "The Missing Link: Early Methane (``T'') Dwarfs in the Sloan Digital Sky Survey"
+  },
+  {
+    "reference": "Lepi02",
+    "bibcode": "2002AJ....124.1190L",
+    "doi": "10.1086/341783",
+    "description": "New High Proper Motion Stars from the Digitized Sky Survey. I. Northern Stars with 0.5\" yr-1<\u03bc<2.0\" yr-1 at Low Galactic Latitudes"
+  },
+  {
+    "reference": "Lepi02.47",
+    "bibcode": "2002ApJ...581L..47L",
+    "doi": "10.1086/345943",
+    "description": "Discovery of an M8.5 Dwarf with Proper Motion \u03bc = 2.38\" per Year"
+  },
+  {
+    "reference": "Lieb03",
+    "bibcode": "2003AJ....125..343L",
+    "doi": "10.1086/345514",
+    "description": "A Flaring L5 Dwarf: The Nature of Ha Emission in Very Low Mass (Sub)Stellar Objects"
+  },
+  {
+    "reference": "Lieb06",
+    "bibcode": "2006PASP..118..659L",
+    "doi": "10.1086/503333",
+    "description": "RI photometry of 2MASS-selected late M and L dwarfs"
+  },
+  {
+    "reference": "Lieb79",
+    "bibcode": "1979ApJ...233..226L",
+    "doi": "10.1086/157384",
+    "description": "New results from a survey of faint proper-motion stars: a probable deficiency of very low luminosity degenerates"
+  },
+  {
+    "reference": "Lodi02",
+    "bibcode": "2002A&A...389L..20L",
+    "doi": "10.1051/0004-6361:20020698",
+    "description": "Discovery of three nearby L dwarfs in the Southern Sky"
+  },
+  {
+    "reference": "Lodi08",
+    "bibcode": "2008MNRAS.383.1385L",
+    "doi": "10.1111/j.1365-2966.2007.12676.x",
+    "description": "Near-infrared cross-dispersed spectroscopy of brown dwarf candidates in the UpperSco association"
+  },
+  {
+    "reference": "Lodi10",
+    "bibcode": "2010ApJ...708L.107L",
+    "doi": "10.1088/2041-8205/708/2/L107",
+    "description": "GTC/OSIRIS Spectroscopic Identification of a Faint L Subdwarf in the UKIRT Infrared Deep Sky Survey"
+  },
+  {
+    "reference": "Lodi12.105",
+    "bibcode": "2012A&A...542A.105L",
+    "doi": "10.1051/0004-6361/201118717",
+    "description": "New ultracool subdwarfs identified in large-scale surveys using Virtual Observatory tools. I. UKIDSS LAS DR5 vs. SDSS DR7"
+  },
+  {
+    "reference": "Loop07.1162",
+    "bibcode": "2007AJ....134.1162L",
+    "doi": "10.1086/520645",
+    "description": "Discovery of 11 New T Dwarfs in the Two Micron All Sky Survey, Including a Possible L/T Transition Binary"
+  },
+  {
+    "reference": "Loop08.528",
+    "bibcode": "2008ApJ...686..528L",
+    "doi": "10.1086/591025",
+    "description": "Discovery of Two Nearby Peculiar L Dwarfs from the 2MASS Proper-Motion Survey: Young or Metal-Rich?"
+  },
+  {
+    "reference": "Luca10",
+    "bibcode": "2010MNRAS.408L..56L",
+    "doi": "10.1111/j.1745-3933.2010.00927.x",
+    "description": "The discovery of a very cool, very nearby brown dwarf in the Galactic plane"
+  },
+  {
+    "reference": "Luhm07.570",
+    "bibcode": "2007ApJ...654..570L",
+    "doi": "10.1086/509073",
+    "description": "Discovery of Two T Dwarf Companions with the Spitzer Space Telescope"
+  },
+  {
+    "reference": "Luyt79.2",
+    "bibcode": "1979nlcs.book.....L",
+    "doi": null,
+    "description": "New Luyten Two-Tenths Catalog"
+  },
+  {
+    "reference": "Luyt79.5",
+    "bibcode": "1979lccs.book.....L",
+    "doi": null,
+    "description": "Luyten Half-Second Catalog"
+  },
+  {
+    "reference": "Mace13.36",
+    "bibcode": "2013ApJ...777...36M",
+    "doi": "10.1088/0004-637X/777/1/36",
+    "description": "The Exemplar T8 Subdwarf Companion of Wolf 1130"
+  },
+  {
+    "reference": "Maro15",
+    "bibcode": "2015MNRAS.449.3651M",
+    "doi": "10.1093/mnras/stv530",
+    "description": "A large spectroscopic sample of L and T dwarfs from UKIDSS LAS: peculiar objects, binaries, and space density"
+  },
+  {
+    "reference": "Mart99.107",
+    "bibcode": "1999AJ....118.2466M",
+    "doi": "10.1086/301107",
+    "description": "Spectroscopic Classification of Late-M and L Field Dwarfs"
+  },
+  {
+    "reference": "Meis21",
+    "bibcode": "2021ApJ...915..120M",
+    "doi": "10.3847/1538-4357/ac013c",
+    "description": "New Candidate Extreme T Subdwarfs from the Backyard Worlds: Planet 9 Citizen Science Project"
+  },
+  {
+    "reference": "Metc08",
+    "bibcode": "2008ApJ...676.1281M",
+    "doi": "10.1086/524721",
+    "description": "A Cross-Match of 2MASS and SDSS: Newly Found L and T Dwarfs and an Estimate of the Space Density of T Dwarfs"
+  },
+  {
+    "reference": "Mugr06",
+    "bibcode": "2006MNRAS.373L..31M",
+    "doi": "10.1111/j.1745-3933.2006.00237.x",
+    "description": "HD 3651B: the first directly imaged brown dwarf companion of an exoplanet host star"
+  },
+  {
+    "reference": "Murr11",
+    "bibcode": "2011MNRAS.414..575M",
+    "doi": "10.1111/j.1365-2966.2011.18424.x",
+    "description": "Blue not brown: UKIRT Infrared Deep Sky Survey T dwarfs with suppressed K-band flux"
+  },
+  {
+    "reference": "Naka95",
+    "bibcode": "1995Natur.378..463N",
+    "doi": "10.1038/378463a0",
+    "description": "Discovery of a cool brown dwarf"
+  },
+  {
+    "reference": "Naud14",
+    "bibcode": "2014ApJ...787....5N",
+    "doi": "10.1088/0004-637X/787/1/5",
+    "description": "Discovery of a Wide Planetary-mass Companion to the Young M3 Star GU Psc"
+  },
+  {
+    "reference": "Phan03",
+    "bibcode": "2003A&A...401..959P",
+    "doi": "10.1051/0004-6361:20030188",
+    "description": "New neighbours. V. 35 DENIS late-M dwarfs between 10 and 30 parsecs"
+  },
+  {
+    "reference": "Phan08",
+    "bibcode": "2008MNRAS.383..831P",
+    "doi": "10.1111/j.1365-2966.2007.12564.x",
+    "description": "Discovery of new nearby L and late-M dwarfs at low Galactic latitude from the DENIS data base"
+  },
+  {
+    "reference": "Poko04",
+    "bibcode": "2004A&A...421..763P",
+    "doi": "10.1051/0004-6361:20047009",
+    "description": "The Liverpool-Edinburgh high proper motion catalogue"
+  },
+  {
+    "reference": "Prob83",
+    "bibcode": "1983ApJ...274..245P",
+    "doi": "10.1086/161442",
+    "description": "LHS 2924: A uniquely cool low-luminosity star with a peculiar energy distribution"
+  },
+  {
+    "reference": "Rebo98",
+    "bibcode": "1998Sci...282.1309R",
+    "doi": "10.1126/science.282.5392.1309",
+    "description": "Discovery of a Low-Mass Brown Dwarf Companion of the Young Nearby Star G 196-3"
+  },
+  {
+    "reference": "Reid00",
+    "bibcode": "2000AJ....119..369R",
+    "doi": "10.1086/301177",
+    "description": "Four Nearby L Dwarfs"
+  },
+  {
+    "reference": "Reid05",
+    "bibcode": "2005PASP..117..676R",
+    "doi": "10.1086/430462",
+    "description": "Probing the LHS Catalog. II. Faint Proper-Motion Stars"
+  },
+  {
+    "reference": "Reid08.1290",
+    "bibcode": "2008AJ....136.1290R",
+    "doi": "10.1088/0004-6256/136/3/1290",
+    "description": "Meeting the Cool Neighbors. X. Ultracool Dwarfs from the 2MASS All-Sky Data Release"
+  },
+  {
+    "reference": "Reid87",
+    "bibcode": "1987MNRAS.225..873R",
+    "doi": "10.1093/mnras/225.4.873",
+    "description": "The stellar mass function at low luminosities"
+  },
+  {
+    "reference": "Roth",
+    "bibcode": "",
+    "doi": "",
+    "description": "Rothermich in prep."
+  },
+  {
+    "reference": "Ruiz91",
+    "bibcode": "1991ApJ...367L..59R",
+    "doi": "10.1086/185931",
+    "description": "ESO 207-61: A Brown Dwarf Candidate in the Hyades Moving Grou"
+  },
+  {
+    "reference": "Ruiz97",
+    "bibcode": "1997ApJ...491L.107R",
+    "doi": "10.1086/311070",
+    "description": "Kelu-1 : A Free-floating Brown Dwarf in the Solar Neighborhood"
+  },
+  {
+    "reference": "Schm10.1808",
+    "bibcode": "2010AJ....139.1808S",
+    "doi": "10.1088/0004-6256/139/5/1808",
+    "description": "Colors and Kinematics of L Dwarfs From the Sloan Digital Sky Survey"
+  },
+  {
+    "reference": "Schn16.112",
+    "bibcode": "2016ApJ...817..112S",
+    "doi": "10.3847/0004-637X/817/2/112",
+    "description": "A Proper Motion Survey Using the First Sky Pass of NEOWISE-reactivation Data"
+  },
+  {
+    "reference": "Schn91",
+    "bibcode": "1991AJ....102.1180S",
+    "doi": "10.1086/115945",
+    "description": "Spectroscopy of an unusual emission line M star"
+  },
+  {
+    "reference": "Scho04.25",
+    "bibcode": "2004A&A...428L..25S",
+    "doi": "10.1051/0004-6361:200400098",
+    "description": "SSSPM J1444-2019: An extremely high proper motion, ultracool subdwarf"
+  },
+  {
+    "reference": "Scho04.519",
+    "bibcode": "2004A&A...425..519S",
+    "doi": "10.1051/0004-6361:20041059",
+    "description": "The nearest cool white dwarf (d {\\tilde}4 pc), the coolest M-type subdwarf (sdM9.5), and other high proper motion discoveries"
+  },
+  {
+    "reference": "Scho05",
+    "bibcode": "2005A&A...430L..49S",
+    "doi": "10.1051/0004-6361:200400121",
+    "description": "SSSPM J1102-3431: A probable new young brown dwarf member of the TW Hydrae Association"
+  },
+  {
+    "reference": "Seif10",
+    "bibcode": "2010A&A...512A..37S",
+    "doi": "10.1051/0004-6361/200913368",
+    "description": "On the kinematic age of brown dwarfs: radial velocities and space motions of 43 nearby L dwarfs"
+  },
+  {
+    "reference": "Siva09",
+    "bibcode": "2009ApJ...694L.140S",
+    "doi": "10.1088/0004-637X/694/2/L140",
+    "description": "SDSS J125637-022452: A High Proper Motion L Subdwarf"
+  },
+  {
+    "reference": "Stra99",
+    "bibcode": "1999ApJ...522L..61S",
+    "doi": "10.1086/312218",
+    "description": "The Discovery of a Field Methane Dwarf from Sloan Digital Sky Survey Commissioning Data"
+  },
+  {
+    "reference": "Tinn05.2326",
+    "bibcode": "2005AJ....130.2326T",
+    "doi": "10.1086/491734",
+    "description": "The 2MASS Wide-Field T Dwarf Search. IV. Hunting Out T Dwarfs with Methane Imaging"
+  },
+  {
+    "reference": "Tsve00",
+    "bibcode": "2000ApJ...531L..61T",
+    "doi": "10.1086/312515",
+    "description": "The Discovery of a Second Field Methane Brown Dwarf from Sloan Digital Sky Survey Commissioning Data"
+  },
+  {
+    "reference": "Turn03",
+    "bibcode": "2003ApJS..149..423T",
+    "doi": "10.1086/379320",
+    "description": "Target selection for SETI. II. Tycho-2 dwarfs, old open clusters, and the nearest 100 stars"
+  },
+  {
+    "reference": "West08",
+    "bibcode": "2008AJ....135..785W",
+    "doi": "10.1088/0004-6256/135/3/785",
+    "description": "Constraining the Age-Activity Relation for Cool Stars: The Sloan Digital Sky Survey Data Release 5 Low-Mass Star Spectroscopic Sample"
+  },
+  {
+    "reference": "West11",
+    "bibcode": "2011AJ....141...97W",
+    "doi": "10.1088/0004-6256/141/3/97",
+    "description": "The Sloan Digital Sky Survey Data Release 7 Spectroscopic M Dwarf Catalog. I. Data"
+  },
+  {
+    "reference": "Wils01",
+    "bibcode": "2001AJ....122.1989W",
+    "doi": "10.1086/323134",
+    "description": "Three Wide-Separation L Dwarf Companions from the Two Micron All Sky Survey: Gliese 337C, Gliese 618.1B, and HD 89744B"
+  },
+  {
+    "reference": "Wils03",
+    "bibcode": "2003IAUS..211..197W",
+    "doi": null,
+    "description": "New M and L Dwarfs Confirmed with CorMASS"
+  },
+  {
+    "reference": "Zhan09",
+    "bibcode": "2009A&A...497..619Z",
+    "doi": "10.1051/0004-6361/200810314",
+    "description": "Ultra-cool dwarfs: new discoveries, proper motions, and improved spectral typing from SDSS and 2MASS photometric colors"
+  },
+  {
+    "reference": "Zhan17.3040",
+    "bibcode": "2017MNRAS.464.3040Z",
+    "doi": "10.1093/mnras/stw2438",
+    "description": "Primeval very low-mass stars and brown dwarfs - I. Six new L subdwarfs, classification and atmospheric properties"
+  },
+  {
+    "reference": "vanB61",
+    "bibcode": "1961AJ.....66..528V",
+    "doi": "10.1086/108457",
+    "description": "A search for stars of low luminosity"
+  }
+]

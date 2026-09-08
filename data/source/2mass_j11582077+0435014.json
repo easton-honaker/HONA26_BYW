@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J11582077+0435014",
+            "ra_deg": 179.58654,
+            "dec_deg": 4.583722,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk10",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J11582077+0435014"
+        },
+        {
+            "other_name": "2MASS J11582077+0435014 (d/sdL7.0 Std)"
+        }
+    ]
+}

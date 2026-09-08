@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J21304464-0845205",
+            "ra_deg": 322.68596,
+            "dec_deg": -8.7556917,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk08",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J21304464-0845205"
+        },
+        {
+            "other_name": "2MASSW J2130446-084520 (L1.0 Std)"
+        }
+    ]
+}

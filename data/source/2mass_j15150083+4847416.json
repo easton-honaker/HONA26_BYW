@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J15150083+4847416",
+            "ra_deg": 228.753459,
+            "dec_deg": 48.794889,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Wils03",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J15150083+4847416"
+        }
+    ]
+}

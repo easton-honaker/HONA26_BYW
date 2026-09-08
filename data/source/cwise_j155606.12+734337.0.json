@@ -114,5 +114,30 @@
             "comments": "GaiaDR3",
             "reference": "Gaia23"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "d/sdL0.0",
+            "spectral_type_number": 10.0,
+            "spectral_type_uncertainty": 2.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "Keck",
+            "instrument": "NIRES",
+            "mode": "spectroscopy",
+            "observation_date": "2021-07-21T00:00:00",
+            "comments": "AB,DH",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

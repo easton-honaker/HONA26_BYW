@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "VB 10",
+            "ra_deg": 289.2400917,
+            "dec_deg": 5.15060556,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "vanB61",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "VB 10"
+        },
+        {
+            "other_name": "VB 10 (M8.0 Std)"
+        }
+    ]
+}

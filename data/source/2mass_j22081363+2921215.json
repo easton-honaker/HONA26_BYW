@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J22081363+2921215",
+            "ra_deg": 332.05679,
+            "dec_deg": 29.355972,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J22081363+2921215"
+        },
+        {
+            "other_name": "2MASSW J2208136+292121 (L3.0gamma Std)"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "WISE J200520.38+542433.9",
+            "ra_deg": 301.3348,
+            "dec_deg": 54.4094,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Mace13.36",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "WISE J200520.38+542433.9"
+        }
+    ]
+}

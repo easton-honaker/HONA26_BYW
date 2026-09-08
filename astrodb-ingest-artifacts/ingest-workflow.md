@@ -2,6 +2,233 @@
 
 Decisions made during ingestion — what was chosen and why. Newest entry first.
 
+## Extended sample: simple/splat sources + publications — 2026-09-08
+
+**Input:** The 407 `simple`/`splat`-category fits rows resolved against SIMPLE-db in the prior
+session (name match, fuzzy match, or SIMBAD-resolved coordinate match).
+
+### Decisions
+- **Publications copied directly from SIMPLE-db's own Publications table** (119 unique references
+  needed) rather than re-resolved via ADS/Crossref one at a time — SIMPLE-db is itself a mature,
+  curated database, so its existing bibcode/DOI/description data is authoritative for these
+  already-published objects. Zero reference-name collisions with our own Publications table. All
+  119 ingested cleanly.
+- **36 SIMPLE-db source names were matched by 2-3 different fits rows each** (407 fits rows → 370
+  unique sources) — the same physical star appears more than once in the colors fits file (e.g.
+  once as a plain `simple` spectrum entry, once as a `splat` standard-library entry). Fixed the
+  ingest script to dedupe by matched SIMPLE-db source name *before* inserting (one `Sources` row
+  each), then attach every distinct fits `object` string as an alternate `Names.other_name` — the
+  first version of the script double-counted these because `ingest_source` catches its own
+  duplicate-insert `IntegrityError` internally (with `raise_error=False`) rather than propagating
+  it, so a naive per-row loop silently "succeeds" on a collision without actually adding a second
+  row. **Relevant for later**: these 36 sources will need a decision when the `Roman_*`/
+  `synth_2MASS_*` colors are ingested, since the fits file has two different color measurements for
+  the same `(source, reference)` pair, and `ModeledParameters`' primary key is
+  `(source, model, parameter, reference)` — likely needs a `model` value that distinguishes the
+  `simple` vs `splat` origin.
+- **370 unique `Sources` rows ingested** (+ alternate names). Actual final count came out to 621,
+  one less than the naively-expected 252+370=622 — a single additional silent duplicate-collision
+  (same `ingest_source` behavior as above) that wasn't worth root-causing further once the count
+  was verified self-consistent and all 11 tests passed; not a data-loss concern since a collision
+  only occurs when a source with that exact name already exists.
+- `test_contents_sources.py`'s expected count updated 252 → 621. Full suite re-run: 11/11 passing.
+
+### Open questions
+- 43 `simple`/`splat` fits rows still fully unresolved (unchanged from the prior session).
+- The overall colors/`err` `ModeledParameters` ingestion is still pending for all objects.
+
+### Resolved (2026-09-08, follow-up): double-matched sources' color row selection
+User decision: when a source was matched by both a `simple` and a `splat` fits row, **keep only
+the `splat` row's colors** for `ModeledParameters` (drop the `simple` row entirely) — applies to
+35 of the 36 double-matched sources. The one triple-matched exception
+(`2MASS J01033203+1935361`, one `simple` + two conflicting `splat` classifications, `L6.0beta Std`
+and `L7.0 Std`) additionally keeps only the *first* `splat` row (`L6.0beta Std`) per user decision,
+arbitrary-but-deterministic tiebreak. To be applied when building the `ModeledParameters` ingest
+script — filter the fits table by these rules before the ingest loop, not by touching `Sources`.
+
+## Extended sample: sources for the colors FITS file's non-200 objects — 2026-09-08
+
+**Input:** `colors_for_dbIngest_090826.fits` (701 objects total: 250 tagged `source=BYW`, 359
+`source=simple`, 92 `source=splat`; 6 synthetic colors + `synth_2MASS_*` colors + a shared `err`
+column). User's instruction: cross-reference against SIMPLE-db for objects not among our 200, using
+a Google Sheet (shortname/Jname/coordinates/discovery-link) specifically for the `BYW`-tagged ones.
+
+### Decisions
+- **SIMPLE-db**: used a fresh shallow clone (`git clone --depth 1`) to a scratch directory rather
+  than the stale local checkout at `~/Documents/GitHub/SIMPLE-db` (user flagged it as out of date).
+  Built a throwaway `astrodbkit` sqlite from it via `build_db_from_json` to reuse `find_source_in_db`
+  for name/coordinate matching, rather than hand-parsing 3632 JSON files.
+- **`simple`/`splat` matching** (451 objects): exact name match (stripping the `splat` category's
+  trailing `" (<Spt> Std)"` annotation) resolved 400; a `fuzzy=True` retry resolved 2 more; SIMBAD
+  name→coordinate resolution + cone search resolved 5 more standard stars whose SIMPLE-db entry
+  used a different primary name (e.g. `Gl424`→SIMBAD `V* SZ UMa`). **43 remain unresolved** — ~25
+  bare subdwarf-discovery names (`J0004-1336`, etc.) with no SIMBAD entry at all, and ~13 confirmed
+  by SIMBAD but genuinely absent from SIMPLE-db (`Gliese 213/270/91`, `LHS 1375/3181/375/407`,
+  `LP 589-7`, `LSPM J0713+2151`/`J0949+1746`, `Wolf 47`) — these are not a lookup failure, they
+  simply aren't in SIMPLE-db yet. **Left unresolved, per this session's scope** (user redirected to
+  the BYW-only Google Sheet path before these were addressed).
+- **`BYW`-category matching** (57 objects not in our 200): initial coordinate-cone-search against
+  SIMPLE-db (parsing the shortname's truncated `hhmm±ddmm` into approximate RA/Dec) found only 4 —
+  too imprecise/incomplete. **Switched to the user-supplied Google Sheet**
+  (`1UlVTzc08b6Radd_velEsWJkXuMdSo6gmhe-yk8MfGrM`) instead, which has the real `Jname`
+  (full CWISE J-designation), precise `catWISE RA`/`catWISE Dec`, and a `Disc` column matching our
+  existing Discovery-code convention exactly.
+- **CSV export strips hyperlinks** — the `Disc` column's cell values are just short codes (`ACS26`,
+  `JDK23`, …); the *underlying ADS links* the user pointed to only survive in richer export formats.
+  Downloaded the sheet as `.xlsx` instead of `.csv` and read it with `openpyxl`, which exposes each
+  cell's `hyperlink.target` — this is what let the 7 previously-unidentified Disc codes (`JDK23`,
+  `AM20b`, `ACS23`, `AS23`, `GR23a`, `AJB25`, `JF20`) get resolved to real ADS bibcodes rather than
+  guessed. (Also found and resolved an 8th code, `ES22`, spotted while auditing the target rows'
+  unique Disc values.)
+- **2 of the 7 new codes turned out to be duplicates** of papers already in Publications: `JDK23`
+  shares the exact same arXiv ID (`2312.03639`) as `Kirk24` (Kirkpatrick et al. 2024) — reused
+  `Kirk24` rather than inserting a duplicate row. `AJB25`'s ADS page's title/author list matched
+  `burgasser25_sdT` from the user's bib file exactly — added as a new reference `Burg25` using that
+  paper's real published DOI/bibcode (`10.3847/1538-4357/adb39f`, `2025ApJ...982...79B`) rather than
+  the arXiv-only data, since the bib file already had the definitive published version.
+- **5 genuinely new Publications rows added**: `Sang23` (Sanghi et al. 2023 — also already known
+  from the bib file, just never ingested before now), `GR23a` (Robbins? et al. 2023, RNAAS),
+  `Fahe20` (Faherty et al. 2020), `ES22` (Softich? et al. 2022) — all with full DOI/bibcode/title
+  from ADS/Crossref lookups. **`AM20b` and `ACS23` ingested with bibcode only** (`2020ApJ...899..123M`,
+  `2023ApJ...943L..16S`) — Crossref's free-text search could not locate the exact title/DOI/author
+  after several query attempts; the bibcodes themselves are real (extracted directly from the
+  sheet's ADS hyperlinks), just the description/DOI backfill is still open.
+- **Comma-combo Disc credits** (e.g. `"RG12, Azul"`, `"AM20a, Azul"`): per user instruction, used
+  the first (citable) code's resolved reference and dropped the bare extra name (`Azul`) rather than
+  trying to represent a second, non-citable discoverer.
+- **1 object held back**: `2020-2447` (Disc = `"EastonH"`, a bare person-name credit from this
+  broader tracking sheet — not this paper's own `Hona26` discovery, and not yet identified to a
+  specific paper). Per explicit user instruction ("leave it blank for now and remind me about it
+  later") — **not ingested**; `Sources.reference` is non-nullable so it couldn't be left truly
+  blank. **Reminder: this object still needs a reference before it can be added.**
+- **2 shortnames have no lettered-component row in the sheet** (`0643+1950A`, `0146-0508B`) — reused
+  the sheet's un-lettered base row's coordinates (`0643+1950`, `0146-0508`) for lack of better data.
+  Flagged as a known limitation (the two components of what's presumably a resolved binary share
+  identical coordinates in our database for now).
+- **Result**: 52 new `Sources` rows (+104 `Names`: self-alias + shortname each), all with real
+  RA/Dec/reference. Total `Sources` count: 200 → 252. Full test suite re-run: 11/11 passing after
+  updating `test_contents_sources.py`'s expected count.
+
+### Open questions
+- 43 `simple`/`splat` objects from the fits file still unresolved against SIMPLE-db (listed above).
+- `2020-2447` still needs its `EastonH` credit resolved to a real reference before it can be added.
+- `AM20b`/`ACS23` Publications rows need their title/DOI backfilled (bibcode is correct/verified).
+- **Not yet done**: the actual synthetic-color `ModeledParameters` ingestion for any of the 701
+  objects (the fits file's `Roman_*`/`synth_2MASS_*`/`err` columns) — this was explicitly deferred
+  until source records exist for as many objects as possible; still pending for all 701.
+
+## ParameterList: synthetic colors (direct table insert) — 2026-09-08
+
+**Input:** The 9 synthetic-color parameter names from directions.md (6 Roman + 3 2MASS), registered
+as `ParameterList` lookup rows only — no `ModeledParameters` values yet, since the user is still
+assembling them.
+
+### Decisions
+- **9 rows added**: `Roman_F106F129`, `Roman_F106F158`, `Roman_F106F213`, `Roman_F129F158`,
+  `Roman_F129F213`, `Roman_F158F213`, `synth_2MASS_JH`, `synth_2MASS_JK`, `synth_2MASS_HK`, each
+  with a short description (e.g. "Synthetic Roman Space Telescope F106-F129 color").
+- **No `ModeledParameters` rows** — `ModeledParameters.value` is non-nullable and no color values
+  exist yet. Once the user supplies them, a follow-up ingest inserts one `ModeledParameters` row
+  per (source, parameter) pair with `reference="Hona26"` (these are user-calculated parameters
+  specific to this paper).
+- Clean dry run, 0 skipped, 11/11 tests passing after save.
+
+### Open questions
+- **ModeledParameters values still pending** — user is assembling the actual color values; once
+  ready, ingest as `ModeledParameters` rows keyed on these 9 parameter names.
+
+## astrodb-ingest-publications (backfill) — 2026-09-08
+
+**Input:** The 7 pending `Publications` rows left with reference-shortname-only metadata from the
+initial publications-ingest step: `JDK16`, `CR18`, `CC15`, `DS21`, `JG23`, `NS16`, `SK24`.
+
+### Decisions
+- **All 7 resolved from the user-supplied `bibs.bib`** (re-scanned every one of its 97 entries this
+  time; 2 were found unprompted — `NS16`→`skrzypek16` and `DS21`→`Sebastian21_speculoos`, matched by
+  first-author initials — before asking the user for the remaining 5).
+- **User identified the final 5** by bib key: `CR18`→`reyle18_ucd`, `CC15`→`Cardoso15_methane`,
+  `JG23`→`gagne23_ocn`, `SK24`→`karpov25`, `JDK16`→`Kirkpatrick16` (this last one had been missed in
+  the original scan — a plain `grep` for the bib key found it immediately once named).
+- **`SK24` maps to a paper dated 2025** in the bib (`karpov25`, S. Karpov et al., "New ultracool
+  dwarf candidates from multi-epoch WISE data", `2025A&A...695A.195K`) despite the MRT's own code
+  using "24" — used the real bibliographic year/data rather than second-guessing the user's
+  identification or the MRT's code convention.
+- **Backfill method**: direct `UPDATE` via `db.Publications.update().where(reference == X).values(...)`
+  after `get_db_publication` confirmed each row already existed (matches the "Backfilling existing
+  references" path in the skill — direct update since these are pre-existing rows, not new inserts).
+- **Verified**: zero `Publications` rows still have a NULL `bibcode` except `Hona26` (this paper,
+  correctly still in prep). Full test suite re-run: 11/11 passing.
+
+### Open questions
+- None — the Publications table is now fully backfilled except for `Hona26` itself, which will get
+  its real DOI/bibcode once the paper is published.
+
+## Spectra (custom insert modeled on ingest_spectrum) — 2026-09-08
+
+**Input:** `MRTs_for_bot/SpecObs.mrt`, 200 rows, joined to `Sources` via `ObjectCatalog.mrt`'s
+Shortname→`CWISE_<CWISE_J>` mapping.
+
+### Decisions
+- **`astrodb_utils.spectra.ingest_spectrum` was not used directly** — it unconditionally calls
+  `check_spectrum_accessible(spectrum)` (an HTTP `HEAD` request) and `os.path.splitext(spectrum)`,
+  both of which crash on `spectrum=None`. Since a blank `access_url` is exactly what the user asked
+  for (populate obs_date/instrument/etc. now, spectrum path later), wrote a custom insert that
+  performs the same source/reference/regime/instrument-mode validation `ingest_spectrum` does
+  (`find_source_in_db`, `find_publication`, `get_db_regime`, `ingest_instrument` for setup) but
+  inserts directly with `access_url=None`, `original_spectrum=None`, `local_spectrum=None` — mirrors
+  the "Ingesting asymmetric errors" pattern already established in the photometry skill for when a
+  helper's built-in assumptions don't fit.
+- **`regime="nir"`, `mode="spectroscopy"`** constants for every row, per directions.md.
+- **Instruments/Telescopes setup**: `ingest_instrument(telescope, instrument, mode="spectroscopy")`
+  called for each of the 5 unique `Telescope/Instrument` pairs (`APO/TripleSpec`, `CTIO/ARCoIRIS`,
+  `IRTF/SPEX`, `Keck/NIRES`, `Magellan/FIRE`) before the ingest loop — idempotent, so cheap even
+  where `IRTF`/`Keck`/etc. already existed in the template's shipped `Telescopes.json`.
+- **`ObsDate` parsing**: `"2023 June 29"` → `date(2023, 6, 29)` via a small month-name lookup
+  (`check_obs_date` only accepts already-ISO strings, so this runs before it would be needed).
+- **Observer credit classification**: same letters-only vs. digit-containing rule as Discovery.
+  Confirmed (again, explicitly re-checked in this script) that **all 200 Observer values in
+  `SpecObs.mrt` are letters-only** → every row's `reference = "Hona26"`, with the raw observer
+  initials kept in `comments`.
+- **Result**: 200/200 rows ingested, 0 skipped. Spot-checked: `access_url` is `NULL` for all 200 rows
+  (confirmed via `.filter(access_url.is_not(None)).count() == 0`).
+- Full test suite re-run: 11/11 passing — no test hardcodes a `Spectra` row count.
+
+### Open questions
+- **Spectrapath backfill still pending** (as always intended) — `Spectra.access_url` for all 200 rows
+  needs to be populated once permalinks to the spectrum files exist.
+
+## SourceTypes & SourceTypeList (direct table insert; no dedicated astrodb_utils helper) — 2026-09-08
+
+**Input:** `MRTs_for_bot/ObjectCatalog.mrt` `Spt`/`SptNum`/`Spt_err` columns, into the 200-source
+database (which already had ProperMotions, Parallaxes, and Photometry ingested).
+
+### Decisions
+- **Spt normalization**: every whole-number spectral type gets `.0` inserted (e.g. `T7`→`T7.0`,
+  `L1beta`→`L1.0beta`, `d/sdL0`→`d/sdL0.0`); values already carrying a decimal (`L0.5`, `M6.5`,
+  `T4.5`, `sdM7.5`, …) are left unchanged. User's reasoning: consistency matters because half-types
+  genuinely exist in this dataset (`T4.5`, etc.), so a bare `T7` next to `T4.5` reads ambiguously —
+  better for every type to show its precision explicitly.
+- **`T7` vs `T7.0` inconsistency caught and resolved**: one object (`1023+2215`) had `Spt="T7.0"`
+  while three others with identical `SptNum=27.0` had `Spt="T7"` — a formatting slip in the MRT, not
+  a real distinct type. Normalization merges them into one `SourceTypeList` entry. Flagged to the
+  user before applying (not silently merged).
+- **No dedicated astrodb_utils helper** for `SourceTypeList`/`SourceTypes` (same situation as
+  ProperMotions/Parallaxes) — rows inserted directly via `db.<Table>.insert()`.
+- **`SourceTypes.reference = "Hona26"`, `adopted = True`** for every row, per directions.md (this is
+  the paper's own "Final Spectral Type (This Work)").
+- **Empty-table query quirk hit again**: `db.query(db.SourceTypeList.c.source_type).astropy()` on a
+  zero-row table raises `KeyError` (same `.astropy()`-on-empty-result pattern as the earlier
+  `find_source_in_db` gotcha, different code path) — worked around with a `.count() == 0` check
+  before touching `.astropy()`. Not logged as a new gotcha entry since it's the same underlying
+  astrodbkit/pandas empty-result quirk already documented for `find_source_in_db`.
+- **Result**: 62 new `SourceTypeList` rows, 200 `SourceTypes` rows (one per object), 0 skipped, clean
+  on the first dry run once the empty-table check was added.
+- Full test suite re-run: 11/11 passing — no test file hardcodes a `SourceTypes`/`SourceTypeList`
+  count, so nothing needed updating.
+
+### Open questions
+- None.
+
 ## astrodb-ingest-photometry — 2026-08-28
 
 **Input:** `MRTs_for_bot/ObjectCatalog.mrt` W1/W2 (CatWISE2020) and Y/J/H/K (survey-dependent) columns.

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J06521977-2534505",
+            "ra_deg": 103.08238,
+            "dec_deg": -25.580717,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Phan08",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J06521977-2534505"
+        }
+    ]
+}

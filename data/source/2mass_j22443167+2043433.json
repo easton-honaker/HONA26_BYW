@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J22443167+2043433",
+            "ra_deg": 341.131959,
+            "dec_deg": 20.728694,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Dahn02",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J22443167+2043433"
+        },
+        {
+            "other_name": "2MASSW J2244316+204343 (L6.0gamma Std)"
+        }
+    ]
+}

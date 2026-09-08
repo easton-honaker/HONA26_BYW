@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J02192807-1938416",
+            "ra_deg": 34.8669585,
+            "dec_deg": -19.644889,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Lodi02",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J02192807-1938416"
+        }
+    ]
+}

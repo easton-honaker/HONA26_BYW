@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "WISEA J101329.72-724619.2",
+            "ra_deg": 153.377019,
+            "dec_deg": -72.773087,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk16",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "WISEA J101329.72-724619.2"
+        }
+    ]
+}

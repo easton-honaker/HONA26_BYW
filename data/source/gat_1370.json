@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "GAT 1370",
+            "ra_deg": 43.253536,
+            "dec_deg": 16.881466,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Turn03",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "GAT 1370"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE J022737.75+083008.8",
+            "ra_deg": 36.9072967,
+            "dec_deg": 8.5024629,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Roth",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "CWISE J022737.75+083008.8"
+        }
+    ]
+}

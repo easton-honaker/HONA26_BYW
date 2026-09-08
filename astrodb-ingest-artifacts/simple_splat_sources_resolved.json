@@ -1,0 +1,3670 @@
+[
+  {
+    "object": "2MASP J0345432+254023 (L0.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03454316+2540233",
+    "ra": 56.4298335,
+    "dec": 25.673139,
+    "reference": "Kirk97.311"
+  },
+  {
+    "object": "2MASS J00001354+2554180",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00001354+2554180",
+    "ra": 0.0564165,
+    "dec": 25.905,
+    "reference": "Knap04"
+  },
+  {
+    "object": "2MASS J00011217+1535355",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00011217+1535355",
+    "ra": 0.300708,
+    "dec": 15.593194,
+    "reference": "Knap04"
+  },
+  {
+    "object": "2MASS J00034227-2822410",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00034227-2822410",
+    "ra": 0.926125,
+    "dec": -28.378056,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J00043484-4044058",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00043484-4044058",
+    "ra": 1.145166,
+    "dec": -40.734944,
+    "reference": "Eros99"
+  },
+  {
+    "object": "2MASS J00100009-2031122",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00100009-2031122",
+    "ra": 2.5003755,
+    "dec": -20.520056,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J00150206+2959323",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00150206+2959323",
+    "ra": 3.758583,
+    "dec": 29.992306,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J00154476+3516026",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00154476+3516026",
+    "ra": 3.9364995,
+    "dec": 35.267389,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J00165953-4056541",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00165953-4056541",
+    "ra": 4.248042,
+    "dec": -40.948361,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J00192626+4614078",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00192626+4614078",
+    "ra": 4.8594167,
+    "dec": 46.2355,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J00193927-3724392",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00193927-3724392",
+    "ra": 4.9137,
+    "dec": -37.4109,
+    "reference": "Burg10.1142"
+  },
+  {
+    "object": "2MASS J00274197+0503417",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00274197+0503417",
+    "ra": 6.924875,
+    "dec": 5.0615833,
+    "reference": "Schn91"
+  },
+  {
+    "object": "2MASS J00275592+2219328",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00275592+2219328",
+    "ra": 6.983,
+    "dec": 22.325788,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASS J00282091+2249050",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00282091+2249050",
+    "ra": 7.0875,
+    "dec": 22.8178,
+    "reference": "Burg10.1142"
+  },
+  {
+    "object": "2MASS J00303013-1450333",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00303013-1450333",
+    "ra": 7.6255417,
+    "dec": -14.842583,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J00325584-4405058",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00325584-4405058",
+    "ra": 8.2326667,
+    "dec": -44.084944,
+    "reference": "Eros99"
+  },
+  {
+    "object": "2MASS J00332386-1521309",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00332386-1521309",
+    "ra": 8.3494167,
+    "dec": -15.358583,
+    "reference": "Gizi03"
+  },
+  {
+    "object": "2MASS J00345157+0523050",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00345157+0523050",
+    "ra": 8.7148755,
+    "dec": 5.384722,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J00345684-0706013",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00345684-0706013",
+    "ra": 8.7368333,
+    "dec": -7.1003611,
+    "reference": "Kend03"
+  },
+  {
+    "object": "2MASS J00361617+1821104",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00361617+1821104",
+    "ra": 9.0673755,
+    "dec": 18.352889,
+    "reference": "Reid00"
+  },
+  {
+    "object": "2MASS J00412179+3547133 (d/sdL0.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00412179+3547133",
+    "ra": 10.3409,
+    "dec": 35.787,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J00452143+1634446",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00452143+1634446",
+    "ra": 11.339292,
+    "dec": 16.579056,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J00464841+0715177",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00464841+0715177",
+    "ra": 11.701708,
+    "dec": 7.2549167,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J00470038+6803543",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00470038+6803543",
+    "ra": 11.751583,
+    "dec": 68.065083,
+    "reference": "Gizi12"
+  },
+  {
+    "object": "2MASS J00501994-3322402",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00501994-3322402",
+    "ra": 12.583083,
+    "dec": -33.377833,
+    "reference": "Tinn05.2326"
+  },
+  {
+    "object": "2MASS J00511078-1544169",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00511078-1544169",
+    "ra": 12.794916,
+    "dec": -15.738028,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J00531899-3631102",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00531899-3631102",
+    "ra": 13.3291245,
+    "dec": -36.5195,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J00550564+0134365",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J00550564+0134365",
+    "ra": 13.773535,
+    "dec": 1.576817,
+    "reference": "Fahe16"
+  },
+  {
+    "object": "2MASS J01033203+1935361",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01033203+1935361",
+    "ra": 15.883458,
+    "dec": 19.593361,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J01075242+0041563",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01075242+0041563",
+    "ra": 16.968417,
+    "dec": 0.69897222,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J01174748-3403258",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01174748-3403258",
+    "ra": 19.447833,
+    "dec": -34.057167,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J01262109+1428057",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01262109+1428057",
+    "ra": 21.5878755,
+    "dec": 14.46825,
+    "reference": "Metc08"
+  },
+  {
+    "object": "2MASS J01311838+3801554",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01311838+3801554",
+    "ra": 22.826587,
+    "dec": 38.032082,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J01410321+1804502",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01410321+1804502",
+    "ra": 25.263375,
+    "dec": 18.080611,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J01415823-4633574",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01415823-4633574",
+    "ra": 25.492625,
+    "dec": -46.565944,
+    "reference": "Kirk06"
+  },
+  {
+    "object": "2MASS J01415823-4633574 (L0.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01415823-4633574",
+    "ra": 25.492625,
+    "dec": -46.565944,
+    "reference": "Kirk06"
+  },
+  {
+    "object": "2MASS J01423153+0523285",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01423153+0523285",
+    "ra": 25.6313,
+    "dec": 5.3914,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J01423153+0523285 (sdM8.5 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01423153+0523285",
+    "ra": 25.6313,
+    "dec": 5.3914,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J01443536-0716142",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01443536-0716142",
+    "ra": 26.147334,
+    "dec": -7.270611,
+    "reference": "Lieb03"
+  },
+  {
+    "object": "2MASS J01514155+1244300",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01514155+1244300",
+    "ra": 27.9231255,
+    "dec": 12.741667,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J01550354+0950003",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01550354+0950003",
+    "ra": 28.76475,
+    "dec": 9.83341666667,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J02050344+1251422",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02050344+1251422",
+    "ra": 31.2643335,
+    "dec": 12.861722,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J02052940-1159296",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02052940-1159296",
+    "ra": 31.3725,
+    "dec": -11.991556,
+    "reference": "Delf97"
+  },
+  {
+    "object": "2MASS J02074284+0000564",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02074284+0000564",
+    "ra": 31.9285005,
+    "dec": 0.015667,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J02082363+2737400",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02082363+2737400",
+    "ra": 32.098458,
+    "dec": 27.627778,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J02103857-3015313",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02103857-3015313",
+    "ra": 32.6607084,
+    "dec": -30.25869444,
+    "reference": "Gagn15.33"
+  },
+  {
+    "object": "2MASS J02182913-3133230",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02182913-3133230",
+    "ra": 34.6213755,
+    "dec": -31.556389,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J02192196+0506306",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02192196+0506306",
+    "ra": 34.8415,
+    "dec": 5.1085,
+    "reference": "Fahe09"
+  },
+  {
+    "object": "2MASS J02192807-1938416",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02192807-1938416",
+    "ra": 34.8669585,
+    "dec": -19.644889,
+    "reference": "Lodi02"
+  },
+  {
+    "object": "2MASS J02271036-1624479",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02271036-1624479",
+    "ra": 36.793167,
+    "dec": -16.413306,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J02271036-1624479 (L1.0beta Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02271036-1624479",
+    "ra": 36.793167,
+    "dec": -16.413306,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J02301551+2704061",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02301551+2704061",
+    "ra": 37.5646245,
+    "dec": 27.068361,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J02340093-6442068",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02340093-6442068",
+    "ra": 38.503875,
+    "dec": -64.701889,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J02355993-2331205",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02355993-2331205",
+    "ra": 38.999709,
+    "dec": -23.522361,
+    "reference": "Gizi01"
+  },
+  {
+    "object": "2MASS J02394245-1735471",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02394245-1735471",
+    "ra": 39.9268755,
+    "dec": -17.596417,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J02411151-0326587",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02411151-0326587",
+    "ra": 40.297958,
+    "dec": -3.4496389,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J02415367-1241069",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02415367-1241069",
+    "ra": 40.4736255,
+    "dec": -12.68525,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J02431371-2453298",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02431371-2453298",
+    "ra": 40.807125,
+    "dec": -24.891611,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASS J02511490-0352459",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02511490-0352459",
+    "ra": 42.8120835,
+    "dec": -3.879417,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J02550357-4700509",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02550357-4700509",
+    "ra": 43.7648745,
+    "dec": -47.014139,
+    "reference": "Mart99.107"
+  },
+  {
+    "object": "2MASS J02572581-3105523",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02572581-3105523",
+    "ra": 44.3575416667,
+    "dec": -31.0978611111,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J03101401-2756452",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03101401-2756452",
+    "ra": 47.5583745,
+    "dec": -27.945889,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J03140344+1603056",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03140344+1603056",
+    "ra": 48.5143335,
+    "dec": 16.051556,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J03185403-3421292",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03185403-3421292",
+    "ra": 49.7251245,
+    "dec": -34.358111,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J03231002-4631237",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03231002-4631237",
+    "ra": 50.79175,
+    "dec": -46.52325,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J03250136+2253039",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03250136+2253039",
+    "ra": 51.255693,
+    "dec": 22.884384,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J03255322+0425406",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03255322+0425406",
+    "ra": 51.47175,
+    "dec": 4.427944,
+    "reference": "Chiu06"
+  },
+  {
+    "object": "2MASS J03264225-2102057",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03264225-2102057",
+    "ra": 51.676041,
+    "dec": -21.034917,
+    "reference": "Gizi03"
+  },
+  {
+    "object": "2MASS J03274091-3148156",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03274091-3148156",
+    "ra": 51.9206,
+    "dec": -31.8043,
+    "reference": "Fahe09"
+  },
+  {
+    "object": "2MASS J03284265+2302051",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03284265+2302051",
+    "ra": 52.1777085,
+    "dec": 23.03475,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J03341218-4953322",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03341218-4953322",
+    "ra": 53.537667,
+    "dec": -49.893944,
+    "reference": "Poko04"
+  },
+  {
+    "object": "2MASS J03350208+2342356 (M7.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASSI J0335020+234235",
+    "ra": 53.7587,
+    "dec": 23.7098,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASS J03370359-1758079",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03370359-1758079",
+    "ra": 54.2649585,
+    "dec": -17.968861,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J03393521-3525440",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03393521-3525440",
+    "ra": 54.896708,
+    "dec": -35.428889,
+    "reference": "Luyt79.2"
+  },
+  {
+    "object": "2MASS J03454316+2540233",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03454316+2540233",
+    "ra": 56.4298335,
+    "dec": 25.673139,
+    "reference": "Kirk97.311"
+  },
+  {
+    "object": "2MASS J03480772-6022270",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03480772-6022270",
+    "ra": 57.0305,
+    "dec": -60.3765,
+    "reference": "Burg03.2487"
+  },
+  {
+    "object": "2MASS J03572695-4417305",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03572695-4417305",
+    "ra": 59.362292,
+    "dec": -44.291806,
+    "reference": "Bouy03"
+  },
+  {
+    "object": "2MASS J03582255-4116060",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J03582255-4116060",
+    "ra": 59.5939605,
+    "dec": -41.268345,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J04062677-3812102",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04062677-3812102",
+    "ra": 61.611542,
+    "dec": -38.202833,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J04070752+1546457",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04070752+1546457",
+    "ra": 61.781333,
+    "dec": 15.779361,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J04082905-1450334",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04082905-1450334",
+    "ra": 62.121042,
+    "dec": -14.842611,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J04234858-0414035",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04234858-0414035",
+    "ra": 65.952417,
+    "dec": -4.234306,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J04362788-4114465",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04362788-4114465",
+    "ra": 69.116167,
+    "dec": -41.24625,
+    "reference": "Phan03"
+  },
+  {
+    "object": "2MASS J04390101-2353083",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04390101-2353083",
+    "ra": 69.754209,
+    "dec": -23.885639,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J04433761+0002051",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04433761+0002051",
+    "ra": 70.90671,
+    "dec": 0.034773,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "2MASS J04474307-1936045",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04474307-1936045",
+    "ra": 71.9295,
+    "dec": -19.6013,
+    "reference": "Burg10.1142"
+  },
+  {
+    "object": "2MASS J04532647-1751543",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04532647-1751543",
+    "ra": 73.360292,
+    "dec": -17.865083,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J05012406-0010452",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05012406-0010452",
+    "ra": 75.35025,
+    "dec": -0.17922222,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J05012406-0010452 (L4.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05012406-0010452",
+    "ra": 75.35025,
+    "dec": -0.17922222,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J05120636-2949540",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05120636-2949540",
+    "ra": 78.0265005,
+    "dec": -29.831667,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J05160945-0445499",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05160945-0445499",
+    "ra": 79.0393755,
+    "dec": -4.763861,
+    "reference": "Burg03.2487"
+  },
+  {
+    "object": "2MASS J05161597-3332046",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05161597-3332046",
+    "ra": 79.0669,
+    "dec": -33.5341,
+    "reference": "Burg10.1142"
+  },
+  {
+    "object": "2MASS J05184616-2756457",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05184616-2756457",
+    "ra": 79.692333,
+    "dec": -27.946028,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J05184616-2756457 (L1.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05184616-2756457",
+    "ra": 79.692333,
+    "dec": -27.946028,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J05185995-2828372",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05185995-2828372",
+    "ra": 79.749792,
+    "dec": -28.477,
+    "reference": "Cruz04"
+  },
+  {
+    "object": "2MASS J05233822-1403022",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05233822-1403022",
+    "ra": 80.90925,
+    "dec": -14.050611,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J05325346+8246465",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05325346+8246465",
+    "ra": 83.2227495,
+    "dec": 82.779583,
+    "reference": "Burg03.1186"
+  },
+  {
+    "object": "2MASS J05341594-0631397",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05341594-0631397",
+    "ra": 83.566417,
+    "dec": -6.5276944,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J05361998-1920396",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05361998-1920396",
+    "ra": 84.0832515,
+    "dec": -19.344357,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J05361998-1920396 (L2.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05361998-1920396",
+    "ra": 84.0832515,
+    "dec": -19.344357,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J05431887+6422528",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05431887+6422528",
+    "ra": 85.828625,
+    "dec": 64.381333,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J05591914-1404488",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J05591914-1404488",
+    "ra": 89.82975,
+    "dec": -14.080222,
+    "reference": "Burg00.1100"
+  },
+  {
+    "object": "2MASS J06022216+6336391",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06022216+6336391",
+    "ra": 90.5923335,
+    "dec": 63.610861,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J06023045+3910592",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06023045+3910592",
+    "ra": 90.6268755,
+    "dec": 39.183111,
+    "reference": "Lepi02"
+  },
+  {
+    "object": "2MASS J06085283-2753583",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06085283-2753583",
+    "ra": 92.220125,
+    "dec": -27.899528,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J06164006-6407194",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06164006-6407194",
+    "ra": 94.166916,
+    "dec": -64.122056,
+    "reference": "Cush09"
+  },
+  {
+    "object": "2MASS J06453153-6646120",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06453153-6646120",
+    "ra": 101.3813805,
+    "dec": -66.77,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J06521977-2534505",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06521977-2534505",
+    "ra": 103.08238,
+    "dec": -25.580717,
+    "reference": "Phan08"
+  },
+  {
+    "object": "2MASS J06523073+4710348",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06523073+4710348",
+    "ra": 103.128042,
+    "dec": 47.176333,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J07171626+5705430",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07171626+5705430",
+    "ra": 109.31775,
+    "dec": 57.095278,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J07231462+5727081",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07231462+5727081",
+    "ra": 110.810916,
+    "dec": 57.45225,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J07271824+1710012",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07271824+1710012",
+    "ra": 111.8260005,
+    "dec": 17.167,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASS J07290002-3954043",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07290002-3954043",
+    "ra": 112.2500835,
+    "dec": -39.901222,
+    "reference": "Loop07.1162"
+  },
+  {
+    "object": "2MASS J07420130+2055198",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07420130+2055198",
+    "ra": 115.5054165,
+    "dec": 20.922167,
+    "reference": "Knap04"
+  },
+  {
+    "object": "2MASS J07464256+2000321",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07464256+2000321",
+    "ra": 116.6773335,
+    "dec": 20.008917,
+    "reference": "Reid00"
+  },
+  {
+    "object": "2MASS J07522390+1612157",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07522390+1612157",
+    "ra": 118.09958,
+    "dec": 16.204361,
+    "reference": "Luyt79.2"
+  },
+  {
+    "object": "2MASS J08173001-6155158",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08173001-6155158",
+    "ra": 124.375041,
+    "dec": -61.921056,
+    "reference": "Arti10"
+  },
+  {
+    "object": "2MASS J08202996+4500315",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08202996+4500315",
+    "ra": 125.124834,
+    "dec": 45.00875,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J08230838+6125208",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08230838+6125208",
+    "ra": 125.784916667,
+    "dec": 61.4224444444,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J08234818+2428577",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08234818+2428577",
+    "ra": 125.9507505,
+    "dec": 24.482694,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J08251968+2115521",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08251968+2115521",
+    "ra": 126.3319995,
+    "dec": 21.264472,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J08300825+4828482",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08300825+4828482",
+    "ra": 127.5343755,
+    "dec": 48.480056,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J08304878+0128311",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08304878+0128311",
+    "ra": 127.70325,
+    "dec": 1.475306,
+    "reference": "Knap04"
+  },
+  {
+    "object": "2MASS J08350622+1953050",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08350622+1953050",
+    "ra": 128.7759165,
+    "dec": 19.884722,
+    "reference": "Chiu06"
+  },
+  {
+    "object": "2MASS J08354256-0819237",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08354256-0819237",
+    "ra": 128.927334,
+    "dec": -8.32325,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J08355829+0548308",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08355829+0548308",
+    "ra": 128.992875,
+    "dec": 5.808556,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J08503593+1057156",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08503593+1057156",
+    "ra": 132.6497085,
+    "dec": 10.954333,
+    "reference": "Kirk99.802"
+  },
+  {
+    "object": "2MASS J08503941-0221528",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08503941-0221528",
+    "ra": 132.6641425,
+    "dec": -2.3646949,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J08533619-0329321",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08533619-0329321",
+    "ra": 133.39308,
+    "dec": -3.4953333,
+    "reference": "Reid87"
+  },
+  {
+    "object": "2MASS J08575849+5708514",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08575849+5708514",
+    "ra": 134.493708,
+    "dec": 57.147611,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J08592547-1949268",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08592547-1949268",
+    "ra": 134.85508,
+    "dec": -19.824417,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J09054654+5623117",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09054654+5623117",
+    "ra": 136.4439315,
+    "dec": 56.386608,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J09083803+5032088",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09083803+5032088",
+    "ra": 137.158458,
+    "dec": 50.535778,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J09121469+1459396",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09121469+1459396",
+    "ra": 138.061209,
+    "dec": 14.994333,
+    "reference": "Wils01"
+  },
+  {
+    "object": "2MASS J09201223+3517429",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09201223+3517429",
+    "ra": 140.050959,
+    "dec": 35.29525,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J09211410-2104446",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09211410-2104446",
+    "ra": 140.3087505,
+    "dec": -21.079056,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J09261537+5847212",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09261537+5847212",
+    "ra": 141.564042,
+    "dec": 58.789222,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J09283972-1603128",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09283972-1603128",
+    "ra": 142.1655,
+    "dec": -16.053556,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J09373487+2931409",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09373487+2931409",
+    "ra": 144.395292,
+    "dec": 29.528028,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASS J09393548-2448279",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09393548-2448279",
+    "ra": 144.897834,
+    "dec": -24.80775,
+    "reference": "Tinn05.2326"
+  },
+  {
+    "object": "2MASS J09481253-2903268",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09481253-2903268",
+    "ra": 147.0521206,
+    "dec": -29.05753,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J09490860-1545485",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J09490860-1545485",
+    "ra": 147.285834,
+    "dec": -15.763472,
+    "reference": "Tinn05.2326"
+  },
+  {
+    "object": "2MASS J10042066+5022596",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10042066+5022596",
+    "ra": 151.08608,
+    "dec": 50.383222,
+    "reference": "Rebo98"
+  },
+  {
+    "object": "2MASS J10043929-3335189",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10043929-3335189",
+    "ra": 151.163709,
+    "dec": -33.588583,
+    "reference": "Gizi02.484"
+  },
+  {
+    "object": "2MASS J10073369-4555147",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10073369-4555147",
+    "ra": 151.890375,
+    "dec": -45.920753,
+    "reference": "Loop07.1162"
+  },
+  {
+    "object": "2MASS J10101480-0406499",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10101480-0406499",
+    "ra": 152.561667,
+    "dec": -4.113861,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J10170754+1308398",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10170754+1308398",
+    "ra": 154.281417,
+    "dec": 13.144389,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J10210969-0304197",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10210969-0304197",
+    "ra": 155.2903755,
+    "dec": -3.072139,
+    "reference": "Legg00"
+  },
+  {
+    "object": "2MASS J10224821+5825453",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10224821+5825453",
+    "ra": 155.70088,
+    "dec": 58.42925,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J10353492-0711479",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10353492-0711479",
+    "ra": 158.895517,
+    "dec": -7.196647,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J10365305-3441380",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10365305-3441380",
+    "ra": 159.2210415,
+    "dec": -34.693889,
+    "reference": "Gizi02.484"
+  },
+  {
+    "object": "2MASS J10430758+2225236",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10430758+2225236",
+    "ra": 160.781595,
+    "dec": 22.423225,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J10452400-0149576",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10452400-0149576",
+    "ra": 161.3500005,
+    "dec": -1.832667,
+    "reference": "Gizi02.484"
+  },
+  {
+    "object": "2MASS J10475385+2124234",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10475385+2124234",
+    "ra": 161.9743755,
+    "dec": 21.4065,
+    "reference": "Burg99"
+  },
+  {
+    "object": "2MASS J10584787-1548172",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10584787-1548172",
+    "ra": 164.6994585,
+    "dec": -15.804778,
+    "reference": "Delf97"
+  },
+  {
+    "object": "2MASS J11000965+4957470",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11000965+4957470",
+    "ra": 165.040209,
+    "dec": 49.963056,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J11040127+1959217",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11040127+1959217",
+    "ra": 166.005291,
+    "dec": 19.989361,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J11101001+0116130",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11101001+0116130",
+    "ra": 167.541708,
+    "dec": 1.270278,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J11122567+3548131",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11122567+3548131",
+    "ra": 168.106959,
+    "dec": 35.803639,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J11145133-2618235",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11145133-2618235",
+    "ra": 168.7138755,
+    "dec": -26.306528,
+    "reference": "Tinn05.2326"
+  },
+  {
+    "object": "2MASS J11181292-0856106",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11181292-0856106",
+    "ra": 169.553849,
+    "dec": -8.936299,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J11263991-5003550",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11263991-5003550",
+    "ra": 171.666,
+    "dec": -50.065281,
+    "reference": "Irwi91"
+  },
+  {
+    "object": "2MASS J11544223-3400390",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11544223-3400390",
+    "ra": 178.67596,
+    "dec": -34.010833,
+    "reference": "Bouy03"
+  },
+  {
+    "object": "2MASS J11582077+0435014",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11582077+0435014",
+    "ra": 179.58654,
+    "dec": 4.583722,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J11582077+0435014 (d/sdL7.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J11582077+0435014",
+    "ra": 179.58654,
+    "dec": 4.583722,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J12070374-3151298",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12070374-3151298",
+    "ra": 181.7655975,
+    "dec": -31.858305,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J12074717+0244249",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12074717+0244249",
+    "ra": 181.946541,
+    "dec": 2.74025,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "2MASS J12095613-1004008 (T3.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12095613-1004008",
+    "ra": 182.484,
+    "dec": -10.0671,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J12123389+0206280",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12123389+0206280",
+    "ra": 183.1412,
+    "dec": 2.1078,
+    "reference": "Fahe09"
+  },
+  {
+    "object": "2MASS J12154430-3420594",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12154430-3420594",
+    "ra": 183.9346665,
+    "dec": -34.34985,
+    "reference": "Loop07.1162"
+  },
+  {
+    "object": "2MASS J12171110-0311131",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12171110-0311131",
+    "ra": 184.2962505,
+    "dec": -3.186972,
+    "reference": "Burg99"
+  },
+  {
+    "object": "2MASS J12191495+0810307",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12191495+0810307",
+    "ra": 184.8123102,
+    "dec": 8.1751871,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J12204296+6205315",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12204296+6205315",
+    "ra": 185.1787143,
+    "dec": 62.0919875,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J12212770+0257198",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12212770+0257198",
+    "ra": 185.365416,
+    "dec": 2.9555,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J12255432-2739466",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12255432-2739466",
+    "ra": 186.476334,
+    "dec": -27.662944,
+    "reference": "Burg99"
+  },
+  {
+    "object": "2MASS J12281523-1547342",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12281523-1547342",
+    "ra": 187.063458,
+    "dec": -15.792833,
+    "reference": "Delf97"
+  },
+  {
+    "object": "2MASS J12312141+4959234",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12312141+4959234",
+    "ra": 187.8392085,
+    "dec": 49.989833,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J12321827-0951502",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12321827-0951502",
+    "ra": 188.0761245,
+    "dec": -9.863944,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J12373919+6526148",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12373919+6526148",
+    "ra": 189.413292,
+    "dec": 65.437444,
+    "reference": "Burg99"
+  },
+  {
+    "object": "2MASS J12451416-4429077",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12451416-4429077",
+    "ra": 191.309,
+    "dec": -44.485477,
+    "reference": "Lieb03"
+  },
+  {
+    "object": "2MASS J12451711+6016103",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12451711+6016103",
+    "ra": 191.3212584,
+    "dec": 60.2695206,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J12545393-0122474",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12545393-0122474",
+    "ra": 193.724709,
+    "dec": -1.379833,
+    "reference": "Legg00"
+  },
+  {
+    "object": "2MASS J12560183-1257276",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12560183-1257276",
+    "ra": 194.007637,
+    "dec": -12.957692,
+    "reference": "Gauz15"
+  },
+  {
+    "object": "2MASS J12563716-0224522",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12563716-0224522",
+    "ra": 194.15484,
+    "dec": -2.4145,
+    "reference": "Siva09"
+  },
+  {
+    "object": "2MASS J13004255+1912354",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13004255+1912354",
+    "ra": 195.177291,
+    "dec": 19.209833,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASS J13023811+5650212",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13023811+5650212",
+    "ra": 195.658785,
+    "dec": 56.839222,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J13054019-2541059",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13054019-2541059",
+    "ra": 196.417458,
+    "dec": -25.684972,
+    "reference": "Ruiz97"
+  },
+  {
+    "object": "2MASS J13262981-0038314",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13262981-0038314",
+    "ra": 201.6242085,
+    "dec": -0.642056,
+    "reference": "Fan_00"
+  },
+  {
+    "object": "2MASS J13313310+3407583",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13313310+3407583",
+    "ra": 202.8879165,
+    "dec": 34.132861,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J13314894-0116500",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13314894-0116500",
+    "ra": 202.95387,
+    "dec": -1.2805556,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "2MASS J13411160-3052505",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13411160-3052505",
+    "ra": 205.298334,
+    "dec": -30.880694,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J13431670+3945087",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13431670+3945087",
+    "ra": 205.819584,
+    "dec": 39.752417,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J13464634-0031501",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13464634-0031501",
+    "ra": 206.6930835,
+    "dec": -0.530583,
+    "reference": "Tsve00"
+  },
+  {
+    "object": "2MASS J13571237+1428398",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13571237+1428398",
+    "ra": 209.301675,
+    "dec": 14.477722,
+    "reference": "Schm10.1808"
+  },
+  {
+    "object": "2MASS J14044495+4634297",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14044495+4634297",
+    "ra": 211.18696,
+    "dec": 46.57513,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J14075361+1241099",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14075361+1241099",
+    "ra": 211.9733745,
+    "dec": 12.686083,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J14090310-3357565",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14090310-3357565",
+    "ra": 212.2629165,
+    "dec": -33.965694,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J14165987+5006258",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14165987+5006258",
+    "ra": 214.249455,
+    "dec": 50.107167,
+    "reference": "Chiu06"
+  },
+  {
+    "object": "2MASS J14213145+1827407",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14213145+1827407",
+    "ra": 215.38104,
+    "dec": 18.461306,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASS J14243909+0917104",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14243909+0917104",
+    "ra": 216.1628745,
+    "dec": 9.286222,
+    "reference": "Beck88"
+  },
+  {
+    "object": "2MASS J14252798-3650229",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14252798-3650229",
+    "ra": 216.36658,
+    "dec": -36.839694,
+    "reference": "Kend04"
+  },
+  {
+    "object": "2MASS J14283132+5923354",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14283132+5923354",
+    "ra": 217.130502,
+    "dec": 59.393185,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J14304358+2915405",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14304358+2915405",
+    "ra": 217.681584,
+    "dec": 29.26125,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J14353572-0043471",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14353572-0043471",
+    "ra": 218.898834,
+    "dec": -0.72975,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "2MASS J14383259+5722168",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14383259+5722168",
+    "ra": 219.6357915,
+    "dec": 57.371333,
+    "reference": "Zhan09"
+  },
+  {
+    "object": "2MASS J14394298-1100430",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14394298-1100430",
+    "ra": 219.9290601,
+    "dec": -11.0120408,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J14403186-1303263",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14403186-1303263",
+    "ra": 220.132755,
+    "dec": -13.057306,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J14405684-2225149",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14405684-2225149",
+    "ra": 220.2367562,
+    "dec": -22.420925,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J14442067-2019222",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASSJ14442067-2019222",
+    "ra": 221.0741,
+    "dec": -20.3305,
+    "reference": "Scho04.25"
+  },
+  {
+    "object": "2MASS J14482563+1031590",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14482563+1031590",
+    "ra": 222.106791,
+    "dec": 10.533056,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J14571496-2121477",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J14571496-2121477",
+    "ra": 224.312334,
+    "dec": -21.36325,
+    "reference": "Burg00.57"
+  },
+  {
+    "object": "2MASS J15031961+2525196",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15031961+2525196",
+    "ra": 225.831708,
+    "dec": 25.422111,
+    "reference": "Burg03.510"
+  },
+  {
+    "object": "2MASS J15031961+2525196 (T5.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15031961+2525196",
+    "ra": 225.831708,
+    "dec": 25.422111,
+    "reference": "Burg03.510"
+  },
+  {
+    "object": "2MASS J15065441+1321060",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15065441+1321060",
+    "ra": 226.7267085,
+    "dec": 13.351667,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASS J15074769-1627386",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15074769-1627386",
+    "ra": 226.9487085,
+    "dec": -16.460722,
+    "reference": "Reid00"
+  },
+  {
+    "object": "2MASS J15111466+0607431",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15111466+0607431",
+    "ra": 227.81108,
+    "dec": 6.128639,
+    "reference": "Chiu06"
+  },
+  {
+    "object": "2MASS J15124058+3403501",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15124058+3403501",
+    "ra": 228.169455,
+    "dec": 34.063917000000004,
+    "reference": "Schm10.1808"
+  },
+  {
+    "object": "2MASS J15150083+4847416",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15150083+4847416",
+    "ra": 228.753459,
+    "dec": 48.794889,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J15203974+3546210",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15203974+3546210",
+    "ra": 230.16558,
+    "dec": 35.7725,
+    "reference": "Chiu06"
+  },
+  {
+    "object": "2MASS J15232263+3014562",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15232263+3014562",
+    "ra": 230.844291,
+    "dec": 30.248944,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J15311344+1641282",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15311344+1641282",
+    "ra": 232.806,
+    "dec": 16.6912,
+    "reference": "Fahe09"
+  },
+  {
+    "object": "2MASS J15382417-1953116",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15382417-1953116",
+    "ra": 234.60071,
+    "dec": -19.886556,
+    "reference": "Cruz18"
+  },
+  {
+    "object": "2MASS J15392137+6502364",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15392137+6502364",
+    "ra": 234.8391,
+    "dec": 65.0435,
+    "reference": "Fahe09"
+  },
+  {
+    "object": "2MASS J15394189-0520428",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15394189-0520428",
+    "ra": 234.9245415,
+    "dec": -5.345222,
+    "reference": "Kend04"
+  },
+  {
+    "object": "2MASS J15412408+5425598",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15412408+5425598",
+    "ra": 235.3504,
+    "dec": 54.4333,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J15474719-2423493",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15474719-2423493",
+    "ra": 236.94662,
+    "dec": -24.397028,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J15515237+0941148",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15515237+0941148",
+    "ra": 237.96821,
+    "dec": 9.6874444,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J15522538+0951585",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15522538+0951585",
+    "ra": 238.1057838,
+    "dec": 9.8662941,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J15525906+2948485",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15525906+2948485",
+    "ra": 238.24591,
+    "dec": 29.81342,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASS J15551573-0956055",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15551573-0956055",
+    "ra": 238.8155415,
+    "dec": -9.934861,
+    "reference": "Gizi02.484"
+  },
+  {
+    "object": "2MASS J15561873+1300527 (d/sdM8.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15561873+1300527",
+    "ra": 239.0780633,
+    "dec": 13.0146447,
+    "reference": "West11"
+  },
+  {
+    "object": "2MASS J16062665+6837268",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16062665+6837268",
+    "ra": 241.611,
+    "dec": 68.6241,
+    "reference": "Fahe09"
+  },
+  {
+    "object": "2MASS J16150413+1340079",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16150413+1340079",
+    "ra": 243.767208,
+    "dec": 13.668869,
+    "reference": "Loop07.1162"
+  },
+  {
+    "object": "2MASS J16154255+4953211",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16154255+4953211",
+    "ra": 243.92729,
+    "dec": 49.889194,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J16262034+3925190",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16262034+3925190",
+    "ra": 246.5847495,
+    "dec": 39.421944,
+    "reference": "Burg04.73"
+  },
+  {
+    "object": "2MASS J16322911+1904407",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16322911+1904407",
+    "ra": 248.121291,
+    "dec": 19.077972,
+    "reference": "Kirk99.802"
+  },
+  {
+    "object": "2MASS J16360078-0034525",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16360078-0034525",
+    "ra": 249.0032505,
+    "dec": -0.58125,
+    "reference": "Fan_00"
+  },
+  {
+    "object": "2MASS J16403197+1231068",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16403197+1231068",
+    "ra": 250.1331,
+    "dec": 12.5185,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J16452207+3004071",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16452207+3004071",
+    "ra": 251.34196,
+    "dec": 30.068639,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J16553529-0823401",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16553529-0823401",
+    "ra": 253.897053,
+    "dec": -8.394476,
+    "reference": "vanB61"
+  },
+  {
+    "object": "2MASS J16573454+1054233",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16573454+1054233",
+    "ra": 254.393916,
+    "dec": 10.906472,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J17054834-0516462",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17054834-0516462",
+    "ra": 256.4514165,
+    "dec": -5.2795,
+    "reference": "Kend04"
+  },
+  {
+    "object": "2MASS J17073334+4301304",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17073334+4301304",
+    "ra": 256.888917,
+    "dec": 43.025111,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J17111353+2326333",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17111353+2326333",
+    "ra": 257.80633,
+    "dec": 23.44256,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J17210390+3344160",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17210390+3344160",
+    "ra": 260.2662495,
+    "dec": 33.737778,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J17224432+6329470",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17224432+6329470",
+    "ra": 260.684667,
+    "dec": 63.496389,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "2MASS J17260007+1538190",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17260007+1538190",
+    "ra": 261.50029,
+    "dec": 15.638611,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J17312974+2721233",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17312974+2721233",
+    "ra": 262.873917,
+    "dec": 27.356472,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J17461199+5034036",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17461199+5034036",
+    "ra": 266.54996,
+    "dec": 50.567672,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J17503293+1759042",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17503293+1759042",
+    "ra": 267.637209,
+    "dec": 17.9845,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J17561080+2815238",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17561080+2815238",
+    "ra": 269.044995,
+    "dec": 28.256611,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J17561080+2815238 (d/sdL1.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17561080+2815238",
+    "ra": 269.044995,
+    "dec": 28.256611,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J18071593+5015316",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J18071593+5015316",
+    "ra": 271.8163755,
+    "dec": 50.258778,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J18201045+2021263",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J18201045+2021263",
+    "ra": 275.0435869,
+    "dec": 20.3573279,
+    "reference": "Grec19"
+  },
+  {
+    "object": "2MASS J18212815+1414010",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J18212815+1414010",
+    "ra": 275.367291,
+    "dec": 14.233611,
+    "reference": "Loop08.528"
+  },
+  {
+    "object": "2MASS J18283572-4849046",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J18283572-4849046",
+    "ra": 277.1488335,
+    "dec": -48.817944,
+    "reference": "Burg04.2856"
+  },
+  {
+    "object": "2MASS J18284076+1229207",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J18284076+1229207",
+    "ra": 277.16983,
+    "dec": 12.489083,
+    "reference": "Kirk10"
+  },
+  {
+    "object": "2MASS J18353790+3259545",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J18353790+3259545",
+    "ra": 278.90792,
+    "dec": 32.998497,
+    "reference": "Gizi02.484"
+  },
+  {
+    "object": "2MASS J18432213+4040209",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J18432213+4040209",
+    "ra": 280.84222,
+    "dec": 40.672493,
+    "reference": "Luyt79.5"
+  },
+  {
+    "object": "2MASS J19285196-4356256",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J19285196-4356256",
+    "ra": 292.2165,
+    "dec": -43.940444,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J20025073-0521524",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20025073-0521524",
+    "ra": 300.711375,
+    "dec": -5.364556,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J20135152-2806020",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20135152-2806020",
+    "ra": 303.46467,
+    "dec": -28.100556,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J20282035+0052265",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20282035+0052265",
+    "ra": 307.084791,
+    "dec": 0.874028,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "2MASS J20343769+0827009",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20343769+0827009",
+    "ra": 308.657,
+    "dec": 8.4503,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J20360316+1051295",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20360316+1051295",
+    "ra": 309.013167,
+    "dec": 10.858194,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J20362165+5100051",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20362165+5100051",
+    "ra": 309.0942,
+    "dec": 51.0056,
+    "reference": "Lepi02"
+  },
+  {
+    "object": "2MASS J20414283-3506442",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20414283-3506442",
+    "ra": 310.428459,
+    "dec": -35.112278,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J20575409-0252302",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J20575409-0252302",
+    "ra": 314.475375,
+    "dec": -2.875056,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J21041491-1037369",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21041491-1037369",
+    "ra": 316.0621245,
+    "dec": -10.626917,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J21265040-8140293",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21265040-8140293",
+    "ra": 321.71,
+    "dec": -81.674806,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J21304464-0845205",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21304464-0845205",
+    "ra": 322.68596,
+    "dec": -8.7556917,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J21321145+1341584",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21321145+1341584",
+    "ra": 323.047725,
+    "dec": 13.699559,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J21371044+1450475",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21371044+1450475",
+    "ra": 324.2935005,
+    "dec": 14.846528,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J21373742+0808463",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21373742+0808463",
+    "ra": 324.4059165,
+    "dec": 8.146194,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J21392676+0220226",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21392676+0220226",
+    "ra": 324.86154,
+    "dec": 2.339638,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J21395208+2148397",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21395208+2148397",
+    "ra": 324.9679,
+    "dec": 21.8109,
+    "reference": "Burg10.1142"
+  },
+  {
+    "object": "2MASS J21404654+0112594",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21404654+0112594",
+    "ra": 325.193916,
+    "dec": 1.2165,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "2MASS J21420580-3101162",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21420580-3101162",
+    "ra": 325.52417,
+    "dec": -31.021167,
+    "reference": "Lieb06"
+  },
+  {
+    "object": "2MASS J21442847+1446077",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21442847+1446077",
+    "ra": 326.118615,
+    "dec": 14.768833,
+    "reference": "Luhm07.570"
+  },
+  {
+    "object": "2MASS J21481633+4003594",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21481633+4003594",
+    "ra": 327.0680415,
+    "dec": 40.0665,
+    "reference": "Loop08.528"
+  },
+  {
+    "object": "2MASS J21512543-2441000",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21512543-2441000",
+    "ra": 327.8559645,
+    "dec": -24.68335,
+    "reference": "Lieb06"
+  },
+  {
+    "object": "2MASS J21513839-4853542",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21513839-4853542",
+    "ra": 327.9119,
+    "dec": -48.8991,
+    "reference": "Elli05"
+  },
+  {
+    "object": "2MASS J21543454-1055308",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21543454-1055308",
+    "ra": 328.643928,
+    "dec": -10.925234,
+    "reference": "Gagn14.17"
+  },
+  {
+    "object": "2MASS J21580457-1550098",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21580457-1550098",
+    "ra": 329.519,
+    "dec": -15.836056,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J21580457-1550098 (L4.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21580457-1550098",
+    "ra": 329.519,
+    "dec": -15.836056,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASS J22064498-4217208",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22064498-4217208",
+    "ra": 331.68742,
+    "dec": -42.289111,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J22081363+2921215",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22081363+2921215",
+    "ra": 332.05679,
+    "dec": 29.355972,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J22120703+3430351",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22120703+3430351",
+    "ra": 333.0293295,
+    "dec": 34.509773,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J22134491-2136079",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22134491-2136079",
+    "ra": 333.43712,
+    "dec": -21.602194,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J22244381-0158521",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22244381-0158521",
+    "ra": 336.182541,
+    "dec": -1.981139,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASS J22282889-4310262",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22282889-4310262",
+    "ra": 337.1203755,
+    "dec": -43.173944,
+    "reference": "Burg03.2487"
+  },
+  {
+    "object": "2MASS J22344161+4041387",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22344161+4041387",
+    "ra": 338.6734167,
+    "dec": 40.69411111,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J22380742+4353179",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22380742+4353179",
+    "ra": 339.530916,
+    "dec": 43.888306,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J22443167+2043433",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22443167+2043433",
+    "ra": 341.131959,
+    "dec": 20.728694,
+    "reference": "Dahn02"
+  },
+  {
+    "object": "2MASS J22495345+0044046",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22495345+0044046",
+    "ra": 342.4727085,
+    "dec": 0.734611,
+    "reference": "Geba02"
+  },
+  {
+    "object": "2MASS J22521073-1730134",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22521073-1730134",
+    "ra": 343.044708,
+    "dec": -17.503722,
+    "reference": "Kend04"
+  },
+  {
+    "object": "2MASS J22545194-2840253",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22545194-2840253",
+    "ra": 343.716417,
+    "dec": -28.673694,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASS J23062928-0502285",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23062928-0502285",
+    "ra": 346.62201,
+    "dec": -5.041274,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASS J23101846-1759090",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23101846-1759090",
+    "ra": 347.576916,
+    "dec": -17.985833,
+    "reference": "Lodi02"
+  },
+  {
+    "object": "2MASS J23153135+0617146",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23153135+0617146",
+    "ra": 348.880659,
+    "dec": 6.287398,
+    "reference": "Cruz18"
+  },
+  {
+    "object": "2MASS J23174712-4838501",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23174712-4838501",
+    "ra": 349.4463645,
+    "dec": -48.647266,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J23211254-1326282",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23211254-1326282",
+    "ra": 350.30225,
+    "dec": -13.4411666667,
+    "reference": "Kend07"
+  },
+  {
+    "object": "2MASS J23224684-3133231",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23224684-3133231",
+    "ra": 350.69517,
+    "dec": -31.556389,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J23225299-6151275",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23225299-6151275",
+    "ra": 350.72079,
+    "dec": -61.857639,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J23254530+4251488",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23254530+4251488",
+    "ra": 351.43878,
+    "dec": 42.86356,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J23255604-0259508",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23255604-0259508",
+    "ra": 351.48352,
+    "dec": -2.997467,
+    "reference": "Cruz18"
+  },
+  {
+    "object": "2MASS J23302258-0347189",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23302258-0347189",
+    "ra": 352.594083,
+    "dec": -3.788583,
+    "reference": "Cruz07"
+  },
+  {
+    "object": "2MASS J23310161-0406193",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23310161-0406193",
+    "ra": 352.75671,
+    "dec": -4.1053611,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASS J23322678+1234530",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23322678+1234530",
+    "ra": 353.1118,
+    "dec": 12.5814,
+    "reference": "Kell15"
+  },
+  {
+    "object": "2MASS J23392527+3507165",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23392527+3507165",
+    "ra": 354.8553315,
+    "dec": 35.121258,
+    "reference": "Reid08.1290"
+  },
+  {
+    "object": "2MASS J23515044-2537367",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23515044-2537367",
+    "ra": 357.960165,
+    "dec": -25.626861,
+    "reference": "Seif10"
+  },
+  {
+    "object": "2MASS J23565477-1553111",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J23565477-1553111",
+    "ra": 359.228208,
+    "dec": -15.886417,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASSI J0103320+193536 (L6.0beta Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01033203+1935361",
+    "ra": 15.883458,
+    "dec": 19.593361,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASSI J0103320+193536 (L7.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J01033203+1935361",
+    "ra": 15.883458,
+    "dec": 19.593361,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASSI J0253597+320637",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASSI J0253597+320637",
+    "ra": 43.499167,
+    "dec": 32.110361,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASSI J0415195-093506 (T8.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J04151954-0935066",
+    "ra": 63.831417,
+    "dec": -9.585167,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASSI J0727182+171001 (T7.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07271824+1710012",
+    "ra": 111.8260005,
+    "dec": 17.167,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASSI J1010148-040649 (L6.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J10101480-0406499",
+    "ra": 152.561667,
+    "dec": -4.113861,
+    "reference": "Cruz03"
+  },
+  {
+    "object": "2MASSI J1546271-332511",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASSI J1546271-332511",
+    "ra": 236.6132505,
+    "dec": -33.41975,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASSI J1553022+153236",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASSI J1553022+153236",
+    "ra": 238.2592,
+    "dec": 15.5436,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASSI J1726000+153819 (L3.0beta Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J17260007+1538190",
+    "ra": 261.50029,
+    "dec": 15.638611,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASSI J2254188+312349 (T4.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASSI J2254188+312349",
+    "ra": 343.5788,
+    "dec": 31.3972,
+    "reference": "Burg02.421"
+  },
+  {
+    "object": "2MASSW J1506544+132106 (L3.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15065441+1321060",
+    "ra": 226.7267085,
+    "dec": 13.351667,
+    "reference": "Gizi00"
+  },
+  {
+    "object": "2MASSW J1552591+294849 (L0.0beta Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J15525906+2948485",
+    "ra": 238.24591,
+    "dec": 29.81342,
+    "reference": "Wils03"
+  },
+  {
+    "object": "2MASSW J1615441+355900",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "2MASSW J1615441+355900",
+    "ra": 243.934,
+    "dec": 35.9832,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASSW J1632291+190441 (L8.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16322911+1904407",
+    "ra": 248.121291,
+    "dec": 19.077972,
+    "reference": "Kirk99.802"
+  },
+  {
+    "object": "2MASSW J2130446-084520 (L1.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J21304464-0845205",
+    "ra": 322.68596,
+    "dec": -8.7556917,
+    "reference": "Kirk08"
+  },
+  {
+    "object": "2MASSW J2208136+292121 (L3.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22081363+2921215",
+    "ra": 332.05679,
+    "dec": 29.355972,
+    "reference": "Kirk00"
+  },
+  {
+    "object": "2MASSW J2244316+204343 (L6.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J22443167+2043433",
+    "ra": 341.131959,
+    "dec": 20.728694,
+    "reference": "Dahn02"
+  },
+  {
+    "object": "APMPM J2354-3316C",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "APMPM J2354-3316C",
+    "ra": 358.5387,
+    "dec": -33.274063,
+    "reference": "Poko04"
+  },
+  {
+    "object": "BRB 21",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "BRB 21",
+    "ra": 58.5426,
+    "dec": 23.6943,
+    "reference": "Biha10"
+  },
+  {
+    "object": "CWISE J022737.75+083008.8",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "CWISE J022737.75+083008.8",
+    "ra": 36.9072967,
+    "dec": 8.5024629,
+    "reference": "Roth"
+  },
+  {
+    "object": "CWISE J200304.70-142228.9",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "CWISE J200304.70-142228.9",
+    "ra": 300.7696229,
+    "dec": -14.3747026,
+    "reference": "Roth"
+  },
+  {
+    "object": "Cha 130540-773958",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "Cha 130540-773958",
+    "ra": 196.4188,
+    "dec": -77.6662,
+    "reference": "Alle06"
+  },
+  {
+    "object": "DENIS-P J0255-4700 (L9.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J02550357-4700509",
+    "ra": 43.7648745,
+    "dec": -47.014139,
+    "reference": "Mart99.107"
+  },
+  {
+    "object": "DENIS-P J144137.2-094558",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "DENIS-P J144137.2-094558",
+    "ra": 220.404834,
+    "dec": -9.766389,
+    "reference": "Mart99.107"
+  },
+  {
+    "object": "DY Psc",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "DY Psc",
+    "ra": 6.10475,
+    "dec": -1.9712778,
+    "reference": "Cruz02"
+  },
+  {
+    "object": "GAT 1370",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "GAT 1370",
+    "ra": 43.253536,
+    "dec": 16.881466,
+    "reference": "Turn03"
+  },
+  {
+    "object": "GJ 1111",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "GJ 1111",
+    "ra": 127.45621,
+    "dec": 26.776333,
+    "reference": "Gicl61"
+  },
+  {
+    "object": "Gl 229B",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "Gl 229B",
+    "ra": 92.6449995,
+    "dec": -21.866667,
+    "reference": "Naka95"
+  },
+  {
+    "object": "HD 44627B",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "HD 44627B",
+    "ra": 94.8039,
+    "dec": -58.0542,
+    "reference": "Chau05"
+  },
+  {
+    "object": "HIP 73786B",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "HIP 73786B",
+    "ra": 226.2399,
+    "dec": 5.6333,
+    "reference": "Murr11"
+  },
+  {
+    "object": "Kelu-1 (L2.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J13054019-2541059",
+    "ra": 196.417458,
+    "dec": -25.684972,
+    "reference": "Ruiz97"
+  },
+  {
+    "object": "LEHPM 1-3365",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LEHPM 1-3365",
+    "ra": 52.6632,
+    "dec": -23.8128,
+    "reference": "Bard14"
+  },
+  {
+    "object": "LEHPM 2-59",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LEHPM 2-59",
+    "ra": 73.0415,
+    "dec": -22.7526,
+    "reference": "Burg06.1485"
+  },
+  {
+    "object": "LEHPM 2-59 (esdM8.5 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "LEHPM 2-59",
+    "ra": 73.0415,
+    "dec": -22.7526,
+    "reference": "Burg06.1485"
+  },
+  {
+    "object": "LHS 1074 (sdM6.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "LHS 1074",
+    "ra": 6.4634,
+    "dec": -7.8022,
+    "reference": "Reid05"
+  },
+  {
+    "object": "LHS 2924",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LHS 2924",
+    "ra": 217.17971,
+    "dec": 33.176889,
+    "reference": "Prob83"
+  },
+  {
+    "object": "LHS 2924 (M9.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "LHS 2924",
+    "ra": 217.17971,
+    "dec": 33.176889,
+    "reference": "Prob83"
+  },
+  {
+    "object": "LHS 377 (sdM7.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "LP  440-52",
+    "ra": 219.75129165,
+    "dec": 18.66069444,
+    "reference": "Lieb79"
+  },
+  {
+    "object": "LP 440-52",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LP  440-52",
+    "ra": 219.75129165,
+    "dec": 18.66069444,
+    "reference": "Lieb79"
+  },
+  {
+    "object": "LP 775-31",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LP 775-31",
+    "ra": 68.817083,
+    "dec": -16.115833,
+    "reference": "Luyt79.2"
+  },
+  {
+    "object": "LSPM J0330+3504",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LSPM J0330+3504",
+    "ra": 52.5718,
+    "dec": 35.0833,
+    "reference": "Bard14"
+  },
+  {
+    "object": "LSPM J0402+1730",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LSPM J0402+1730",
+    "ra": 60.6799,
+    "dec": 17.5038,
+    "reference": "Bard14"
+  },
+  {
+    "object": "LSPM J2331+4607N",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LSPM J2331+4607N",
+    "ra": 352.8253,
+    "dec": 46.1252,
+    "reference": "Bard14"
+  },
+  {
+    "object": "LSR 0602+3910 (L2.0beta Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J06023045+3910592",
+    "ra": 90.6268755,
+    "dec": 39.183111,
+    "reference": "Lepi02"
+  },
+  {
+    "object": "LSR J1826+3014",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "LSR J1826+3014",
+    "ra": 276.5458,
+    "dec": 30.2386,
+    "reference": "Lepi02.47"
+  },
+  {
+    "object": "Ruiz 207-61",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "Ruiz 207-61",
+    "ra": 106.97221,
+    "dec": -49.015944,
+    "reference": "Ruiz91"
+  },
+  {
+    "object": "SDSS J083506.16+195304.4 (L5.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J08350622+1953050",
+    "ra": 128.7759165,
+    "dec": 19.884722,
+    "reference": "Chiu06"
+  },
+  {
+    "object": "SDSS J085834.42+325627.7",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J085834.42+325627.7",
+    "ra": 134.643,
+    "dec": 32.9407,
+    "reference": "Chiu06"
+  },
+  {
+    "object": "SDSS J104842.81+011158.2",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J104842.81+011158.2",
+    "ra": 162.1783755,
+    "dec": 1.199444,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "SDSS J120747.17+024424.8 (T0.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12074717+0244249",
+    "ra": 181.946541,
+    "dec": 2.74025,
+    "reference": "Hawl02"
+  },
+  {
+    "object": "SDSS J133348.24+273508.8",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J133348.24+273508.8",
+    "ra": 203.4513,
+    "dec": 27.5839,
+    "reference": "West08"
+  },
+  {
+    "object": "SDSS J152103.24+013142.7",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J152103.24+013142.7",
+    "ra": 230.2635,
+    "dec": 1.5285,
+    "reference": "Knap04"
+  },
+  {
+    "object": "SDSS J16585026+1820006",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J16585026+1820006",
+    "ra": 254.709737,
+    "dec": 18.333275,
+    "reference": "West08"
+  },
+  {
+    "object": "SDSS J204749.61-071818.3",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J204749.61-071818.3",
+    "ra": 311.9566245,
+    "dec": -7.304889,
+    "reference": "Knap04"
+  },
+  {
+    "object": "SDSS J233129.35+155222.5",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J233129.35+155222.5",
+    "ra": 352.8723,
+    "dec": 15.873,
+    "reference": "West08"
+  },
+  {
+    "object": "SDSSp J033035.13-002534.5",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SDSSp J033035.13-002534.5",
+    "ra": 52.646294,
+    "dec": -0.426287,
+    "reference": "Fan_00"
+  },
+  {
+    "object": "SDSSp J083717.22-000018.3 (T1.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "SDSS J083717.21-000018.0",
+    "ra": 129.3215835,
+    "dec": -0.004972,
+    "reference": "Legg00"
+  },
+  {
+    "object": "SDSSp J125453.90-012247.4 (T2.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J12545393-0122474",
+    "ra": 193.724709,
+    "dec": -1.379833,
+    "reference": "Legg00"
+  },
+  {
+    "object": "SDSSp J162414.37+002915.6 (T6.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16241436+0029158",
+    "ra": 246.0598335,
+    "dec": 0.487722,
+    "reference": "Stra99"
+  },
+  {
+    "object": "SIPS J0050-1538",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SIPS J0050-1538",
+    "ra": 12.601667,
+    "dec": -15.638333,
+    "reference": "Deac05"
+  },
+  {
+    "object": "SSSPM J1013-1356",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "SSSPM J1013-1356",
+    "ra": 153.2809,
+    "dec": -13.9428,
+    "reference": "Scho04.519"
+  },
+  {
+    "object": "TWA 26",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "TWA 26",
+    "ra": 174.96308,
+    "dec": -31.989305,
+    "reference": "Eros99"
+  },
+  {
+    "object": "TWA 26 (M9.0gamma Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "TWA 26",
+    "ra": 174.96308,
+    "dec": -31.989305,
+    "reference": "Eros99"
+  },
+  {
+    "object": "TWA 27",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "TWA 27",
+    "ra": 181.88942,
+    "dec": -39.548306,
+    "reference": "Gizi02.484"
+  },
+  {
+    "object": "TWA 28",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "TWA 28",
+    "ra": 165.54097,
+    "dec": -34.509869,
+    "reference": "Scho05"
+  },
+  {
+    "object": "UGPS J072227.51-054031.2 (T9.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J07222760-0540384",
+    "ra": 110.6149995,
+    "dec": -5.677333,
+    "reference": "Luca10"
+  },
+  {
+    "object": "ULAS J021642.97+004005.6",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "ULAS J021642.97+004005.6",
+    "ra": 34.1792,
+    "dec": 0.6684,
+    "reference": "Zhan17.3040"
+  },
+  {
+    "object": "ULAS J033350.84+001406.1",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "ULAS J033350.84+001406.1",
+    "ra": 53.4614,
+    "dec": 0.2351,
+    "reference": "Lodi12.105"
+  },
+  {
+    "object": "ULAS J131610.28+075553.0",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "ULAS J131610.28+075553.0",
+    "ra": 199.0418,
+    "dec": 7.9311,
+    "reference": "Burn14"
+  },
+  {
+    "object": "ULAS J135058.86+081506.8",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "ULAS J135058.86+081506.8",
+    "ra": 207.7457,
+    "dec": 8.2523,
+    "reference": "Lodi10"
+  },
+  {
+    "object": "ULAS J141203.85+121609.9",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "ULAS J141203.85+121609.9",
+    "ra": 213.0165,
+    "dec": 12.2694,
+    "reference": "Maro15"
+  },
+  {
+    "object": "ULAS J141623.94+134836.3",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "ULAS J141623.94+134836.3",
+    "ra": 214.100355,
+    "dec": 13.807318,
+    "reference": "Burn10.1952"
+  },
+  {
+    "object": "ULAS J151913.03-000030.0",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "ULAS J151913.03-000030.0",
+    "ra": 229.8042,
+    "dec": -0.0075,
+    "reference": "Zhan17.3040"
+  },
+  {
+    "object": "USco J160606.29-233513.3",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "USco J160606.29-233513.3",
+    "ra": 241.5262,
+    "dec": -23.587,
+    "reference": "Lodi08"
+  },
+  {
+    "object": "VB 10",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "VB 10",
+    "ra": 289.2400917,
+    "dec": 5.15060556,
+    "reference": "vanB61"
+  },
+  {
+    "object": "VB 10 (M8.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "VB 10",
+    "ra": 289.2400917,
+    "dec": 5.15060556,
+    "reference": "vanB61"
+  },
+  {
+    "object": "VB 8 (M7.0 Std)",
+    "category": "splat",
+    "status": "simple_name_match",
+    "matched_source": "2MASS J16553529-0823401",
+    "ra": 253.897053,
+    "dec": -8.394476,
+    "reference": "vanB61"
+  },
+  {
+    "object": "WISE J155349.98+693355.2",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISE J155349.98+693355.2",
+    "ra": 238.458286,
+    "dec": 69.56534,
+    "reference": "Meis21"
+  },
+  {
+    "object": "WISE J200520.38+542433.9",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISE J200520.38+542433.9",
+    "ra": 301.3348,
+    "dec": 54.4094,
+    "reference": "Mace13.36"
+  },
+  {
+    "object": "WISEA J000430.66-260402.3",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J000430.66-260402.3",
+    "ra": 1.1278,
+    "dec": -26.0666,
+    "reference": "Grec19"
+  },
+  {
+    "object": "WISEA J001450.17-083823.4",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J001450.17-083823.4",
+    "ra": 3.7046,
+    "dec": -8.639,
+    "reference": "Kirk14"
+  },
+  {
+    "object": "WISEA J030119.39-231921.1",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J030119.39-231921.1",
+    "ra": 45.33,
+    "dec": -23.3223,
+    "reference": "Grec19"
+  },
+  {
+    "object": "WISEA J030601.66-033059.0",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J030601.66-033059.0",
+    "ra": 46.506,
+    "dec": -3.5126,
+    "reference": "Kirk14"
+  },
+  {
+    "object": "WISEA J043535.82+211508.9",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J043535.82+211508.9",
+    "ra": 68.8966,
+    "dec": 21.2553,
+    "reference": "Kirk14"
+  },
+  {
+    "object": "WISEA J045921.21+154059.2",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J045921.21+154059.2",
+    "ra": 74.8372,
+    "dec": 15.6847,
+    "reference": "Kirk14"
+  },
+  {
+    "object": "WISEA J101329.72-724619.2",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J101329.72-724619.2",
+    "ra": 153.377019,
+    "dec": -72.773087,
+    "reference": "Kirk16"
+  },
+  {
+    "object": "WISEA J204027.30+695924.1",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "WISEA J204027.30+695924.1",
+    "ra": 310.1004,
+    "dec": 69.985,
+    "reference": "Kirk14"
+  },
+  {
+    "object": "Wolf 359",
+    "category": "simple",
+    "status": "simple_name_match",
+    "matched_source": "Wolf 359",
+    "ra": 164.12027,
+    "dec": 7.014658,
+    "reference": "Gicl59"
+  },
+  {
+    "object": "54 Psc",
+    "category": "simple",
+    "status": "simple_fuzzy_match",
+    "matched_source": "54 Psc B",
+    "ra": 9.829614,
+    "dec": 21.254559,
+    "reference": "Mugr06"
+  },
+  {
+    "object": "GU Psc",
+    "category": "simple",
+    "status": "simple_fuzzy_match",
+    "matched_source": "GU Psc b",
+    "ra": 18.14599995,
+    "dec": 17.06547222,
+    "reference": "Naud14"
+  },
+  {
+    "object": "2MASSI J0019262+461407 (M8.0beta Std)",
+    "category": "splat",
+    "status": "simbad_coord_match",
+    "matched_source": "2MASS J00192626+4614078",
+    "ra": 4.8594167,
+    "dec": 46.2355,
+    "reference": "Cruz03",
+    "simbad_main_id": "PM J00194+4614"
+  },
+  {
+    "object": "GJ576B (d/sdT5.5 Std)",
+    "category": "splat",
+    "status": "simbad_coord_match",
+    "matched_source": "HIP 73786B",
+    "ra": 226.2399,
+    "dec": 5.6333,
+    "reference": "Murr11",
+    "simbad_main_id": "BD+06  2986B"
+  },
+  {
+    "object": "LHS 2023 (esdM6.0 Std)",
+    "category": "splat",
+    "status": "simbad_coord_match",
+    "matched_source": "LP  258-28",
+    "ra": 127.7152028,
+    "dec": 36.2157805,
+    "reference": "Kess19",
+    "simbad_main_id": "LP  258-28"
+  },
+  {
+    "object": "NLTT 57956 (d/sdM7.0 Std)",
+    "category": "splat",
+    "status": "simbad_coord_match",
+    "matched_source": "2MASS J23470713+0219127",
+    "ra": 356.7799271,
+    "dec": 2.3202519,
+    "reference": "Schn16.112",
+    "simbad_main_id": "LP  643-62"
+  },
+  {
+    "object": "WISE J04592121+1540592 (sdL0.0 Std)",
+    "category": "splat",
+    "status": "simbad_coord_match",
+    "matched_source": "WISEA J045921.21+154059.2",
+    "ra": 74.8372,
+    "dec": 15.6847,
+    "reference": "Kirk14",
+    "simbad_main_id": "2MASS J04592088+1541054"
+  }
+]

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J03572695-4417305",
+            "ra_deg": 59.362292,
+            "dec_deg": -44.291806,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Bouy03",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J03572695-4417305"
+        }
+    ]
+}

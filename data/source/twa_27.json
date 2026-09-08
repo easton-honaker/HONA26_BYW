@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "TWA 27",
+            "ra_deg": 181.88942,
+            "dec_deg": -39.548306,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Gizi02.484",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "TWA 27"
+        }
+    ]
+}

@@ -308,5 +308,25 @@
         "telescope": "Paranal",
         "description": null,
         "reference": null
+    },
+    {
+        "telescope": "APO",
+        "description": null,
+        "reference": null
+    },
+    {
+        "telescope": "CTIO",
+        "description": null,
+        "reference": null
+    },
+    {
+        "telescope": "Keck",
+        "description": null,
+        "reference": null
+    },
+    {
+        "telescope": "Magellan",
+        "description": null,
+        "reference": null
     }
 ]

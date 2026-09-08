@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "TWA 26",
+            "ra_deg": 174.96308,
+            "dec_deg": -31.989305,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Eros99",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "TWA 26"
+        },
+        {
+            "other_name": "TWA 26 (M9.0gamma Std)"
+        }
+    ]
+}

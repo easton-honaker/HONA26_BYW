@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASSI J1553022+153236",
+            "ra_deg": 238.2592,
+            "dec_deg": 15.5436,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg02.421",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASSI J1553022+153236"
+        }
+    ]
+}

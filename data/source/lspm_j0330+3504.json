@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LSPM J0330+3504",
+            "ra_deg": 52.5718,
+            "dec_deg": 35.0833,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Bard14",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LSPM J0330+3504"
+        }
+    ]
+}

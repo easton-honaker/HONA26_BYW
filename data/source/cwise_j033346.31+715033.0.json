@@ -103,5 +103,30 @@
             "comments": "unTimely (Adam)",
             "reference": "Meis23"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "T0.0",
+            "spectral_type_number": 20.0,
+            "spectral_type_uncertainty": 1.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "APO",
+            "instrument": "TripleSpec",
+            "mode": "spectroscopy",
+            "observation_date": "2018-12-19T00:00:00",
+            "comments": "KA",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

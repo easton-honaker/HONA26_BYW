@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J08350622+1953050",
+            "ra_deg": 128.7759165,
+            "dec_deg": 19.884722,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Chiu06",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J08350622+1953050"
+        },
+        {
+            "other_name": "SDSS J083506.16+195304.4 (L5.0 Std)"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "USco J160606.29-233513.3",
+            "ra_deg": 241.5262,
+            "dec_deg": -23.587,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Lodi08",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "USco J160606.29-233513.3"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J213838.77-313808.7",
+            "ra_deg": 324.6615525,
+            "dec_deg": -31.6357544,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Meis20",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2138-3138"
+        },
+        {
+            "other_name": "CWISE_J213838.77-313808.7"
+        }
+    ]
+}

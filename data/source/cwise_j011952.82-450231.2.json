@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J011952.82-450231.2",
+            "ra_deg": 19.9700942,
+            "dec_deg": -45.0420258,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Grif12",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0119-4502"
+        },
+        {
+            "other_name": "CWISE_J011952.82-450231.2"
+        }
+    ]
+}

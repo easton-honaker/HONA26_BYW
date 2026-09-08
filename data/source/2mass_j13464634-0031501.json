@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J13464634-0031501",
+            "ra_deg": 206.6930835,
+            "dec_deg": -0.530583,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Tsve00",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J13464634-0031501"
+        }
+    ]
+}

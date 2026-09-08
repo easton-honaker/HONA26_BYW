@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J16322911+1904407",
+            "ra_deg": 248.121291,
+            "dec_deg": 19.077972,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Kirk99.802",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J16322911+1904407"
+        },
+        {
+            "other_name": "2MASSW J1632291+190441 (L8.0 Std)"
+        }
+    ]
+}

@@ -66,10 +66,14 @@ automatically — keep it up to date as new decisions are made.
   blank for now, to be populated later with a permalink to each object's spectrum file.
 - **9 synthetic colors** (6 Roman: `Roman_F106F129`, `Roman_F106F158`, `Roman_F106F213`
   [typo-corrected from the originally given `RomanF106F213`], `Roman_F129F158`, `Roman_F129F213`,
-  `Roman_F158F213`; 3 2MASS: `synth_2MASS_JH`, `synth_2MASS_JK`, `synth_2MASS_HK`): register as 9
-  rows in `ParameterList` now (valid target parameter names). Do **not** insert `ModeledParameters`
-  rows yet — `ModeledParameters.value` is non-nullable and no values have been computed. Add those
-  rows in a future session once the colors exist.
+  `Roman_F158F213`; 3 2MASS: `synth_2MASS_JH`, `synth_2MASS_JK`, `synth_2MASS_HK`): registered as 9
+  `ParameterList` rows (2026-09-08). Values arrived via
+  `colors_for_dbIngest_090826.fits` (701 objects; see `astrodb-ingest-artifacts/ingest-workflow.md`
+  for the full source-resolution process against SIMPLE-db and the user's tracking Google Sheet).
+- **`syntherr`**: new `ModeledParameters` column added (2026-09-08, double, nullable) to hold the
+  fits file's `err` column — a single uniform uncertainty value shared across all 9 synthetic
+  colors for a given source (not per-color). Kept as a dedicated column rather than reusing the
+  existing `ModeledParameters.error` field, per explicit user instruction.
 
 ## Source Matching
 
@@ -98,7 +102,11 @@ removed, and `SourceTypes` gained two new columns to hold numeric spectral-type 
   Companion tables are not needed. `database.toml`'s `lookup_tables` list was updated to match
   (dropped `AssociationList`/`CompanionList`).
 - **Kept and repurposed**: `SourceTypes` / `SourceTypeList`. `SourceTypeList` gets one row per
-  unique `Spt` string value (e.g. `T7`, `L2`, `sdL3`, `d/sdM8`). `SourceTypes` gets two new
+  unique **normalized** `Spt` string value (e.g. `T7.0`, `L2.0`, `sdL3.0`, `d/sdM8.0`, `L2.0beta`,
+  `L6.0gamma`) — every whole-number spectral type has `.0` inserted for consistency with
+  half-types (`T4.5`, `L0.5`, …), per user decision 2026-09-08. This merged one formatting
+  inconsistency in the MRT (`T7` vs `T7.0` for objects with identical `SptNum=27.0`) into a single
+  entry: 63 raw strings → 62 unique `SourceTypeList` rows. `SourceTypes` gets two new
   (nullable, double) columns added to hold the numeric companions of `Spt`:
   - `spectral_type_number` — from `SptNum`
   - `spectral_type_uncertainty` — from `Spt_err`
@@ -157,11 +165,13 @@ rows.
 
 ## Known Issues / Open Questions
 
-- **7 digit-suffixed codes ingested with placeholder metadata only** (`reference` = the MRT code
-  itself, no bibcode/doi/description), per explicit user instruction to unblock downstream
-  ingestion: `JDK16`, `CR18`, `CC15`, `DS21`, `JG23`, `NS16`, `SK24`. **Must be backfilled** later
-  via `astrodb-ingest-publications`'s backfill path once the user identifies each paper — see
-  `astrodb-ingest-artifacts/ingest-workflow.md` for the plan.
-- Exact PhotometryFilters/SVO band IDs for each survey's Y/J/H/K bands (VHS vs UHS vs 2MASS vs
-  VIKING vs PS1 vs UKIDSS vs VVV use different filter curves) — to be resolved during
-  `astrodb-ingest-photometry`.
+- ~~7 digit-suffixed codes ingested with placeholder metadata only~~ **Resolved 2026-09-08**: all 7
+  backfilled from the user-supplied `bibs.bib` — `CR18`→Reylé 2018 (`2018A&A...619L...8R`),
+  `CC15`→Cardoso et al. 2015 (`2015MNRAS.450.2486C`), `DS21`→Sebastian et al. 2021
+  (`2021A&A...645A.100S`), `JDK16`→Kirkpatrick et al. 2016 (`2016ApJS..224...36K`), `JG23`→Gagné et
+  al. 2023 (`2023ApJ...945..119G`), `NS16`→Skrzypek et al. 2016 (`2016A&A...589A..49S`),
+  `SK24`→Karpov et al. (`2025A&A...695A.195K` — dated 2025 in the bib despite the "24" code; used
+  the real bibliographic data regardless). Zero `Publications` rows still missing a bibcode except
+  `Hona26` itself (this paper, still in prep, as intended).
+- Exact PhotometryFilters/SVO band IDs for each survey's Y/J/H/K bands — **resolved** during
+  `astrodb-ingest-photometry` (see `ingest-workflow.md`).

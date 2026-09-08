@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J23470713+0219127",
+            "ra_deg": 356.7799271,
+            "dec_deg": 2.3202519,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Schn16.112",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J23470713+0219127"
+        },
+        {
+            "other_name": "NLTT 57956 (d/sdM7.0 Std)"
+        }
+    ]
+}

@@ -102,5 +102,30 @@
             "comments": "Kirk21",
             "reference": "Kirk21"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L4.0gamma",
+            "spectral_type_number": 14.0,
+            "spectral_type_uncertainty": 2.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "Magellan",
+            "instrument": "FIRE",
+            "mode": "spectroscopy",
+            "observation_date": "2020-02-13T00:00:00",
+            "comments": "AS",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

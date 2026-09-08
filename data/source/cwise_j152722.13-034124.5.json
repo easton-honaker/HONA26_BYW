@@ -103,5 +103,30 @@
             "comments": "PS1 (Adam)",
             "reference": "Cham16"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L2.0beta",
+            "spectral_type_number": 12.0,
+            "spectral_type_uncertainty": 1.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "IRTF",
+            "instrument": "SPEX",
+            "mode": "spectroscopy",
+            "observation_date": "2022-05-20T00:00:00",
+            "comments": "LH",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

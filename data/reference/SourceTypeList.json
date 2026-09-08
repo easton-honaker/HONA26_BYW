@@ -1,0 +1,250 @@
+[
+    {
+        "source_type": "L0.0",
+        "comments": null
+    },
+    {
+        "source_type": "L0.5",
+        "comments": null
+    },
+    {
+        "source_type": "L1.0",
+        "comments": null
+    },
+    {
+        "source_type": "L1.0beta",
+        "comments": null
+    },
+    {
+        "source_type": "L1.0gamma",
+        "comments": null
+    },
+    {
+        "source_type": "L1.5",
+        "comments": null
+    },
+    {
+        "source_type": "L2.0",
+        "comments": null
+    },
+    {
+        "source_type": "L2.0beta",
+        "comments": null
+    },
+    {
+        "source_type": "L2.5",
+        "comments": null
+    },
+    {
+        "source_type": "L3.0",
+        "comments": null
+    },
+    {
+        "source_type": "L3.0beta",
+        "comments": null
+    },
+    {
+        "source_type": "L3.0gamma",
+        "comments": null
+    },
+    {
+        "source_type": "L3.5",
+        "comments": null
+    },
+    {
+        "source_type": "L4.0",
+        "comments": null
+    },
+    {
+        "source_type": "L4.0gamma",
+        "comments": null
+    },
+    {
+        "source_type": "L4.5",
+        "comments": null
+    },
+    {
+        "source_type": "L5.0",
+        "comments": null
+    },
+    {
+        "source_type": "L6.0",
+        "comments": null
+    },
+    {
+        "source_type": "L6.0beta",
+        "comments": null
+    },
+    {
+        "source_type": "L6.0gamma",
+        "comments": null
+    },
+    {
+        "source_type": "L7.0",
+        "comments": null
+    },
+    {
+        "source_type": "L7.5",
+        "comments": null
+    },
+    {
+        "source_type": "L8.0",
+        "comments": null
+    },
+    {
+        "source_type": "L8.5",
+        "comments": null
+    },
+    {
+        "source_type": "L9.0",
+        "comments": null
+    },
+    {
+        "source_type": "L9.5",
+        "comments": null
+    },
+    {
+        "source_type": "M6.5",
+        "comments": null
+    },
+    {
+        "source_type": "M7.0",
+        "comments": null
+    },
+    {
+        "source_type": "M7.0gamma",
+        "comments": null
+    },
+    {
+        "source_type": "M8.0",
+        "comments": null
+    },
+    {
+        "source_type": "M9.0",
+        "comments": null
+    },
+    {
+        "source_type": "M9.0gamma",
+        "comments": null
+    },
+    {
+        "source_type": "M9.5",
+        "comments": null
+    },
+    {
+        "source_type": "T0.0",
+        "comments": null
+    },
+    {
+        "source_type": "T1.0",
+        "comments": null
+    },
+    {
+        "source_type": "T1.5",
+        "comments": null
+    },
+    {
+        "source_type": "T2.0",
+        "comments": null
+    },
+    {
+        "source_type": "T2.5",
+        "comments": null
+    },
+    {
+        "source_type": "T3.0",
+        "comments": null
+    },
+    {
+        "source_type": "T4.0",
+        "comments": null
+    },
+    {
+        "source_type": "T4.5",
+        "comments": null
+    },
+    {
+        "source_type": "T5.0",
+        "comments": null
+    },
+    {
+        "source_type": "T5.5",
+        "comments": null
+    },
+    {
+        "source_type": "T6.0",
+        "comments": null
+    },
+    {
+        "source_type": "T6.5",
+        "comments": null
+    },
+    {
+        "source_type": "T7.0",
+        "comments": null
+    },
+    {
+        "source_type": "T8.0",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdL0.0",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdL1.0",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdL8.0",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdM8.0",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdT4.0",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdT5.5",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdT7.5",
+        "comments": null
+    },
+    {
+        "source_type": "d/sdT9.0",
+        "comments": null
+    },
+    {
+        "source_type": "esdL5.0",
+        "comments": null
+    },
+    {
+        "source_type": "sdL3.0",
+        "comments": null
+    },
+    {
+        "source_type": "sdL9.0",
+        "comments": null
+    },
+    {
+        "source_type": "sdM5.0",
+        "comments": null
+    },
+    {
+        "source_type": "sdM7.5",
+        "comments": null
+    },
+    {
+        "source_type": "sdM9.5",
+        "comments": null
+    },
+    {
+        "source_type": "sdT7.0",
+        "comments": null
+    }
+]

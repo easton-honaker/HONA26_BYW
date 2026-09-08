@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J050626.96+073842.4",
+            "ra_deg": 76.6123597,
+            "dec_deg": 7.6451339,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "ACS23",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0506+0738"
+        },
+        {
+            "other_name": "CWISE_J050626.96+073842.4"
+        }
+    ]
+}

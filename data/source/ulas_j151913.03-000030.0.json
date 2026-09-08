@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J151913.03-000030.0",
+            "ra_deg": 229.8042,
+            "dec_deg": -0.0075,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Zhan17.3040",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "ULAS J151913.03-000030.0"
+        }
+    ]
+}

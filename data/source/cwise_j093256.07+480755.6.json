@@ -91,5 +91,30 @@
             "comments": "UHS DR3",
             "reference": "Dye_18"
         }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L9.0",
+            "spectral_type_number": 19.0,
+            "spectral_type_uncertainty": 1.0,
+            "comments": null,
+            "adopted": true,
+            "reference": "Hona26"
+        }
+    ],
+    "Spectra": [
+        {
+            "access_url": null,
+            "original_spectrum": null,
+            "local_spectrum": null,
+            "regime": "nir",
+            "telescope": "Keck",
+            "instrument": "NIRES",
+            "mode": "spectroscopy",
+            "observation_date": "2023-12-27T00:00:00",
+            "comments": "AB",
+            "reference": "Hona26",
+            "other_references": null
+        }
     ]
 }

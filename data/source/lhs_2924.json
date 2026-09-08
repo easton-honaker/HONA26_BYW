@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "LHS 2924",
+            "ra_deg": 217.17971,
+            "dec_deg": 33.176889,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Prob83",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LHS 2924"
+        },
+        {
+            "other_name": "LHS 2924 (M9.0 Std)"
+        }
+    ]
+}

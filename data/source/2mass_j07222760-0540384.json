@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J07222760-0540384",
+            "ra_deg": 110.6149995,
+            "dec_deg": -5.677333,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Luca10",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J07222760-0540384"
+        },
+        {
+            "other_name": "UGPS J072227.51-054031.2 (T9.0 Std)"
+        }
+    ]
+}

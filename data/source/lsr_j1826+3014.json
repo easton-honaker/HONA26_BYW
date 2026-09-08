@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "LSR J1826+3014",
+            "ra_deg": 276.5458,
+            "dec_deg": 30.2386,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Lepi02.47",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "LSR J1826+3014"
+        }
+    ]
+}

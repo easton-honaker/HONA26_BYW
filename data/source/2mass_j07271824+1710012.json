@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J07271824+1710012",
+            "ra_deg": 111.8260005,
+            "dec_deg": 17.167,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Burg02.421",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J07271824+1710012"
+        },
+        {
+            "other_name": "2MASSI J0727182+171001 (T7.0 Std)"
+        }
+    ]
+}

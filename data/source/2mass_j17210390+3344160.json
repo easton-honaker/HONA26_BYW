@@ -1,0 +1,19 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J17210390+3344160",
+            "ra_deg": 260.2662495,
+            "dec_deg": 33.737778,
+            "epoch_year": null,
+            "equinox": null,
+            "reference": "Cruz03",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J17210390+3344160"
+        }
+    ]
+}

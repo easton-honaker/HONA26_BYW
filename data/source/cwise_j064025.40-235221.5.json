@@ -1,0 +1,22 @@
+{
+    "Sources": [
+        {
+            "source": "CWISE_J064025.40-235221.5",
+            "ra_deg": 100.1058561,
+            "dec_deg": -23.8726577,
+            "epoch_year": 2015.4,
+            "equinox": null,
+            "reference": "Kirk21",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "0640-2352"
+        },
+        {
+            "other_name": "CWISE_J064025.40-235221.5"
+        }
+    ]
+}
