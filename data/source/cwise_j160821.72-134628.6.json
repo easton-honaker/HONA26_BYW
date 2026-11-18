@@ -227,8 +227,8 @@
     ],
     "SourceTypes": [
         {
-            "source_type": "sdM7.5",
-            "spectral_type_number": 7.5,
+            "source_type": "sdM7.0",
+            "spectral_type_number": 7.0,
             "spectral_type_uncertainty": 2.0,
             "comments": null,
             "adopted": true,
