@@ -6,7 +6,7 @@
             "dec_deg": 35.2984375,
             "epoch_year": 2015.4,
             "equinox": null,
-            "reference": "Hona26",
+            "reference": "SK25",
             "other_references": null,
             "comments": "DC,GC,AS,FK"
         }
@@ -100,8 +100,9 @@
             "pm_dec": -220.4,
             "pm_dec_error": 2.6,
             "adopted": true,
-            "comments": "UHS (Adam)",
-            "reference": "Dye_18"
+            "comments": "UHS (This Work)",
+            "reference": "Dye_18",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

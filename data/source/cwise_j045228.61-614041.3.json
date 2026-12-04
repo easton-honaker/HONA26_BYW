@@ -186,8 +186,9 @@
             "pm_dec": 345.0,
             "pm_dec_error": 5.7,
             "adopted": true,
-            "comments": "NSC (Adam)",
-            "reference": "Nide21"
+            "comments": "NSC (This Work)",
+            "reference": "Nide21",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

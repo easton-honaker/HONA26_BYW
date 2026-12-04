@@ -6,7 +6,7 @@
             "dec_deg": -12.691261,
             "epoch_year": 2015.4,
             "equinox": null,
-            "reference": "Hona26",
+            "reference": "CAR26",
             "other_references": null,
             "comments": "NSA"
         }
@@ -210,8 +210,9 @@
             "pm_dec": -21.9,
             "pm_dec_error": 32.4,
             "adopted": true,
-            "comments": "unTimely (Adam)",
-            "reference": "Meis23"
+            "comments": "unTimely (This Work)",
+            "reference": "Meis23",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

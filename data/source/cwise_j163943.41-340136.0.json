@@ -162,8 +162,9 @@
             "pm_dec": -393.9,
             "pm_dec_error": 7.4,
             "adopted": true,
-            "comments": "unTimely (Adam)",
-            "reference": "Meis23"
+            "comments": "unTimely (This Work)",
+            "reference": "Meis23",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

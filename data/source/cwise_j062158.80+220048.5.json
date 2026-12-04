@@ -6,7 +6,7 @@
             "dec_deg": 22.0134884,
             "epoch_year": 2015.4,
             "equinox": null,
-            "reference": "SK24",
+            "reference": "SK25",
             "other_references": null,
             "comments": null
         }
@@ -210,8 +210,9 @@
             "pm_dec": -361.1,
             "pm_dec_error": 5.9,
             "adopted": true,
-            "comments": "PS1 (Adam)",
-            "reference": "Cham16"
+            "comments": "PS1 (This Work)",
+            "reference": "Cham16",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

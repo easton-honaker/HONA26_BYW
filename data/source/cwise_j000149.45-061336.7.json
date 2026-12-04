@@ -6,7 +6,7 @@
             "dec_deg": -6.2268661,
             "epoch_year": 2015.4,
             "equinox": null,
-            "reference": "Hona26",
+            "reference": "DP23",
             "other_references": null,
             "comments": "AS,TB"
         }
@@ -210,8 +210,9 @@
             "pm_dec": -26.8,
             "pm_dec_error": 3.2,
             "adopted": true,
-            "comments": "VHS (Adam)",
-            "reference": "McMa13"
+            "comments": "VHS (This Work)",
+            "reference": "McMa13",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

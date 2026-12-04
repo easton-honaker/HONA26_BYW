@@ -210,8 +210,9 @@
             "pm_dec": 72.0,
             "pm_dec_error": 3.0,
             "adopted": true,
-            "comments": "VIKING+UKIDSS LAS (Adam)",
-            "reference": "Edge13"
+            "comments": "VIKING+UKIDSS LAS (This Work)",
+            "reference": "Edge13",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

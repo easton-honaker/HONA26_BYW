@@ -6,7 +6,7 @@
             "dec_deg": -30.3088588,
             "epoch_year": 2015.4,
             "equinox": null,
-            "reference": "Hona26",
+            "reference": "SK25",
             "other_references": null,
             "comments": "LH,PB,AS,TB,LG"
         }
@@ -174,8 +174,9 @@
             "pm_dec": -472.3,
             "pm_dec_error": 6.5,
             "adopted": true,
-            "comments": "VIKING (Adam)",
-            "reference": "Edge13"
+            "comments": "VIKING (This Work)",
+            "reference": "Edge13",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

@@ -8,7 +8,7 @@
             "equinox": null,
             "reference": "Hona26",
             "other_references": null,
-            "comments": "DC,DC,GC,FK"
+            "comments": "DC,GC,FK"
         }
     ],
     "ModeledParameters": [

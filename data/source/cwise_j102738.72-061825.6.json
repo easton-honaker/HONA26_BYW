@@ -210,8 +210,9 @@
             "pm_dec": 68.7,
             "pm_dec_error": 2.7,
             "adopted": true,
-            "comments": "VHS (Adam)",
-            "reference": "McMa13"
+            "comments": "VHS (This Work)",
+            "reference": "McMa13",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

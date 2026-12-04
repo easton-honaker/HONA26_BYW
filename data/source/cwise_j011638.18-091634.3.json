@@ -6,9 +6,9 @@
             "dec_deg": -9.2762154,
             "epoch_year": 2015.4,
             "equinox": null,
-            "reference": "Hona26",
+            "reference": "LS23",
             "other_references": null,
-            "comments": "MT,AS,AS,LG,SG,JS"
+            "comments": "MT,AS,LG,SG,JS"
         }
     ],
     "ModeledParameters": [

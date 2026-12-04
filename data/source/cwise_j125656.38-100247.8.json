@@ -6,7 +6,7 @@
             "dec_deg": -10.0466168,
             "epoch_year": 2015.4,
             "equinox": null,
-            "reference": "Hona26",
+            "reference": "JR16",
             "other_references": null,
             "comments": "LH,SG"
         }
@@ -210,8 +210,9 @@
             "pm_dec": -287.2,
             "pm_dec_error": 4.8,
             "adopted": true,
-            "comments": "PS1 (Adam)",
-            "reference": "Cham16"
+            "comments": "PS1 (This Work)",
+            "reference": "Cham16",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

@@ -210,8 +210,9 @@
             "pm_dec": 11.6,
             "pm_dec_error": 1.0,
             "adopted": true,
-            "comments": "VIKING+VHS (Adam)",
-            "reference": "Edge13"
+            "comments": "VIKING+VHS (This Work)",
+            "reference": "Edge13",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

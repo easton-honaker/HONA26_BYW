@@ -96,7 +96,7 @@
         "description": "The Field Substellar Mass Function Based on the Full-sky 20 pc Census of 525 L, T, and Y Dwarfs"
     },
     {
-        "reference": "Schn16",
+        "reference": "ACS16",
         "bibcode": "2016ApJ...817..112S",
         "doi": "10.3847/0004-637X/817/2/112",
         "description": "A Proper Motion Survey Using the First Sky Pass of NEOWISE-reactivation Data"
@@ -180,7 +180,7 @@
         "description": "Photometric brown-dwarf classification. II. A homogeneous sample of 1361 L and T dwarfs brighter than J = 17.5 with accurate spectral types"
     },
     {
-        "reference": "SK24",
+        "reference": "SK25",
         "bibcode": "2025A&A...695A.195K",
         "doi": "10.1051/0004-6361/202452011",
         "description": "New ultracool dwarf candidates from multi-epoch WISE data"
@@ -840,12 +840,6 @@
         "description": "Colors and Kinematics of L Dwarfs From the Sloan Digital Sky Survey"
     },
     {
-        "reference": "Schn16.112",
-        "bibcode": "2016ApJ...817..112S",
-        "doi": "10.3847/0004-637X/817/2/112",
-        "description": "A Proper Motion Survey Using the First Sky Pass of NEOWISE-reactivation Data"
-    },
-    {
         "reference": "Schn91",
         "bibcode": "1991AJ....102.1180S",
         "doi": "10.1086/115945",
@@ -994,5 +988,53 @@
         "bibcode": "2013MNRAS.433..457B",
         "doi": "10.1093/mnras/stt740",
         "description": "76 T dwarfs from the UKIDSS LAS: benchmarks, kinematics and an updated space density"
+    },
+    {
+        "reference": "CR19",
+        "bibcode": "2019MNRAS.489.5301C",
+        "doi": "10.1093/mnras/stz2398",
+        "description": "Brown dwarf census with the Dark Energy Survey year 3 data and the thin disc scale height of early L types"
+    },
+    {
+        "reference": "DP23",
+        "bibcode": "2023MNRAS.522.1951D",
+        "doi": "10.1093/mnras/stad955",
+        "description": "Ultracool dwarfs candidates based on 6 yr of the Dark Energy Survey data"
+    },
+    {
+        "reference": "DM26",
+        "bibcode": "2026Ap&SS.371...85M",
+        "doi": "10.1007/s10509-026-04616-x",
+        "description": "Ultracool and brown dwarf candidates identified via CatWISE-2MASS-Gaia DR3"
+    },
+    {
+        "reference": "CAR26",
+        "bibcode": "2026arXiv261137777C",
+        "doi": null,
+        "description": "New cold brown dwarfs with SPHEREx"
+    },
+    {
+        "reference": "LS23",
+        "bibcode": "2023A&A...669A.139S",
+        "doi": "10.1051/0004-6361/202244507",
+        "description": "Ultracool dwarfs in Gaia DR3"
+    },
+    {
+        "reference": "GF18",
+        "bibcode": "2018ApJ...862..138G",
+        "doi": "10.3847/1538-4357/aaca2e",
+        "description": "BANYAN. XIII. A First Look at Nearby Young Associations with Gaia Data Release 2"
+    },
+    {
+        "reference": "JG26",
+        "bibcode": "2026arXiv260422012G",
+        "doi": null,
+        "description": "A SPHEREx Pipeline and Spectral Library for Ultracool Dwarfs"
+    },
+    {
+        "reference": "JR16",
+        "bibcode": "2016ApJ...830..144R",
+        "doi": "10.3847/0004-637X/830/2/144",
+        "description": "A Brown Dwarf Census from the SIMP Survey"
     }
 ]

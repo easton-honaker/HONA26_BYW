@@ -185,8 +185,9 @@
             "pm_dec": -148.6,
             "pm_dec_error": 5.3,
             "adopted": true,
-            "comments": "PS1 (Adam)",
-            "reference": "Cham16"
+            "comments": "PS1 (This Work)",
+            "reference": "Cham16",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [

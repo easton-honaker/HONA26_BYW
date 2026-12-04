@@ -198,8 +198,9 @@
             "pm_dec": -36.5,
             "pm_dec_error": 6.9,
             "adopted": true,
-            "comments": "UHS (Adam)",
-            "reference": "Dye_18"
+            "comments": "UHS (This Work)",
+            "reference": "Dye_18",
+            "other_references": "Hona26"
         }
     ],
     "SourceTypes": [
